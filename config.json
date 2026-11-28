@@ -1,0 +1,44 @@
+{
+  "_aide": "Modifiez ce fichier puis relancez : python3 build.py. Laissez une valeur vide (\"\") pour masquer l'élément correspondant sur le site.",
+
+  "site_name": "JPRONO",
+  "site_url": "",
+  "_site_url_aide": "Adresse finale du site, sans / à la fin (ex. https://www.jprono.com). Nécessaire pour le sitemap, les liens canoniques et les aperçus de partage.",
+  "langue": "fr",
+  "pays": "Burkina Faso",
+  "annee": "2026",
+
+  "whatsapp": "22675928101",
+  "whatsapp_affiche": "+226 75 92 81 01",
+
+  "codes": [
+    { "code": "KK2B6", "bookmakers": ["1xBet", "Melbet"] },
+    { "code": "KKB26", "bookmakers": ["Linebet", "888starz", "Megapari", "Winwin"] }
+  ],
+
+  "championnats": ["Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue 1", "Ligue des champions", "NBA", "NHL", "Tennis"],
+
+  "reseaux": {
+    "facebook": "",
+    "tiktok": "",
+    "telegram": "",
+    "instagram": ""
+  },
+
+  "logo": "assets/img/logo-160.png",
+  "_logo_aide": "Chemin d'une image placée dans assets/img/ (ex. assets/img/logo.png). Vide = logo texte JPRONO.",
+
+  "coupons": [],
+  "_coupons_aide": "Liste de captures de coupons validés, SANS mises ni gains visibles. Ex. : [{\"image\": \"assets/img/coupons/2026-11-15.jpg\", \"legende\": \"Coupon du 15 novembre 2026\"}]. Vide = section masquée.",
+
+  "mentions": {
+    "editeur": "",
+    "statut": "",
+    "adresse": "",
+    "rccm_ifu": "",
+    "responsable_publication": "",
+    "hebergeur": "",
+    "email": ""
+  },
+  "_mentions_aide": "Informations légales à compléter avant la mise en ligne. Les champs vides s'affichent « À compléter » sur la page Mentions légales."
+}

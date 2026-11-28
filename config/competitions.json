@@ -1,0 +1,18 @@
+{
+  "_aide": "Compétitions suivies. 'code' = code football-data.org (source gratuite utilisée par défaut) ; 'id' = identifiant API-Football (si vous passez un jour à cette source payante). Mettez \"actif\": false pour suspendre une compétition sans la supprimer.",
+  "_offre_gratuite": "L'offre gratuite de football-data.org couvre : PL, ELC, PD, SA, BL1, FL1, DED, PPL, CL, BSA, WC, EC. La Ligue Europa n'en fait pas partie.",
+  "competitions": [
+    { "code": "PL",  "id": 39,  "nom": "Premier League",        "pays": "Angleterre", "actif": true },
+    { "code": "PD",  "id": 140, "nom": "La Liga",               "pays": "Espagne",    "actif": true },
+    { "code": "SA",  "id": 135, "nom": "Serie A",               "pays": "Italie",     "actif": true },
+    { "code": "BL1", "id": 78,  "nom": "Bundesliga",            "pays": "Allemagne",  "actif": true },
+    { "code": "FL1", "id": 61,  "nom": "Ligue 1",               "pays": "France",     "actif": true },
+    { "code": "CL",  "id": 2,   "nom": "Ligue des champions",   "pays": "Europe",     "actif": true },
+    { "code": "DED", "id": 88,  "nom": "Eredivisie",            "pays": "Pays-Bas",   "actif": false },
+    { "code": "PPL", "id": 94,  "nom": "Liga Portugal",         "pays": "Portugal",   "actif": false },
+    { "code": "ELC", "id": 40,  "nom": "Championship",          "pays": "Angleterre", "actif": false },
+    { "code": "BSA", "id": 71,  "nom": "Brasileirão",           "pays": "Brésil",     "actif": false },
+    { "code": null,  "id": 3,   "nom": "Ligue Europa",          "pays": "Europe",     "actif": true,
+      "_note": "Disponible seulement avec API-Football (offre payante)." }
+  ]
+}

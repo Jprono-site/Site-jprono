@@ -1,0 +1,5 @@
+# Netlify reconstruit le site à chaque modification de la branche main
+# et crée un aperçu (« Deploy Preview ») pour chaque demande de validation.
+[build]
+  command = "python3 build.py"
+  publish = "dist"

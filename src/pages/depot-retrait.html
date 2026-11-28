@@ -1,0 +1,60 @@
+{{page_hero:Dépôt et retrait sur vos bookmakers|Rechargez ou retirez votre compte joueur rapidement, sans vous déplacer. Tout se règle sur WhatsApp.}}
+
+<section class="band" aria-labelledby="bookmakers-titre">
+  <div class="wrap">
+    <h2 id="bookmakers-titre">Bookmakers pris en charge</h2>
+    {{chips_bookmakers}}
+    <ol class="steps">
+      <li><h3>Préparez votre message</h3><p>Utilisez le formulaire ci-dessous ou écrivez-nous directement sur WhatsApp.</p></li>
+      <li><h3>Donnez votre ID</h3><p>Indiquez le bookmaker, votre identifiant de compte joueur et le montant.</p></li>
+      <li><h3>Nous traitons</h3><p>Notre équipe effectue l'opération et vous envoie la confirmation.</p></li>
+      <li><h3>C'est réglé</h3><p>Votre compte est crédité ou votre retrait vous parvient.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="formulaire" aria-labelledby="form-titre">
+  <div class="wrap">
+    <h2 id="form-titre">Préparer ma demande</h2>
+    <p class="lead">Remplissez ces 3 champs : nous préparons votre message WhatsApp. Le site n'enregistre et n'envoie aucune donnée.</p>
+    <form class="form-box" id="wa-form" novalidate>
+      <fieldset class="field" aria-describedby="operation-error">
+        <legend>Type d'opération <span class="req" aria-hidden="true">*</span><span class="sr-only">(obligatoire)</span></legend>
+        <div class="radios">
+          <label><input type="radio" name="operation" value="Dépôt"> Dépôt</label>
+          <label><input type="radio" name="operation" value="Retrait"> Retrait</label>
+        </div>
+        <p class="error" id="operation-error" role="alert"></p>
+      </fieldset>
+      <div class="field">
+        <label for="bookmaker">Bookmaker <span class="req" aria-hidden="true">*</span><span class="sr-only">(obligatoire)</span></label>
+        <select id="bookmaker" name="bookmaker" aria-describedby="bookmaker-error">
+          <option value="">Choisir…</option>
+          {{options_bookmakers}}
+        </select>
+        <p class="error" id="bookmaker-error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="joueur">Identifiant de compte joueur (ID) <span class="req" aria-hidden="true">*</span><span class="sr-only">(obligatoire)</span></label>
+        <input type="text" id="joueur" name="joueur" inputmode="text" autocomplete="off" maxlength="20" aria-describedby="joueur-hint joueur-error">
+        <span class="hint" id="joueur-hint">Visible dans votre profil sur le site du bookmaker. Ne donnez jamais votre mot de passe.</span>
+        <p class="error" id="joueur-error" role="alert"></p>
+      </div>
+      <button class="btn btn-wa" type="submit">{{i:wa}} Continuer sur WhatsApp</button>
+      <div class="status" id="wa-status" tabindex="-1" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="secu-titre">
+  <div class="wrap">
+    <h2 id="secu-titre">Vos opérations en sécurité</h2>
+    <div class="grid">
+      <article class="card"><div class="ico i-red">{{i:lock}}</div><h3>Jamais de mot de passe</h3><p>Nous n'avons besoin que de votre ID joueur. Ne communiquez votre mot de passe à personne, même à nous.</p></article>
+      <article class="card"><div class="ico i-em">{{i:check}}</div><h3>Le bon numéro</h3><p>Écrivez uniquement à notre numéro officiel, le {{whatsapp_affiche}}, affiché sur ce site.</p></article>
+      <article class="card"><div class="ico i-gold">{{i:chat}}</div><h3>Confirmation écrite</h3><p>Chaque opération est confirmée par écrit dans la discussion WhatsApp.</p></article>
+    </div>
+  </div>
+</section>
+
+{{final_cta}}

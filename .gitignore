@@ -1,0 +1,8 @@
+# Site généré (Netlify le reconstruit à chaque publication)
+dist/
+# Journaux d'exécution (conservés comme pièces jointes des exécutions GitHub)
+logs/
+# Secrets locaux : ne jamais publier
+.env
+__pycache__/
+*.tmp
