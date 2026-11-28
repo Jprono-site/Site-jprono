@@ -1,0 +1,163 @@
+name: Analyses de match JPRONO
+
+on:
+  # Installation : décompresse automatiquement un .zip envoyé dans le dépôt
+  push:
+    paths:
+      - "**.zip"
+      - ".github/workflows/analyses.yml"
+  schedule:
+    - cron: "41 6 * * *"    # passage quotidien : 6h41 GMT (= heure de Ouagadougou)
+    - cron: "11 12 * * *"   # mise à jour avant les matchs de l'après-midi
+    - cron: "11 16 * * *"   # mise à jour avant les matchs du soir
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "quotidien (collecte complète) ou maj (mise à jour)"
+        type: choice
+        options: [quotidien, maj]
+        default: quotidien
+      date:
+        description: "Date AAAA-MM-JJ (vide = aujourd'hui)"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: jprono-analyses
+  cancel-in-progress: false
+
+jobs:
+  installation:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Décompresser le site envoyé en .zip
+        run: |
+          shopt -s nullglob dotglob
+          zips=(*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "Aucun zip à installer."; exit 0; fi
+          mkdir -p /tmp/site
+          for z in "${zips[@]}"; do
+            unzip -o -q "$z" -d /tmp/site
+            git rm -q "$z"
+          done
+          SRC=/tmp/site
+          [ -d /tmp/site/jprono-site ] && SRC=/tmp/site/jprono-site
+          # .github est exclu : GitHub interdit à un robot de modifier les workflows
+          rm -rf "$SRC/.github" "$SRC/dist"
+          cp -a "$SRC"/. ./
+          git config user.name "jprono-bot"
+          git config user.email "jprono-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Installation du site JPRONO depuis le zip"
+          git push
+          echo "### Site installé ✓" >> "$GITHUB_STEP_SUMMARY"
+
+  analyses:
+    # Suspension : variable AUTOMATION_ENABLED = 0
+    if: github.event_name != 'push' && vars.AUTOMATION_ENABLED != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30   # la source gratuite impose 1 requête toutes les 6,5 s
+    env:
+      DATA_PROVIDER: ${{ vars.DATA_PROVIDER || 'football-data' }}
+      PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'validation' }}
+      JPRONO_TZ: ${{ vars.JPRONO_TZ || 'Africa/Ouagadougou' }}
+      MAX_API_REQUESTS: ${{ vars.MAX_API_REQUESTS || '80' }}
+      FETCH_INJURIES: ${{ vars.FETCH_INJURIES || '0' }}
+      ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-sonnet-5-5' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tests de sécurité du programme
+        run: python -m unittest discover -s tests
+
+      - name: Choisir la date et la branche
+        id: prep
+        run: |
+          DAY="${{ inputs.date }}"
+          [ -z "$DAY" ] && DAY=$(TZ="$JPRONO_TZ" date +%F)
+          MODE="${{ inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "41 6 * * *" ]; then MODE=quotidien; else MODE=maj; fi
+          fi
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          BR="analyses/$DAY"
+          echo "branch=$BR" >> "$GITHUB_OUTPUT"
+          if [ "$PUBLISH_MODE" != "automatique" ]; then
+            # Mode validation : on travaille sur la branche du jour (les brouillons)
+            if git ls-remote --exit-code --heads origin "$BR" > /dev/null; then
+              git checkout -B "$BR" "origin/$BR"
+            else
+              git checkout -b "$BR"
+            fi
+          fi
+
+      - name: Collecte, analyse et rédaction
+        id: run
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m automation.run --mode "${{ steps.prep.outputs.mode }}" --date "${{ steps.prep.outputs.day }}"
+
+      - name: Vérifier que le site se construit
+        run: python build.py
+
+      - name: Enregistrer les articles
+        id: commit
+        run: |
+          git config user.name "jprono-bot"
+          git config user.email "jprono-bot@users.noreply.github.com"
+          git add content/articles
+          if git diff --cached --quiet; then
+            echo "changed=non" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Analyses du ${{ steps.prep.outputs.day }} (${{ steps.prep.outputs.mode }})"
+            echo "changed=oui" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publier directement (mode automatique, tous les contrôles réussis)
+        if: steps.commit.outputs.changed == 'oui' && steps.run.outputs.publication_directe == 'oui'
+        run: git push origin HEAD:main
+
+      - name: Envoyer en validation (demande de fusion)
+        if: steps.commit.outputs.changed == 'oui' && steps.run.outputs.publication_directe != 'oui'
+        run: |
+          BR="${{ steps.prep.outputs.branch }}"
+          if [ "$PUBLISH_MODE" = "automatique" ]; then BR="$BR-a-valider-${{ github.run_id }}"; fi
+          git push origin "HEAD:refs/heads/$BR"
+          OPEN=$(gh pr list --head "$BR" --state open --json number --jq 'length')
+          if [ "$OPEN" = "0" ]; then
+            gh pr create --base main --head "$BR" \
+              --title "Analyses du ${{ steps.prep.outputs.day }} – à valider" \
+              --body "Ouvrez l'aperçu Netlify (« Deploy Preview ») ci-dessous pour relire les articles, puis cliquez sur **Merge** pour les publier. Fermez la demande pour ne rien publier. Le détail de l'exécution est dans l'onglet Actions."
+          fi
+
+      - name: Conserver le journal d'exécution
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: journal-${{ steps.prep.outputs.day }}-${{ steps.prep.outputs.mode }}-${{ github.run_id }}
+          path: logs/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Alerte en cas de problème
+        if: steps.run.outputs.probleme == 'oui'
+        run: |
+          echo "::error::Erreur ou article refusé : voir le résumé de l'exécution."
+          exit 1
