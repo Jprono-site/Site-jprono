@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565870,
+  "slug": "2026-11-28-stuttgart-frankfurt-565870",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565870,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "11e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 10,
+      "nom": "Stuttgart"
+    },
+    "exterieur": {
+      "id": 19,
+      "nom": "Frankfurt"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 10,
+          "points": 13,
+          "joues": 10,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 7,
+          "points": 15,
+          "joues": 10,
+          "diff_buts": -4,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 6,
+          "sequence": "VDVND",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Leverkusen",
+              "lieu": "extérieur",
+              "score": "4-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Galatasaray",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Bremen",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 4,
+          "sequence": "VDVNV",
+          "detail": [
+            {
+              "date": "2026-10-16",
+              "adversaire": "1. FC Köln",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Dortmund",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "HSV",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "SC Paderborn",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Hoffenheim",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-11-28T16:55:50+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/10/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:19+00:00",
+        "objet": "forme Stuttgart"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/19/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:26+00:00",
+        "objet": "forme Frankfurt"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Stuttgart – Frankfurt : aperçu du match de Bundesliga",
+    "chapeau": "Affiche de Bundesliga (11e journée) : Stuttgart accueille Frankfurt. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Bundesliga entre Stuttgart, qui joue à domicile, et Frankfurt. Étape : 11e journée.",
+    "points_cles": [
+      "Stuttgart est 10e avec 13 points, Frankfurt est 7e avec 15 points.",
+      "Stuttgart : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 6 encaissés).",
+      "Frankfurt : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Stuttgart reçoit, ce qui lui donne l'avantage du terrain.",
+      "Frankfurt arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Frankfurt, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "7940a870ae462724",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

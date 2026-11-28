@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565867,
+  "slug": "2026-11-28-mainz-union-berlin-565867",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565867,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "11e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "FT",
+      "libelle": "Terminé"
+    },
+    "domicile": {
+      "id": 15,
+      "nom": "Mainz"
+    },
+    "exterieur": {
+      "id": 28,
+      "nom": "Union Berlin"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 13,
+          "joues": 11,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 7,
+          "joues": 11,
+          "diff_buts": -19,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 6,
+          "buts_encaisses": 12,
+          "sequence": "VDDDD",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Bremen",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-30",
+              "adversaire": "Elversberg",
+              "lieu": "extérieur",
+              "score": "1-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Augsburg",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 3,
+          "defaites": 2,
+          "buts_marques": 3,
+          "buts_encaisses": 9,
+          "sequence": "NNNDD",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Dortmund",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Augsburg",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "1. FC Köln",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Freiburg",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "RB Leipzig",
+              "lieu": "domicile",
+              "score": "1-5",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-11-28T16:55:50+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/15/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:56:09+00:00",
+        "objet": "forme Mainz"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/28/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:56:16+00:00",
+        "objet": "forme Union Berlin"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Mainz – Union Berlin : aperçu du match de Bundesliga",
+    "chapeau": "Affiche de Bundesliga (11e journée) : Mainz accueille Union Berlin. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Bundesliga entre Mainz, qui joue à domicile, et Union Berlin. Étape : 11e journée.",
+    "points_cles": [
+      "Mainz est 11e avec 13 points, Union Berlin est 17e avec 7 points.",
+      "Mainz : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 12 encaissés).",
+      "Union Berlin : 0 victoire(s), 3 nul(s), 2 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Mainz reçoit, ce qui lui donne l'avantage du terrain.",
+      "Union Berlin arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Union Berlin, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "eab74ca7384098e2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

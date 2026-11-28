@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560652,
+  "slug": "2026-11-28-leeds-united-coventry-city-560652",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560652,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T15:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "LIVE",
+      "libelle": "En cours"
+    },
+    "domicile": {
+      "id": 341,
+      "nom": "Leeds United"
+    },
+    "exterieur": {
+      "id": 1076,
+      "nom": "Coventry City"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 6,
+          "points": 20,
+          "joues": 12,
+          "diff_buts": 8,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 15,
+          "points": 12,
+          "joues": 12,
+          "diff_buts": -11,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 6,
+          "buts_encaisses": 4,
+          "sequence": "NNDVV",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Sunderland",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Bournemouth",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Tottenham",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Chelsea",
+              "lieu": "extérieur",
+              "score": "4-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 8,
+          "buts_encaisses": 10,
+          "sequence": "DDVDV",
+          "detail": [
+            {
+              "date": "2026-10-19",
+              "adversaire": "Tottenham",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Fulham",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Everton",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-11-28T16:56:48+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/341/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:56:55+00:00",
+        "objet": "forme Leeds United"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/1076/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:57:02+00:00",
+        "objet": "forme Coventry City"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Leeds United – Coventry City : aperçu du match de Premier League",
+    "chapeau": "Leeds United reçoit Coventry City en Premier League (12e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Premier League entre Leeds United, qui joue à domicile, et Coventry City. Étape : 12e journée.",
+    "points_cles": [
+      "Leeds United est 6e avec 20 points, Coventry City est 15e avec 12 points.",
+      "Leeds United : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 4 encaissés).",
+      "Coventry City : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Leeds United reçoit, ce qui lui donne l'avantage du terrain.",
+      "Leeds United arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Leeds United, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "5d4e8f582cd2dfe2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

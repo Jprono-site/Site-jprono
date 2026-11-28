@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564759,
+  "slug": "2026-11-28-elche-atleti-564759",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564759,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 285,
+      "nom": "Elche"
+    },
+    "exterieur": {
+      "id": 78,
+      "nom": "Atleti"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 19,
+          "points": 11,
+          "joues": 13,
+          "diff_buts": -6,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 3,
+          "points": 31,
+          "joues": 13,
+          "diff_buts": 16,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 4,
+          "buts_encaisses": 4,
+          "sequence": "NVDDN",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Villarreal",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Valencia",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Levante",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 8,
+          "buts_encaisses": 4,
+          "sequence": "VDDVV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Levante",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Barça",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Getafe",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Viking",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-11-28T16:55:11+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/285/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:32+00:00",
+        "objet": "forme Elche"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/78/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:39+00:00",
+        "objet": "forme Atleti"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Elche – Atleti : aperçu du match de La Liga",
+    "chapeau": "Elche reçoit Atleti en La Liga (14e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de La Liga entre Elche, qui joue à domicile, et Atleti. Étape : 14e journée.",
+    "points_cles": [
+      "Elche est 19e avec 11 points, Atleti est 3e avec 31 points.",
+      "Elche : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 4 encaissés).",
+      "Atleti : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Elche reçoit, ce qui lui donne l'avantage du terrain.",
+      "Atleti arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Atleti, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "6f6dafa7178d03db",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559620,
+  "slug": "2026-11-28-nice-troyes-559620",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559620,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 522,
+      "nom": "Nice"
+    },
+    "exterieur": {
+      "id": 531,
+      "nom": "Troyes"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 7,
+          "points": 17,
+          "joues": 11,
+          "diff_buts": 2,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 14,
+          "points": 11,
+          "joues": 11,
+          "diff_buts": -8,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 12,
+          "buts_encaisses": 8,
+          "sequence": "DVVVD",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Olympique Lyon",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-23",
+              "adversaire": "Brest",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-30",
+              "adversaire": "Stade Rennais",
+              "lieu": "domicile",
+              "score": "5-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Angers SCO",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "PSG",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 5,
+          "sequence": "DNVDV",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "RC Lens",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Toulouse",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Le Mans",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "PSG",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "Le Havre",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-11-28T16:57:34+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/522/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:11+00:00",
+        "objet": "forme Nice"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/531/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:18+00:00",
+        "objet": "forme Troyes"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Nice – Troyes : aperçu du match de Ligue 1",
+    "chapeau": "Nice reçoit Troyes en Ligue 1 (12e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue 1 entre Nice, qui joue à domicile, et Troyes. Étape : 12e journée.",
+    "points_cles": [
+      "Nice est 7e avec 17 points, Troyes est 14e avec 11 points.",
+      "Nice : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (12 buts marqués, 8 encaissés).",
+      "Troyes : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "Nice reçoit, ce qui lui donne l'avantage du terrain.",
+      "Nice arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Nice, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "7c9318ac215edeb5",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

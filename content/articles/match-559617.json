@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559617,
+  "slug": "2026-11-28-le-mans-lille-559617",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559617,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 535,
+      "nom": "Le Mans"
+    },
+    "exterieur": {
+      "id": 521,
+      "nom": "Lille"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 13,
+          "points": 11,
+          "joues": 11,
+          "diff_buts": -6,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 4,
+          "points": 21,
+          "joues": 11,
+          "diff_buts": 6,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 9,
+          "sequence": "DNDNV",
+          "detail": [
+            {
+              "date": "2026-10-16",
+              "adversaire": "Toulouse",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Auxerre",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Troyes",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Monaco",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Marseille",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 5,
+          "buts_encaisses": 3,
+          "sequence": "VNVDV",
+          "detail": [
+            {
+              "date": "2026-10-30",
+              "adversaire": "RC Lens",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Bodø/Glimt",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Stade Rennais",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Olympique Lyon",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-11-28T16:57:34+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/535/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:58+00:00",
+        "objet": "forme Le Mans"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/521/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:05+00:00",
+        "objet": "forme Lille"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Le Mans – Lille : aperçu du match de Ligue 1",
+    "chapeau": "Le Mans reçoit Lille en Ligue 1 (12e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue 1 entre Le Mans, qui joue à domicile, et Lille. Étape : 12e journée.",
+    "points_cles": [
+      "Le Mans est 13e avec 11 points, Lille est 4e avec 21 points.",
+      "Le Mans : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 9 encaissés).",
+      "Lille : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 3 encaissés)."
+    ],
+    "facteurs": [
+      "Le Mans reçoit, ce qui lui donne l'avantage du terrain.",
+      "Lille arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Lille, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "fe45375e4787fe8f",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
