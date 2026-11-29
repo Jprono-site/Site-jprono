@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565872,
+  "slug": "2026-11-29-dortmund-leverkusen-565872",
+  "statut": "publie",
+  "cree_le": "2026-11-29T08:00:58+00:00",
+  "mis_a_jour_le": "2026-11-29T08:00:58+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565872,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "11e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-29T18:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 4,
+      "nom": "Dortmund"
+    },
+    "exterieur": {
+      "id": 3,
+      "nom": "Leverkusen"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 1,
+          "points": 24,
+          "joues": 10,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 5,
+          "points": 19,
+          "joues": 10,
+          "diff_buts": 7,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 2,
+          "defaites": 0,
+          "buts_marques": 8,
+          "buts_encaisses": 5,
+          "sequence": "NVVVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Bayern",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Elversberg",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "M'gladbach",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 10,
+          "buts_encaisses": 9,
+          "sequence": "VDDVV",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Freiburg",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Hoffenheim",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "1. FC Köln",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "SC Paderborn",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
+        "recupere_le": "2026-11-29T07:56:07+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-11-29T07:58:35+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/4/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T08:00:13+00:00",
+        "objet": "forme Dortmund"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/3/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T08:00:19+00:00",
+        "objet": "forme Leverkusen"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Dortmund – Leverkusen : aperçu du match de Bundesliga",
+    "chapeau": "Dortmund reçoit Leverkusen en Bundesliga (11e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Bundesliga entre Dortmund, qui joue à domicile, et Leverkusen. Étape : 11e journée.",
+    "points_cles": [
+      "Dortmund est 1e avec 24 points, Leverkusen est 5e avec 19 points.",
+      "Dortmund : 3 victoire(s), 2 nul(s), 0 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 5 encaissés).",
+      "Leverkusen : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Dortmund reçoit, ce qui lui donne l'avantage du terrain.",
+      "Dortmund arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Dortmund, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "b24272137e38e692",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565873,
+  "slug": "2026-11-29-freiburg-rb-leipzig-565873",
+  "statut": "publie",
+  "cree_le": "2026-11-29T08:00:58+00:00",
+  "mis_a_jour_le": "2026-11-29T08:00:58+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565873,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "11e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-29T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 17,
+      "nom": "Freiburg"
+    },
+    "exterieur": {
+      "id": 721,
+      "nom": "RB Leipzig"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 3,
+          "points": 22,
+          "joues": 10,
+          "diff_buts": 11,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 4,
+          "points": 21,
+          "joues": 10,
+          "diff_buts": 18,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 7,
+          "buts_encaisses": 6,
+          "sequence": "DDVVV",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Leverkusen",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Augsburg",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Union Berlin",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Elversberg",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 17,
+          "buts_encaisses": 7,
+          "sequence": "VDVVV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "Man City",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Augsburg",
+              "lieu": "domicile",
+              "score": "5-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Union Berlin",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "RC Lens",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
+        "recupere_le": "2026-11-29T07:56:07+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-11-29T07:58:35+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/17/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T07:58:41+00:00",
+        "objet": "forme Freiburg"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/721/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T07:58:48+00:00",
+        "objet": "forme RB Leipzig"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Freiburg – RB Leipzig : aperçu du match de Bundesliga",
+    "chapeau": "Affiche de Bundesliga (11e journée) : Freiburg accueille RB Leipzig. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Bundesliga entre Freiburg, qui joue à domicile, et RB Leipzig. Étape : 11e journée.",
+    "points_cles": [
+      "Freiburg est 3e avec 22 points, RB Leipzig est 4e avec 21 points.",
+      "Freiburg : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 6 encaissés).",
+      "RB Leipzig : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (17 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Freiburg reçoit, ce qui lui donne l'avantage du terrain.",
+      "RB Leipzig arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour RB Leipzig, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "40bc9c7547616f27",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560660,
+  "slug": "2026-11-29-sunderland-tottenham-560660",
+  "statut": "publie",
+  "cree_le": "2026-11-29T08:00:58+00:00",
+  "mis_a_jour_le": "2026-11-29T08:00:58+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560660,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-29T14:05:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 71,
+      "nom": "Sunderland"
+    },
+    "exterieur": {
+      "id": 73,
+      "nom": "Tottenham"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 18,
+          "points": 9,
+          "joues": 11,
+          "diff_buts": -9,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 15,
+          "joues": 11,
+          "diff_buts": 1,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 2,
+          "buts_encaisses": 5,
+          "sequence": "DNDVN",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Bournemouth",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Coventry City",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Chelsea",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 9,
+          "buts_encaisses": 2,
+          "sequence": "VVVDV",
+          "detail": [
+            {
+              "date": "2026-10-19",
+              "adversaire": "Coventry City",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Chelsea",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Leeds United",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Ipswich Town",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
+        "recupere_le": "2026-11-29T07:56:07+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-11-29T07:56:31+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/71/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T07:57:43+00:00",
+        "objet": "forme Sunderland"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/73/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T07:57:49+00:00",
+        "objet": "forme Tottenham"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Sunderland – Tottenham : aperçu du match de Premier League",
+    "chapeau": "Tottenham se déplace chez Sunderland en Premier League (12e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Premier League entre Sunderland, qui joue à domicile, et Tottenham. Étape : 12e journée.",
+    "points_cles": [
+      "Sunderland est 18e avec 9 points, Tottenham est 10e avec 15 points.",
+      "Sunderland : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 5 encaissés).",
+      "Tottenham : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 2 encaissés)."
+    ],
+    "facteurs": [
+      "Sunderland reçoit, ce qui lui donne l'avantage du terrain.",
+      "Tottenham arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Tottenham, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "5a3f253a67626f82",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
