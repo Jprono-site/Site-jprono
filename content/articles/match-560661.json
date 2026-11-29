@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560661,
+  "slug": "2026-11-29-crystal-palace-hull-city-560661",
+  "statut": "publie",
+  "cree_le": "2026-11-29T08:00:58+00:00",
+  "mis_a_jour_le": "2026-11-29T08:00:58+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560661,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-29T14:05:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 354,
+      "nom": "Crystal Palace"
+    },
+    "exterieur": {
+      "id": 322,
+      "nom": "Hull City"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 20,
+          "points": 7,
+          "joues": 11,
+          "diff_buts": -15,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 12,
+          "points": 14,
+          "joues": 11,
+          "diff_buts": 2,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 0,
+          "defaites": 5,
+          "buts_marques": 3,
+          "buts_encaisses": 15,
+          "sequence": "DDDDD",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Brighton Hove",
+              "lieu": "extérieur",
+              "score": "0-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Newcastle",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Tottenham",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Coventry City",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 5,
+          "sequence": "DNNDV",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Fulham",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Brentford",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Ipswich Town",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Brighton Hove",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
+        "recupere_le": "2026-11-29T07:56:07+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-11-29T07:56:31+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/354/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T07:58:09+00:00",
+        "objet": "forme Crystal Palace"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/322/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
+        "recupere_le": "2026-11-29T07:58:16+00:00",
+        "objet": "forme Hull City"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Crystal Palace – Hull City : aperçu du match de Premier League",
+    "chapeau": "Crystal Palace reçoit Hull City en Premier League (12e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Premier League entre Crystal Palace, qui joue à domicile, et Hull City. Étape : 12e journée.",
+    "points_cles": [
+      "Crystal Palace est 20e avec 7 points, Hull City est 12e avec 14 points.",
+      "Crystal Palace : 0 victoire(s), 0 nul(s), 5 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 15 encaissés).",
+      "Hull City : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "Crystal Palace reçoit, ce qui lui donne l'avantage du terrain.",
+      "Hull City arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Hull City, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "28552ea3cf9db804",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
