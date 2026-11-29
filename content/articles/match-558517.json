@@ -3,7 +3,7 @@
   "slug": "2026-11-29-udinese-fiorentina-558517",
   "statut": "publie",
   "cree_le": "2026-11-29T08:00:58+00:00",
-  "mis_a_jour_le": "2026-11-29T13:08:27+00:00",
+  "mis_a_jour_le": "2026-11-29T16:55:13+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 558517,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "LIVE",
-      "libelle": "En cours"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 115,
@@ -163,7 +163,7 @@
       {
         "source": "football-data.org",
         "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
-        "recupere_le": "2026-11-29T13:08:27+00:00",
+        "recupere_le": "2026-11-29T16:55:13+00:00",
         "objet": "programme du jour"
       }
     ],
@@ -191,7 +191,7 @@
     "avis_jprono": "Légère préférence pour Fiorentina, plus en forme récemment, sans certitude.",
     "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
   },
-  "hash": "36dba06f2ba8c779",
+  "hash": "9764194872332b41",
   "controles": [],
   "notes_redaction": [],
   "historique": [
@@ -199,6 +199,12 @@
       "date": "2026-11-29T13:08:27+00:00",
       "changements": [
         "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-11-29T16:55:13+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
       ]
     }
   ],
