@@ -3,7 +3,7 @@
   "slug": "2026-11-29-valencia-osasuna-564761",
   "statut": "publie",
   "cree_le": "2026-11-29T08:00:58+00:00",
-  "mis_a_jour_le": "2026-11-29T08:00:58+00:00",
+  "mis_a_jour_le": "2026-11-29T16:55:13+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 564761,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 95,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
-        "recupere_le": "2026-11-29T07:56:07+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/PD/standings",
         "recupere_le": "2026-11-29T07:56:51+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/79/matches?status=FINISHED&dateFrom=2026-09-15&dateTo=2026-11-28",
         "recupere_le": "2026-11-29T07:57:04+00:00",
         "objet": "forme Osasuna"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-28&dateTo=2026-11-30",
+        "recupere_le": "2026-11-29T16:55:13+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -190,9 +190,22 @@
     "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
     "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
   },
-  "hash": "cba07bbe141ace46",
+  "hash": "0586ec783075059c",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-11-29T13:08:27+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-11-29T16:55:13+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
+      ]
+    }
+  ],
   "validation_requise": false
 }
