@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565868,
+  "slug": "2026-11-28-sc-paderborn-schalke-565868",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565868,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "11e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "FT",
+      "libelle": "Terminé"
+    },
+    "domicile": {
+      "id": 29,
+      "nom": "SC Paderborn"
+    },
+    "exterieur": {
+      "id": 6,
+      "nom": "Schalke"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 9,
+          "points": 13,
+          "joues": 11,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 16,
+          "points": 7,
+          "joues": 11,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 5,
+          "buts_encaisses": 8,
+          "sequence": "NVNND",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Bremen",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "HSV",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "M'gladbach",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Frankfurt",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Leverkusen",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 1,
+          "buts_encaisses": 5,
+          "sequence": "DNDDN",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Mainz",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "1. FC Köln",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "RB Leipzig",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Hoffenheim",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-11-28T16:55:50+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/29/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:56:35+00:00",
+        "objet": "forme SC Paderborn"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/6/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:56:42+00:00",
+        "objet": "forme Schalke"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "SC Paderborn – Schalke : aperçu du match de Bundesliga",
+    "chapeau": "Schalke se déplace chez SC Paderborn en Bundesliga (11e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Bundesliga entre SC Paderborn, qui joue à domicile, et Schalke. Étape : 11e journée.",
+    "points_cles": [
+      "SC Paderborn est 9e avec 13 points, Schalke est 16e avec 7 points.",
+      "SC Paderborn : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 8 encaissés).",
+      "Schalke : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (1 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "SC Paderborn reçoit, ce qui lui donne l'avantage du terrain.",
+      "SC Paderborn arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour SC Paderborn, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "604561da1ecf6fd2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560653,
+  "slug": "2026-11-28-ipswich-town-aston-villa-560653",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560653,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 349,
+      "nom": "Ipswich Town"
+    },
+    "exterieur": {
+      "id": 58,
+      "nom": "Aston Villa"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 17,
+          "points": 11,
+          "joues": 11,
+          "diff_buts": -7,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 12,
+          "points": 14,
+          "joues": 11,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 6,
+          "buts_encaisses": 10,
+          "sequence": "DNNDD",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Man City",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-23",
+              "adversaire": "Nottingham",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Hull City",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Bournemouth",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Tottenham",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 3,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 9,
+          "sequence": "NDNND",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Fulham",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Man United",
+              "lieu": "extérieur",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Galatasaray",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-11-28T16:56:48+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/349/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:06+00:00",
+        "objet": "forme Ipswich Town"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/58/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:58:13+00:00",
+        "objet": "forme Aston Villa"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Ipswich Town – Aston Villa : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (12e journée) : Ipswich Town accueille Aston Villa. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Ipswich Town, qui joue à domicile, et Aston Villa. Étape : 12e journée.",
+    "points_cles": [
+      "Ipswich Town est 17e avec 11 points, Aston Villa est 12e avec 14 points.",
+      "Ipswich Town : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 10 encaissés).",
+      "Aston Villa : 0 victoire(s), 3 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Ipswich Town reçoit, ce qui lui donne l'avantage du terrain.",
+      "Aston Villa arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Aston Villa, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "619c960ffd399e4c",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

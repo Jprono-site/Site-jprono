@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564762,
+  "slug": "2026-11-28-real-madrid-alaves-564762",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564762,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 86,
+      "nom": "Real Madrid"
+    },
+    "exterieur": {
+      "id": 263,
+      "nom": "Alavés"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 2,
+          "points": 33,
+          "joues": 13,
+          "diff_buts": 22,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 9,
+          "points": 16,
+          "joues": 13,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 5,
+          "nuls": 0,
+          "defaites": 0,
+          "buts_marques": 16,
+          "buts_encaisses": 4,
+          "sequence": "VVVVV",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Santander",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "PAE AEK",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Valencia",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Celta",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "PSV",
+              "lieu": "domicile",
+              "score": "5-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 10,
+          "sequence": "DNDNV",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Celta",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-23",
+              "adversaire": "Málaga",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "1-6",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Deportivo",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-11-28T16:55:11+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/86/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:50+00:00",
+        "objet": "forme Real Madrid"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/263/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:57+00:00",
+        "objet": "forme Alavés"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Real Madrid – Alavés : aperçu du match de La Liga",
+    "chapeau": "Real Madrid reçoit Alavés en La Liga (14e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de La Liga entre Real Madrid, qui joue à domicile, et Alavés. Étape : 14e journée.",
+    "points_cles": [
+      "Real Madrid est 2e avec 33 points, Alavés est 9e avec 16 points.",
+      "Real Madrid : 5 victoire(s), 0 nul(s), 0 défaite(s) sur ses 5 derniers matchs (16 buts marqués, 4 encaissés).",
+      "Alavés : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Real Madrid reçoit, ce qui lui donne l'avantage du terrain.",
+      "Real Madrid arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Real Madrid, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "4f37cf5bc294d45e",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

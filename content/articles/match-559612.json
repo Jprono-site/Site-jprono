@@ -1,0 +1,198 @@
+{
+  "fixture_id": 559612,
+  "slug": "2026-11-28-angers-sco-rc-lens-559612",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559612,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T16:15:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "LIVE",
+      "libelle": "En cours"
+    },
+    "domicile": {
+      "id": 532,
+      "nom": "Angers SCO"
+    },
+    "exterieur": {
+      "id": 546,
+      "nom": "RC Lens"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 16,
+          "points": 11,
+          "joues": 12,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 11,
+          "points": 14,
+          "joues": 12,
+          "diff_buts": 1,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 2,
+          "buts_encaisses": 13,
+          "sequence": "DNDDD",
+          "detail": [
+            {
+              "date": "2026-10-18",
+              "adversaire": "Marseille",
+              "lieu": "domicile",
+              "score": "2-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Lorient",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Olympique Lyon",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Nice",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Paris FC",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 4,
+          "buts_encaisses": 16,
+          "sequence": "DDDND",
+          "detail": [
+            {
+              "date": "2026-10-30",
+              "adversaire": "Lille",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "Como 1907",
+              "lieu": "domicile",
+              "score": "1-9",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Marseille",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Toulouse",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "RB Leipzig",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-11-28T16:57:34+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/532/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:57:40+00:00",
+        "objet": "forme Angers SCO"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/546/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:57:47+00:00",
+        "objet": "forme RC Lens"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Angers SCO – RC Lens : aperçu du match de Ligue 1",
+    "chapeau": "Affiche de Ligue 1 (12e journée) : Angers SCO accueille RC Lens. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue 1 entre Angers SCO, qui joue à domicile, et RC Lens. Étape : 12e journée.",
+    "points_cles": [
+      "Angers SCO est 16e avec 11 points, RC Lens est 11e avec 14 points.",
+      "Angers SCO : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 13 encaissés).",
+      "RC Lens : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 16 encaissés)."
+    ],
+    "facteurs": [
+      "Angers SCO reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "dfdd933e9480d7f2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

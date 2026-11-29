@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558518,
+  "slug": "2026-11-28-inter-genoa-558518",
+  "statut": "publie",
+  "cree_le": "2026-11-28T16:59:57+00:00",
+  "mis_a_jour_le": "2026-11-28T16:59:57+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558518,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-28T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 108,
+      "nom": "Inter"
+    },
+    "exterieur": {
+      "id": 107,
+      "nom": "Genoa"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 3,
+          "points": 29,
+          "joues": 12,
+          "diff_buts": 15,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 16,
+          "joues": 12,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 12,
+          "buts_encaisses": 7,
+          "sequence": "DVVNV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Milan",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Feyenoord",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Como 1907",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Atalanta",
+              "lieu": "extérieur",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 3,
+          "sequence": "VVVDV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Venezia FC",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-28",
+              "adversaire": "Juventus",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Lecce",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Milan",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Sassuolo",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-27&dateTo=2026-11-29",
+        "recupere_le": "2026-11-28T16:55:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-11-28T16:55:30+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/108/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:24+00:00",
+        "objet": "forme Inter"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/107/matches?status=FINISHED&dateFrom=2026-09-14&dateTo=2026-11-27",
+        "recupere_le": "2026-11-28T16:59:31+00:00",
+        "objet": "forme Genoa"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Inter – Genoa : aperçu du match de Serie A",
+    "chapeau": "Genoa se déplace chez Inter en Serie A (13e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Serie A entre Inter, qui joue à domicile, et Genoa. Étape : 13e journée.",
+    "points_cles": [
+      "Inter est 3e avec 29 points, Genoa est 10e avec 16 points.",
+      "Inter : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (12 buts marqués, 7 encaissés).",
+      "Genoa : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 3 encaissés)."
+    ],
+    "facteurs": [
+      "Inter reçoit, ce qui lui donne l'avantage du terrain.",
+      "Genoa arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Genoa, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "ca665b8fe39acff7",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
