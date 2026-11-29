@@ -2,7 +2,7 @@
   "_aide": "Modifiez ce fichier puis relancez : python3 build.py. Laissez une valeur vide (\"\") pour masquer l'élément correspondant sur le site.",
 
   "site_name": "JPRONO",
-  "site_url": "https://site-jprono.netlify.app",
+  "site_url": "",
   "_site_url_aide": "Adresse finale du site, sans / à la fin (ex. https://www.jprono.com). Nécessaire pour le sitemap, les liens canoniques et les aperçus de partage.",
   "langue": "fr",
   "pays": "Burkina Faso",

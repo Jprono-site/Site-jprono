@@ -1,6 +1,6 @@
 # Site JPRONO
 
-Site statique de 5 pages + page 404. Il n'y a ni base de données ni serveur à gérer, et aucun abonnement n'est nécessaire.
+Site statique de 6 pages de contenu + page 404. Il n'y a ni base de données ni serveur à gérer, et aucun outil payant n'est nécessaire pour le site lui-même.
 
 ## Contenu
 - `dist/` : **le site prêt à mettre en ligne**. C'est ce dossier qu'il faut envoyer chez l'hébergeur.
@@ -9,7 +9,8 @@ Site statique de 5 pages + page 404. Il n'y a ni base de données ni serveur à 
 - `src/pages/` : les textes de chaque page.
 - `src/assets/` : le style (CSS), les scripts (JS) et les images.
 - `build.py` : regénère `dist/` après une modification.
-- `automation/`, `config/competitions.json`, `tests/`, `.github/workflows/` : automatisation des analyses de match.
+- `automation/`, `config/competitions.json`, `tests/`, `.github/workflows/` : automatisation facultative des analyses de match.
+- La page d'accueil inclut un centre de matchs et une navigation mobile. Les cartes d'analyses détaillées apparaissent après génération d'articles par l'automatisation.
 
 ## Analyses de match automatiques
 Voir **AUTOMATISATION.md** (installation, réglages, tests, suspension).
