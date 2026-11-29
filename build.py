@@ -248,10 +248,22 @@ def layout(page, body):
 {body}
 </main>
 {footer(base)}
+{bottom_nav(page.get("active", page["file"]), base)}
 <script src="{base}assets/js/main.js" defer></script>
 </body>
 </html>
 '''
+
+# ---------- Barre de navigation du bas (téléphone, style application) ----------
+BOTTOM = [("index.html", "Accueil", "home"), ("analyses.html", "Matchs", "ball"), ("pronostics.html", "Pronos", "target"),
+          ("depot-retrait.html", "Dépôt", "swap"), ("codes-promo.html", "Codes", "gift")]
+ICONS["home"] = svg('<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>')
+ICONS["ball"] = svg('<circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1.5M14.5 14.5 17 18M9.5 14.5 7 18M8 10 4 8.5"/>')
+
+def bottom_nav(active, base):
+    items = "".join(f'<li><a href="{base}{f}"' + (' aria-current="page"' if f == active else "") + f'>{ICONS[i]}<span>{esc(l)}</span></a></li>'
+                    for f, l, i in BOTTOM)
+    return f'<nav class="bottom-nav" aria-label="Navigation rapide"><ul>{items}</ul></nav>'
 
 # ---------- Remplacement des jetons {{...}} dans les pages ----------
 def render(text, page):
@@ -262,7 +274,7 @@ def render(text, page):
         "chips_championnats": chips(CFG["championnats"], "Championnats suivis"),
         "options_bookmakers": "".join(f'<option value="{esc(b)}">{esc(b)}</option>' for b in BOOKMAKERS),
         "codes_cards": codes_cards(), "faq_html": faq_html(), "coupons_section": coupons_section(),
-        "method_section": method_section(), "final_cta": final_cta(), "analyses_list": analyses_list(), "mentions_dl": mentions_dl() if page["file"] == "mentions-legales.html" else "",
+        "method_section": method_section(), "final_cta": final_cta(), "analyses_list": analyses_list(), "match_center": match_center(), "mentions_dl": mentions_dl() if page["file"] == "mentions-legales.html" else "",
     }
     def sub(m):
         name, _, arg = m.group(1).partition(":")
@@ -353,6 +365,105 @@ def analyses_list():
 {flag}<p>{esc(a["article"]["chapeau"])}</p></article>''')
         out.append(f'<h2 class="day-title">{esc(label)}</h2><div class="grid">{"".join(cards)}</div>')
     return "".join(out)
+
+# ---------- Centre des matchs (style application : dates, à la une, filtres, liste par championnat) ----------
+LEAGUE_ORDER = ["CL", "PL", "PD", "SA", "BL1", "FL1"]
+LEAGUE_SHORT = {"CL": "LDC", "PL": "PL", "PD": "LIGA", "SA": "SA", "BL1": "BL", "FL1": "L1"}
+COUNTRY_FR = {"England": "Angleterre", "Spain": "Espagne", "Italy": "Italie", "Germany": "Allemagne", "France": "France", "Europe": "Europe"}
+JOURS_COURTS = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"]
+
+def team_badge(name):
+    words = [w for w in re.split(r"[\s\-]+", name) if w and w.upper() not in ("FC", "AC", "AS", "SS", "SC", "CF", "RC", "OGC", "1.", "SSC", "US", "AFC", "CA")]
+    if len(words) == 1:
+        ini = words[0][:3].upper()
+    else:
+        ini = "".join(w[0] for w in words[:3]).upper() or name[:2].upper()
+    hue = sum(ord(c) * (i + 1) for i, c in enumerate(name)) % 360
+    return f'<span class="tb" style="--h:{hue}" aria-hidden="true">{esc(ini)}</span>'
+
+def tendance(a):
+    avis = a["article"].get("avis_jprono", "")
+    m = a["donnees"]
+    for side in ("domicile", "exterieur"):
+        if avis.startswith("Légère préférence pour " + m[side]["nom"]):
+            return "lean", "Tendance : " + m[side]["nom"]
+    if avis.startswith("Match ouvert"):
+        return "open", "Match ouvert"
+    return "info", "Analyse"
+
+def featured_score(a):
+    m = a["donnees"]
+    cl = m["faits"].get("classement") or {}
+    r = (cl.get("domicile") or {}).get("rang", 20) + (cl.get("exterieur") or {}).get("rang", 20)
+    return (0 if m["competition"]["id"] == "CL" else 1, r)
+
+def match_center():
+    if not ARTICLES:
+        return analyses_list()
+    tz = ARTICLES[-1]["donnees"]["fuseau"]
+    today = datetime.now(ZoneInfo(tz)).date()
+    keep = [a for a in ARTICLES if datetime.fromisoformat(a["donnees"]["coup_envoi_local"][:10]).date() >= today - timedelta(days=3)]
+    if not keep:
+        return analyses_list()
+    days = sorted({a["donnees"]["coup_envoi_local"][:10] for a in keep})
+    default = today.isoformat() if today.isoformat() in days else next((d for d in days if d > today.isoformat()), days[-1])
+    tabs = ""
+    for d in days:
+        dd = datetime.fromisoformat(d)
+        tabs += (f'<button type="button" class="mc-date" data-date="{d}" aria-pressed="{"true" if d == default else "false"}">'
+                 f'<small>{JOURS_COURTS[dd.weekday()]}</small><b>{dd:%d/%m}</b></button>')
+    feat, groups, leagues = "", "", {}
+    for d in days:
+        da = [a for a in keep if a["donnees"]["coup_envoi_local"][:10] == d]
+        for a in sorted(da, key=featured_score)[:5]:
+            m = a["donnees"]; kind, label = tendance(a)
+            cl = m["faits"].get("classement") or {}
+            top = m["competition"]["id"] == "CL" or all((cl.get(s) or {}).get("rang", 99) <= 6 for s in ("domicile", "exterieur"))
+            feat += f'''<article class="mc-feat" data-date="{d}" data-ko="{esc(m["coup_envoi_local"])}">
+<p class="mc-feat-top"><span class="mc-ko-f">{m["coup_envoi_local"][11:16]}</span> · {esc(m["competition"]["nom"])}{' <span class="mc-hot">Choc</span>' if top else ''}</p>
+<div class="mc-vs"><div>{team_badge(m["domicile"]["nom"])}<span>{esc(m["domicile"]["nom"])}</span></div><b>VS</b><div>{team_badge(m["exterieur"]["nom"])}<span>{esc(m["exterieur"]["nom"])}</span></div></div>
+<p class="mc-pill k-{kind}">{esc(label)}</p>
+<a class="mc-cta" href="matchs/{esc(a["slug"])}.html">Voir l'analyse JPRONO <span aria-hidden="true">→</span><span class="sr-only"> : {esc(m["domicile"]["nom"])} – {esc(m["exterieur"]["nom"])}</span></a>
+</article>'''
+        bylg = {}
+        for a in da:
+            bylg.setdefault(a["donnees"]["competition"]["id"], []).append(a)
+        for lg in sorted(bylg, key=lambda x: LEAGUE_ORDER.index(x) if x in LEAGUE_ORDER else 99):
+            c = bylg[lg][0]["donnees"]["competition"]
+            leagues[lg] = c["nom"]
+            rows = ""
+            for a in bylg[lg]:
+                m = a["donnees"]; kind, label = tendance(a)
+                h, aw = m["domicile"]["nom"], m["exterieur"]["nom"]
+                code = m["statut"]["code"]
+                fixed = STATUS_FR.get(code, "")
+                rows += f'''<article class="mc-row k-{kind}" data-ko="{esc(m["coup_envoi_local"])}" data-code="{esc(code)}" data-fid="{m["fixture_id"]}" data-q="{esc((h + " " + aw).lower())}">
+<div class="mc-time"><span class="mc-st">{esc(fixed) if fixed else m["coup_envoi_local"][11:16]}</span>
+<button type="button" class="mc-star" aria-pressed="false" aria-label="Ajouter {esc(h)} – {esc(aw)} aux favoris">★</button></div>
+<div class="mc-teams"><p>{team_badge(h)}{esc(h)}</p><p>{team_badge(aw)}{esc(aw)}</p></div>
+<div class="mc-act"><span class="mc-lab">{esc(label)}</span><a class="mc-go" href="matchs/{esc(a["slug"])}.html">Voir<span class="sr-only"> l'analyse {esc(h)} – {esc(aw)}</span> <span aria-hidden="true">›</span></a></div>
+</article>'''
+            groups += f'''<section class="mc-group" data-date="{d}" data-lg="{esc(lg)}" aria-label="{esc(c["nom"])}">
+<header class="mc-gh"><span class="mc-lgo" aria-hidden="true">{esc(LEAGUE_SHORT.get(lg, lg[:3]))}</span><div><h3>{esc(c["nom"])}</h3><p>{esc(COUNTRY_FR.get(c.get("pays") or "", c.get("pays") or ""))}<span class="mc-gdate"> · {esc(date_fr(d + "T00:00:00", False))}</span></p></div><span class="mc-count">{len(bylg[lg])}</span></header>
+{rows}</section>'''
+    lgchips = '<button type="button" class="mc-chip" data-lg="all" aria-pressed="true">Tous les championnats</button>' + "".join(
+        f'<button type="button" class="mc-chip" data-lg="{esc(k)}" aria-pressed="false">{esc(v)}</button>'
+        for k, v in sorted(leagues.items(), key=lambda kv: LEAGUE_ORDER.index(kv[0]) if kv[0] in LEAGUE_ORDER else 99))
+    return f'''<div class="mc" id="matchs" data-today="{today.isoformat()}">
+<div class="mc-dates" aria-label="Choisir le jour">{tabs}</div>
+<h2 class="mc-h">À la une</h2>
+<div class="mc-feats" tabindex="0" aria-label="Matchs à la une (faire défiler)">{feat}</div>
+<div class="mc-bar">
+<div class="mc-seg" aria-label="Filtrer par état">
+<button type="button" class="mc-f" data-f="all" aria-pressed="true">Tous</button><button type="button" class="mc-f" data-f="up" aria-pressed="false">À venir</button><button type="button" class="mc-f" data-f="live" aria-pressed="false"><i class="dot" aria-hidden="true"></i>En cours</button><button type="button" class="mc-f" data-f="done" aria-pressed="false">Terminés</button><button type="button" class="mc-f" data-f="fav" aria-pressed="false">★ Favoris</button>
+</div>
+<label class="mc-search"><span class="sr-only">Chercher une équipe</span><input type="search" id="mc-q" placeholder="Chercher une équipe…" autocomplete="off"></label>
+</div>
+<div class="mc-lgs" aria-label="Filtrer par championnat">{lgchips}</div>
+<div class="mc-list">{groups}</div>
+<p class="mc-empty" hidden>Aucun match pour ce filtre.</p>
+<p class="note mc-note">« En cours » et « Terminé » sont estimés d'après l'heure du coup d'envoi (heure de Ouagadougou). Les tendances JPRONO sont indicatives, sans garantie de résultat. 18+.</p>
+</div>'''
 
 STATUS_FR = {"PST": "Match reporté", "CANC": "Match annulé", "ABD": "Match interrompu", "SUSP": "Match suspendu",
              "AWD": "Décision administrative", "WO": "Forfait"}

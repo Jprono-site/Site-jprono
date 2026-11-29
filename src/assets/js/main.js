@@ -99,3 +99,101 @@
     });
   }
 })();
+
+/* 4. Centre des matchs : jours, filtres, recherche, favoris (enregistrés seulement sur l'appareil du visiteur) */
+(function () {
+  'use strict';
+  var mc = document.getElementById('matchs');
+  if (!mc) return;
+  document.documentElement.classList.add('js');
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || mc).querySelectorAll(sel)); };
+  var OFF = { PST: 1, CANC: 1, ABD: 1, SUSP: 1, AWD: 1, WO: 1 };
+  var favs = [];
+  try { favs = JSON.parse(localStorage.getItem('jprono-favoris') || '[]') || []; } catch (e) { favs = []; }
+  function saveFavs() { try { localStorage.setItem('jprono-favoris', JSON.stringify(favs)); } catch (e) {} }
+  var state = { f: 'all', lg: 'all', q: '' };
+  var iso = function (d) { return d.toISOString().slice(0, 10); }; // Ouagadougou = heure GMT
+  var now = new Date(), today = iso(now);
+
+  /* Libellés « Hier / Aujourd'hui / Demain » et jour sélectionné par défaut */
+  var dates = $$('.mc-date');
+  var names = {}; names[iso(new Date(now - 864e5))] = 'Hier'; names[today] = "Aujourd'hui"; names[iso(new Date(+now + 864e5))] = 'Demain';
+  dates.forEach(function (b) { if (names[b.dataset.date]) b.querySelector('small').textContent = names[b.dataset.date]; });
+  var list = dates.map(function (b) { return b.dataset.date; });
+  state.date = list.indexOf(today) > -1 ? today : (list.filter(function (d) { return d > today; })[0] || list[list.length - 1]);
+
+  function status(el) {
+    var code = el.dataset.code;
+    if (OFF[code]) return 'off';
+    var diff = (now - new Date(el.dataset.ko)) / 6e4;
+    if (code === 'FT' || diff > 115) return 'done';
+    return diff >= 0 ? 'live' : 'up';
+  }
+  function paintStatus() {
+    now = new Date();
+    $$('.mc-row').forEach(function (r) {
+      var s = status(r), st = r.querySelector('.mc-st');
+      r.dataset.s = s;
+      st.className = 'mc-st ' + s;
+      if (s === 'live') st.textContent = 'En cours';
+      else if (s === 'done') st.textContent = 'Terminé';
+      else if (s === 'up') st.textContent = r.dataset.ko.slice(11, 16);
+    });
+  }
+
+  function apply() {
+    var shown = 0, lgsOfDay = {};
+    dates.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.date === state.date)); });
+    $$('.mc-group').forEach(function (g) {
+      var dayOk = g.dataset.date === state.date;
+      if (dayOk) lgsOfDay[g.dataset.lg] = 1;
+      var n = 0;
+      $$('.mc-row', g).forEach(function (r) {
+        var ok = dayOk && (state.lg === 'all' || g.dataset.lg === state.lg) &&
+          (state.f === 'all' || (state.f === 'fav' ? favs.indexOf(r.dataset.fid) > -1 : r.dataset.s === state.f)) &&
+          (!state.q || r.dataset.q.indexOf(state.q) > -1);
+        r.hidden = !ok; if (ok) n++;
+      });
+      g.hidden = !n; shown += n;
+      g.querySelector('.mc-count').textContent = n;
+    });
+    $$('.mc-chip').forEach(function (c) {
+      c.hidden = c.dataset.lg !== 'all' && !lgsOfDay[c.dataset.lg];
+      c.setAttribute('aria-pressed', String(c.dataset.lg === state.lg));
+    });
+    var feats = $$('.mc-feat'), nf = 0;
+    feats.forEach(function (f) { var ok = f.dataset.date === state.date; f.hidden = !ok; if (ok) nf++; });
+    mc.querySelector('.mc-h').hidden = !nf;
+    mc.querySelector('.mc-feats').hidden = !nf;
+    mc.querySelector('.mc-empty').hidden = shown > 0;
+  }
+
+  dates.forEach(function (b) { b.addEventListener('click', function () { state.date = b.dataset.date; state.lg = 'all'; apply(); }); });
+  $$('.mc-f').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.f = b.dataset.f;
+      $$('.mc-f').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      apply();
+    });
+  });
+  $$('.mc-chip').forEach(function (c) { c.addEventListener('click', function () { state.lg = c.dataset.lg; apply(); }); });
+  var q = document.getElementById('mc-q');
+  if (q) q.addEventListener('input', function () { state.q = q.value.trim().toLowerCase(); apply(); });
+  $$('.mc-row').forEach(function (r) {
+    var star = r.querySelector('.mc-star'), id = r.dataset.fid;
+    var label = star.getAttribute('aria-label').replace('Ajouter ', '').replace(' aux favoris', '');
+    function paint() {
+      var on = favs.indexOf(id) > -1;
+      star.setAttribute('aria-pressed', String(on));
+      star.setAttribute('aria-label', (on ? 'Retirer ' : 'Ajouter ') + label + (on ? ' des favoris' : ' aux favoris'));
+    }
+    paint();
+    star.addEventListener('click', function () {
+      var i = favs.indexOf(id);
+      if (i > -1) favs.splice(i, 1); else favs.push(id);
+      saveFavs(); paint(); if (state.f === 'fav') apply();
+    });
+  });
+  paintStatus(); apply();
+  setInterval(function () { paintStatus(); apply(); }, 60000);
+})();
