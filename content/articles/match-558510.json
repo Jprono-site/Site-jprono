@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558510,
+  "slug": "2026-11-30-cagliari-milan-558510",
+  "statut": "publie",
+  "cree_le": "2026-11-30T08:23:18+00:00",
+  "mis_a_jour_le": "2026-11-30T08:23:18+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558510,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-30T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 104,
+      "nom": "Cagliari"
+    },
+    "exterieur": {
+      "id": 98,
+      "nom": "Milan"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 16,
+          "joues": 12,
+          "diff_buts": -7,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 5,
+          "points": 27,
+          "joues": 12,
+          "diff_buts": 14,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 4,
+          "buts_encaisses": 10,
+          "sequence": "DDDVD",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Bologna",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-27",
+              "adversaire": "Roma",
+              "lieu": "extérieur",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Lazio",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Frosinone",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Como 1907",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 14,
+          "buts_encaisses": 7,
+          "sequence": "VDVVV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Udinese",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-28",
+              "adversaire": "Bologna",
+              "lieu": "domicile",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Inter",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Genoa",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Frosinone",
+              "lieu": "domicile",
+              "score": "5-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-29&dateTo=2026-12-01",
+        "recupere_le": "2026-11-30T08:22:28+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-11-30T08:22:33+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/104/matches?status=FINISHED&dateFrom=2026-09-16&dateTo=2026-11-29",
+        "recupere_le": "2026-11-30T08:22:52+00:00",
+        "objet": "forme Cagliari"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/98/matches?status=FINISHED&dateFrom=2026-09-16&dateTo=2026-11-29",
+        "recupere_le": "2026-11-30T08:22:59+00:00",
+        "objet": "forme Milan"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Cagliari – Milan : aperçu du match de Serie A",
+    "chapeau": "Cagliari reçoit Milan en Serie A (13e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Serie A entre Cagliari, qui joue à domicile, et Milan. Étape : 13e journée.",
+    "points_cles": [
+      "Cagliari est 11e avec 16 points, Milan est 5e avec 27 points.",
+      "Cagliari : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 10 encaissés).",
+      "Milan : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (14 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Cagliari reçoit, ce qui lui donne l'avantage du terrain.",
+      "Milan arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Milan, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "fe13433a99826fce",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

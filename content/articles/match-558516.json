@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558516,
+  "slug": "2026-11-30-lecce-atalanta-558516",
+  "statut": "publie",
+  "cree_le": "2026-11-30T08:23:18+00:00",
+  "mis_a_jour_le": "2026-11-30T08:23:18+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558516,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-30T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 5890,
+      "nom": "Lecce"
+    },
+    "exterieur": {
+      "id": 102,
+      "nom": "Atalanta"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 15,
+          "points": 10,
+          "joues": 12,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 12,
+          "points": 15,
+          "joues": 12,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 3,
+          "buts_encaisses": 13,
+          "sequence": "DDDND",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Juventus",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-29",
+              "adversaire": "Frosinone",
+              "lieu": "extérieur",
+              "score": "1-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Genoa",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Torino",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Lazio",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 11,
+          "buts_encaisses": 13,
+          "sequence": "NNDVN",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Frosinone",
+              "lieu": "domicile",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-29",
+              "adversaire": "Fiorentina",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Parma",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Monza",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Inter",
+              "lieu": "domicile",
+              "score": "4-4",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-29&dateTo=2026-12-01",
+        "recupere_le": "2026-11-30T08:22:28+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-11-30T08:22:33+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5890/matches?status=FINISHED&dateFrom=2026-09-16&dateTo=2026-11-29",
+        "recupere_le": "2026-11-30T08:22:39+00:00",
+        "objet": "forme Lecce"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/102/matches?status=FINISHED&dateFrom=2026-09-16&dateTo=2026-11-29",
+        "recupere_le": "2026-11-30T08:22:46+00:00",
+        "objet": "forme Atalanta"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Lecce – Atalanta : aperçu du match de Serie A",
+    "chapeau": "Lecce reçoit Atalanta en Serie A (13e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Serie A entre Lecce, qui joue à domicile, et Atalanta. Étape : 13e journée.",
+    "points_cles": [
+      "Lecce est 15e avec 10 points, Atalanta est 12e avec 15 points.",
+      "Lecce : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 13 encaissés).",
+      "Atalanta : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (11 buts marqués, 13 encaissés)."
+    ],
+    "facteurs": [
+      "Lecce reçoit, ce qui lui donne l'avantage du terrain.",
+      "Atalanta arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Atalanta, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "b283f4a6029605d1",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

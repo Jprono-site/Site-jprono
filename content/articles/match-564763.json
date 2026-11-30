@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564763,
+  "slug": "2026-11-30-espanyol-getafe-564763",
+  "statut": "publie",
+  "cree_le": "2026-11-30T08:23:18+00:00",
+  "mis_a_jour_le": "2026-11-30T08:23:18+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564763,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-11-30T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 80,
+      "nom": "Espanyol"
+    },
+    "exterieur": {
+      "id": 82,
+      "nom": "Getafe"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 12,
+          "points": 15,
+          "joues": 13,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 18,
+          "points": 12,
+          "joues": 13,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 3,
+          "buts_encaisses": 3,
+          "sequence": "DDVNV",
+          "detail": [
+            {
+              "date": "2026-10-17",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-24",
+              "adversaire": "Santander",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-30",
+              "adversaire": "Villarreal",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Deportivo",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "Athletic",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 4,
+          "buts_encaisses": 11,
+          "sequence": "NDVDD",
+          "detail": [
+            {
+              "date": "2026-10-19",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-25",
+              "adversaire": "Athletic",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Sevilla FC",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Villarreal",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-11-29&dateTo=2026-12-01",
+        "recupere_le": "2026-11-30T08:22:28+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-11-30T08:23:05+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/80/matches?status=FINISHED&dateFrom=2026-09-16&dateTo=2026-11-29",
+        "recupere_le": "2026-11-30T08:23:12+00:00",
+        "objet": "forme Espanyol"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/82/matches?status=FINISHED&dateFrom=2026-09-16&dateTo=2026-11-29",
+        "recupere_le": "2026-11-30T08:23:18+00:00",
+        "objet": "forme Getafe"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Espanyol – Getafe : aperçu du match de La Liga",
+    "chapeau": "Affiche de La Liga (14e journée) : Espanyol accueille Getafe. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de La Liga entre Espanyol, qui joue à domicile, et Getafe. Étape : 14e journée.",
+    "points_cles": [
+      "Espanyol est 12e avec 15 points, Getafe est 18e avec 12 points.",
+      "Espanyol : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 3 encaissés).",
+      "Getafe : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 11 encaissés)."
+    ],
+    "facteurs": [
+      "Espanyol reçoit, ce qui lui donne l'avantage du terrain.",
+      "Espanyol arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Espanyol, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "712cc4ec02514a74",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
