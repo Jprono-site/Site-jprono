@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560670,
+  "slug": "2026-12-02-newcastle-man-united-560670",
+  "statut": "publie",
+  "cree_le": "2026-12-02T09:16:20+00:00",
+  "mis_a_jour_le": "2026-12-02T09:16:20+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560670,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-02T20:15:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 67,
+      "nom": "Newcastle"
+    },
+    "exterieur": {
+      "id": 66,
+      "nom": "Man United"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 12,
+          "points": 16,
+          "joues": 12,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 19,
+          "points": 8,
+          "joues": 12,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 6,
+          "buts_encaisses": 4,
+          "sequence": "VDNNV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Crystal Palace",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Everton",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Fulham",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Arsenal",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Brighton Hove",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 9,
+          "buts_encaisses": 16,
+          "sequence": "VNDND",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Aston Villa",
+              "lieu": "domicile",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Liverpool",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Sporting CP",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Brentford",
+              "lieu": "domicile",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-01&dateTo=2026-12-03",
+        "recupere_le": "2026-12-02T09:13:58+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-02T09:14:23+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/67/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:15:21+00:00",
+        "objet": "forme Newcastle"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/66/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:15:28+00:00",
+        "objet": "forme Man United"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Newcastle – Man United : aperçu du match de Premier League",
+    "chapeau": "Newcastle reçoit Man United en Premier League (13e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Premier League entre Newcastle, qui joue à domicile, et Man United. Étape : 13e journée.",
+    "points_cles": [
+      "Newcastle est 12e avec 16 points, Man United est 19e avec 8 points.",
+      "Newcastle : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 4 encaissés).",
+      "Man United : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 16 encaissés)."
+    ],
+    "facteurs": [
+      "Newcastle reçoit, ce qui lui donne l'avantage du terrain.",
+      "Newcastle arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Newcastle, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "2f4c1df3843d01a2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

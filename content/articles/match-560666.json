@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560666,
+  "slug": "2026-12-02-aston-villa-everton-560666",
+  "statut": "publie",
+  "cree_le": "2026-12-02T09:16:20+00:00",
+  "mis_a_jour_le": "2026-12-02T09:16:20+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560666,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-02T20:15:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 58,
+      "nom": "Aston Villa"
+    },
+    "exterieur": {
+      "id": 62,
+      "nom": "Everton"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 13,
+          "points": 15,
+          "joues": 12,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 17,
+          "joues": 12,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 3,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 10,
+          "sequence": "DNNDN",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Man United",
+              "lieu": "extérieur",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Galatasaray",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Ipswich Town",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 8,
+          "sequence": "DVVDN",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Newcastle",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Coventry City",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Brentford",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-01&dateTo=2026-12-03",
+        "recupere_le": "2026-12-02T09:13:58+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-02T09:14:23+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/58/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:15:34+00:00",
+        "objet": "forme Aston Villa"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/62/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:15:41+00:00",
+        "objet": "forme Everton"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Aston Villa – Everton : aperçu du match de Premier League",
+    "chapeau": "Everton se déplace chez Aston Villa en Premier League (13e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Premier League entre Aston Villa, qui joue à domicile, et Everton. Étape : 13e journée.",
+    "points_cles": [
+      "Aston Villa est 13e avec 15 points, Everton est 10e avec 17 points.",
+      "Aston Villa : 0 victoire(s), 3 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 10 encaissés).",
+      "Everton : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Aston Villa reçoit, ce qui lui donne l'avantage du terrain.",
+      "Everton arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Everton, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "b5d363aff36466d9",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

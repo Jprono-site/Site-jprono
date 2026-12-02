@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560665,
+  "slug": "2026-12-02-chelsea-crystal-palace-560665",
+  "statut": "publie",
+  "cree_le": "2026-12-02T09:16:20+00:00",
+  "mis_a_jour_le": "2026-12-02T09:16:20+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560665,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-02T19:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 61,
+      "nom": "Chelsea"
+    },
+    "exterieur": {
+      "id": 354,
+      "nom": "Crystal Palace"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 16,
+          "joues": 12,
+          "diff_buts": -1,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 20,
+          "points": 7,
+          "joues": 12,
+          "diff_buts": -16,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 5,
+          "buts_encaisses": 10,
+          "sequence": "DVDDD",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Tottenham",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Sunderland",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "1-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Nottingham",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 0,
+          "defaites": 5,
+          "buts_marques": 5,
+          "buts_encaisses": 13,
+          "sequence": "DDDDD",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Newcastle",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Tottenham",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Coventry City",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Hull City",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-01&dateTo=2026-12-03",
+        "recupere_le": "2026-12-02T09:13:58+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-02T09:14:23+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/61/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:15:08+00:00",
+        "objet": "forme Chelsea"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/354/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:15:15+00:00",
+        "objet": "forme Crystal Palace"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Chelsea – Crystal Palace : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (13e journée) : Chelsea accueille Crystal Palace. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Chelsea, qui joue à domicile, et Crystal Palace. Étape : 13e journée.",
+    "points_cles": [
+      "Chelsea est 11e avec 16 points, Crystal Palace est 20e avec 7 points.",
+      "Chelsea : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 10 encaissés).",
+      "Crystal Palace : 0 victoire(s), 0 nul(s), 5 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 13 encaissés)."
+    ],
+    "facteurs": [
+      "Chelsea reçoit, ce qui lui donne l'avantage du terrain.",
+      "Chelsea arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Chelsea, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "4b2be56815009dcd",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
