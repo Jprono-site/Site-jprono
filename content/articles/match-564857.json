@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564857,
+  "slug": "2026-12-02-barca-atleti-564857",
+  "statut": "publie",
+  "cree_le": "2026-12-02T09:16:20+00:00",
+  "mis_a_jour_le": "2026-12-02T09:16:20+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564857,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "23e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-02T20:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 81,
+      "nom": "Barça"
+    },
+    "exterieur": {
+      "id": 78,
+      "nom": "Atleti"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 1,
+          "points": 39,
+          "joues": 14,
+          "diff_buts": 40,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 2,
+          "points": 34,
+          "joues": 14,
+          "diff_buts": 17,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 5,
+          "nuls": 0,
+          "defaites": 0,
+          "buts_marques": 17,
+          "buts_encaisses": 5,
+          "sequence": "VVVVV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Aston Villa",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Atleti",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Villarreal",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Sabah FK",
+              "lieu": "extérieur",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Deportivo",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 9,
+          "buts_encaisses": 6,
+          "sequence": "DDVVV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Barça",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Getafe",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Viking",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Elche",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-01&dateTo=2026-12-03",
+        "recupere_le": "2026-12-02T09:13:58+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-02T09:14:03+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/81/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:16:13+00:00",
+        "objet": "forme Barça"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/78/matches?status=FINISHED&dateFrom=2026-09-18&dateTo=2026-12-01",
+        "recupere_le": "2026-12-02T09:16:20+00:00",
+        "objet": "forme Atleti"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Barça – Atleti : aperçu du match de La Liga",
+    "chapeau": "Atleti se déplace chez Barça en La Liga (23e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Barça, qui joue à domicile, et Atleti. Étape : 23e journée.",
+    "points_cles": [
+      "Barça est 1e avec 39 points, Atleti est 2e avec 34 points.",
+      "Barça : 5 victoire(s), 0 nul(s), 0 défaite(s) sur ses 5 derniers matchs (17 buts marqués, 5 encaissés).",
+      "Atleti : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Barça reçoit, ce qui lui donne l'avantage du terrain.",
+      "Barça arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Barça, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "dc4376bfdc6bc044",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
