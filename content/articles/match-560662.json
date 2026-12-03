@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560662,
+  "slug": "2026-12-03-tottenham-fulham-560662",
+  "statut": "publie",
+  "cree_le": "2026-12-03T09:22:28+00:00",
+  "mis_a_jour_le": "2026-12-03T09:22:28+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560662,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-03T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 73,
+      "nom": "Tottenham"
+    },
+    "exterieur": {
+      "id": 63,
+      "nom": "Fulham"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 18,
+          "joues": 12,
+          "diff_buts": 3,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 11,
+          "joues": 12,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 1,
+          "sequence": "VVDVV",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Chelsea",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Leeds United",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Ipswich Town",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Sunderland",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 5,
+          "buts_encaisses": 5,
+          "sequence": "VNNND",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Coventry City",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Newcastle",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Man City",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Bournemouth",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-02&dateTo=2026-12-04",
+        "recupere_le": "2026-12-03T09:22:09+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-03T09:22:15+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/73/matches?status=FINISHED&dateFrom=2026-09-19&dateTo=2026-12-02",
+        "recupere_le": "2026-12-03T09:22:21+00:00",
+        "objet": "forme Tottenham"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/63/matches?status=FINISHED&dateFrom=2026-09-19&dateTo=2026-12-02",
+        "recupere_le": "2026-12-03T09:22:28+00:00",
+        "objet": "forme Fulham"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Tottenham – Fulham : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (13e journée) : Tottenham accueille Fulham. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Tottenham, qui joue à domicile, et Fulham. Étape : 13e journée.",
+    "points_cles": [
+      "Tottenham est 11e avec 18 points, Fulham est 17e avec 11 points.",
+      "Tottenham : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 1 encaissés).",
+      "Fulham : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "Tottenham reçoit, ce qui lui donne l'avantage du terrain.",
+      "Tottenham arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Tottenham, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "25b2ae781549b056",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
