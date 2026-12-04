@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558502,
+  "slug": "2026-12-04-bologna-roma-558502",
+  "statut": "publie",
+  "cree_le": "2026-12-04T08:11:16+00:00",
+  "mis_a_jour_le": "2026-12-04T08:11:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558502,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-04T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 103,
+      "nom": "Bologna"
+    },
+    "exterieur": {
+      "id": 100,
+      "nom": "Roma"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 9,
+          "points": 19,
+          "joues": 13,
+          "diff_buts": 2,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 2,
+          "points": 33,
+          "joues": 13,
+          "diff_buts": 29,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 2,
+          "defaites": 0,
+          "buts_marques": 9,
+          "buts_encaisses": 5,
+          "sequence": "VVVNN",
+          "detail": [
+            {
+              "date": "2026-10-28",
+              "adversaire": "Milan",
+              "lieu": "extérieur",
+              "score": "4-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Monza",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Parma",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Udinese",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Venezia FC",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 16,
+          "buts_encaisses": 6,
+          "sequence": "DVVNV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Man United",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Sassuolo",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Parma",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "PSG",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Monza",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-03&dateTo=2026-12-05",
+        "recupere_le": "2026-12-04T08:09:59+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-04T08:10:23+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/103/matches?status=FINISHED&dateFrom=2026-09-20&dateTo=2026-12-03",
+        "recupere_le": "2026-12-04T08:10:30+00:00",
+        "objet": "forme Bologna"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/100/matches?status=FINISHED&dateFrom=2026-09-20&dateTo=2026-12-03",
+        "recupere_le": "2026-12-04T08:10:37+00:00",
+        "objet": "forme Roma"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Bologna – Roma : aperçu du match de Serie A",
+    "chapeau": "Affiche de Serie A (14e journée) : Bologna accueille Roma. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Serie A entre Bologna, qui joue à domicile, et Roma. Étape : 14e journée.",
+    "points_cles": [
+      "Bologna est 9e avec 19 points, Roma est 2e avec 33 points.",
+      "Bologna : 3 victoire(s), 2 nul(s), 0 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 5 encaissés).",
+      "Roma : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (16 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Bologna reçoit, ce qui lui donne l'avantage du terrain.",
+      "Bologna arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Bologna, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "e27276f0929310fa",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

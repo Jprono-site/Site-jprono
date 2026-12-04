@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559609,
+  "slug": "2026-12-04-toulouse-psg-559609",
+  "statut": "publie",
+  "cree_le": "2026-12-04T08:11:16+00:00",
+  "mis_a_jour_le": "2026-12-04T08:11:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559609,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-04T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 511,
+      "nom": "Toulouse"
+    },
+    "exterieur": {
+      "id": 524,
+      "nom": "PSG"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 10,
+          "points": 17,
+          "joues": 12,
+          "diff_buts": 2,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 1,
+          "points": 29,
+          "joues": 12,
+          "diff_buts": 15,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 6,
+          "sequence": "NDVNV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Troyes",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Marseille",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Strasbourg",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "RC Lens",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Stade Rennais",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 14,
+          "buts_encaisses": 4,
+          "sequence": "VVVNV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Villarreal",
+              "lieu": "extérieur",
+              "score": "6-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Troyes",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Nice",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Lorient",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-03&dateTo=2026-12-05",
+        "recupere_le": "2026-12-04T08:09:59+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-04T08:10:43+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/511/matches?status=FINISHED&dateFrom=2026-09-20&dateTo=2026-12-03",
+        "recupere_le": "2026-12-04T08:10:49+00:00",
+        "objet": "forme Toulouse"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/524/matches?status=FINISHED&dateFrom=2026-09-20&dateTo=2026-12-03",
+        "recupere_le": "2026-12-04T08:10:56+00:00",
+        "objet": "forme PSG"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Toulouse – PSG : aperçu du match de Ligue 1",
+    "chapeau": "Affiche de Ligue 1 (13e journée) : Toulouse accueille PSG. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue 1 entre Toulouse, qui joue à domicile, et PSG. Étape : 13e journée.",
+    "points_cles": [
+      "Toulouse est 10e avec 17 points, PSG est 1e avec 29 points.",
+      "Toulouse : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 6 encaissés).",
+      "PSG : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (14 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Toulouse reçoit, ce qui lui donne l'avantage du terrain.",
+      "PSG arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour PSG, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "a695b22f0394ae3d",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
