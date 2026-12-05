@@ -3,7 +3,7 @@
   "slug": "2026-12-05-leeds-united-ipswich-town-560674",
   "statut": "publie",
   "cree_le": "2026-12-05T08:02:42+00:00",
-  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 560674,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "En cours"
     },
     "domicile": {
       "id": 341,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
-        "recupere_le": "2026-12-05T07:56:46+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/PL/standings",
         "recupere_le": "2026-12-05T07:56:51+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/349/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
         "recupere_le": "2026-12-05T07:59:08+00:00",
         "objet": "forme Ipswich Town"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Leeds United, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
   },
-  "hash": "d626290d7738415e",
+  "hash": "9a56c16c55843e44",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
   "validation_requise": false
 }

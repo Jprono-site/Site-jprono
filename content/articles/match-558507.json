@@ -3,7 +3,7 @@
   "slug": "2026-12-05-monza-como-1907-558507",
   "statut": "publie",
   "cree_le": "2026-12-05T08:02:42+00:00",
-  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 558507,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 5911,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
-        "recupere_le": "2026-12-05T07:56:46+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/SA/standings",
         "recupere_le": "2026-12-05T07:57:30+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/7397/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
         "recupere_le": "2026-12-05T07:57:43+00:00",
         "objet": "forme Como 1907"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Como 1907, plus en forme récemment, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "87d4357bc8c15a81",
+  "hash": "48ff3e03b9a576bf",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : Programmé → Terminé"
+      ]
+    }
+  ],
   "validation_requise": false
 }

@@ -3,7 +3,7 @@
   "slug": "2026-12-05-chelsea-liverpool-560676",
   "statut": "publie",
   "cree_le": "2026-12-05T08:02:42+00:00",
-  "mis_a_jour_le": "2026-12-05T13:13:22+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 560676,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "LIVE",
-      "libelle": "En cours"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 61,
@@ -163,7 +163,7 @@
       {
         "source": "football-data.org",
         "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
-        "recupere_le": "2026-12-05T13:13:22+00:00",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
         "objet": "programme du jour"
       }
     ],
@@ -191,7 +191,7 @@
     "avis_jprono": "Légère préférence pour Liverpool, plus en forme récemment, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "8b606f5ec8659f30",
+  "hash": "732164cae2808d40",
   "controles": [],
   "notes_redaction": [],
   "historique": [
@@ -199,6 +199,12 @@
       "date": "2026-12-05T13:13:22+00:00",
       "changements": [
         "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
       ]
     }
   ],

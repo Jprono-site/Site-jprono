@@ -3,7 +3,7 @@
   "slug": "2026-12-05-man-united-coventry-city-560673",
   "statut": "publie",
   "cree_le": "2026-12-05T08:02:42+00:00",
-  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 560673,
@@ -14,12 +14,12 @@
       "tour": "14e journée"
     },
     "saison": "2026",
-    "coup_envoi_local": "2026-12-05T15:00:00+00:00",
+    "coup_envoi_local": "2026-12-05T16:35:00+00:00",
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "En cours"
     },
     "domicile": {
       "id": 66,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
-        "recupere_le": "2026-12-05T07:56:46+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/PL/standings",
         "recupere_le": "2026-12-05T07:56:51+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/1076/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
         "recupere_le": "2026-12-05T07:59:47+00:00",
         "objet": "forme Coventry City"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,18 @@
     "avis_jprono": "Légère préférence pour Coventry City, plus en forme récemment, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "f832fa7fb02c23db",
+  "hash": "4bab9b10cb0026d6",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
-  "validation_requise": false
+  "historique": [
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Horaire modifié : 15:00 → 16:35",
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
+  "validation_requise": false,
+  "bandeau": "Horaire modifié : nouveau coup d'envoi à 16h35. Le texte ci-dessous a été rédigé avant ce changement."
 }
