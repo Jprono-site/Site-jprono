@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565881,
+  "slug": "2026-12-05-freiburg-hoffenheim-565881",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565881,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 17,
+      "nom": "Freiburg"
+    },
+    "exterieur": {
+      "id": 2,
+      "nom": "Hoffenheim"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 3,
+          "points": 23,
+          "joues": 11,
+          "diff_buts": 11,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 15,
+          "points": 12,
+          "joues": 11,
+          "diff_buts": -6,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 6,
+          "sequence": "DVVVN",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Augsburg",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Union Berlin",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Elversberg",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "RB Leipzig",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 5,
+          "buts_encaisses": 8,
+          "sequence": "VDVDD",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Leverkusen",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Bremen",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Schalke",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Frankfurt",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Augsburg",
+              "lieu": "domicile",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-05T07:57:49+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/17/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:58:35+00:00",
+        "objet": "forme Freiburg"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/2/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:58:41+00:00",
+        "objet": "forme Hoffenheim"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Freiburg – Hoffenheim : aperçu du match de Bundesliga",
+    "chapeau": "Freiburg reçoit Hoffenheim en Bundesliga (12e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Bundesliga entre Freiburg, qui joue à domicile, et Hoffenheim. Étape : 12e journée.",
+    "points_cles": [
+      "Freiburg est 3e avec 23 points, Hoffenheim est 15e avec 12 points.",
+      "Freiburg : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 6 encaissés).",
+      "Hoffenheim : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Freiburg reçoit, ce qui lui donne l'avantage du terrain.",
+      "Freiburg arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Freiburg, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "5cf2a368d21f021a",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
