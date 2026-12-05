@@ -3,7 +3,7 @@
   "slug": "2026-12-05-santander-deportivo-564772",
   "statut": "publie",
   "cree_le": "2026-12-05T08:02:42+00:00",
-  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T13:13:22+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 564772,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "En cours"
     },
     "domicile": {
       "id": 5335,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
-        "recupere_le": "2026-12-05T07:56:46+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/PD/standings",
         "recupere_le": "2026-12-05T07:57:10+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/560/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
         "recupere_le": "2026-12-05T07:57:24+00:00",
         "objet": "forme Deportivo"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T13:13:22+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Santander, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
   },
-  "hash": "3b40e48447d868c8",
+  "hash": "ee929bcb163e0dda",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-05T13:13:22+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
   "validation_requise": false
 }
