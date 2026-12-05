@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560677,
+  "slug": "2026-12-05-brentford-man-city-560677",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560677,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 402,
+      "nom": "Brentford"
+    },
+    "exterieur": {
+      "id": 65,
+      "nom": "Man City"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 6,
+          "points": 21,
+          "joues": 13,
+          "diff_buts": 13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 2,
+          "points": 26,
+          "joues": 13,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 11,
+          "buts_encaisses": 3,
+          "sequence": "VDVVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Nottingham",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Brighton Hove",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Everton",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Man United",
+              "lieu": "extérieur",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Arsenal",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 8,
+          "sequence": "DNNNV",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Nottingham",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Fulham",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-05T07:56:51+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/402/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:02:23+00:00",
+        "objet": "forme Brentford"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/65/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:02:29+00:00",
+        "objet": "forme Man City"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Brentford – Man City : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (14e journée) : Brentford accueille Man City. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Brentford, qui joue à domicile, et Man City. Étape : 14e journée.",
+    "points_cles": [
+      "Brentford est 6e avec 21 points, Man City est 2e avec 26 points.",
+      "Brentford : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (11 buts marqués, 3 encaissés).",
+      "Man City : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Brentford reçoit, ce qui lui donne l'avantage du terrain.",
+      "Brentford arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Brentford, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "080126cc9b021ad5",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

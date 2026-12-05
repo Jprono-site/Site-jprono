@@ -1,0 +1,198 @@
+{
+  "fixture_id": 559611,
+  "slug": "2026-12-05-paris-fc-le-mans-559611",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559611,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 1045,
+      "nom": "Paris FC"
+    },
+    "exterieur": {
+      "id": 535,
+      "nom": "Le Mans"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 2,
+          "points": 23,
+          "joues": 12,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 13,
+          "points": 14,
+          "joues": 12,
+          "diff_buts": -5,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 9,
+          "buts_encaisses": 4,
+          "sequence": "DVVVD",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "RC Lens",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Monaco",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Auxerre",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Angers SCO",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Brest",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 7,
+          "sequence": "NDNVV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Auxerre",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Troyes",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Monaco",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Marseille",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Lille",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-05T08:00:06+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/1045/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:01:17+00:00",
+        "objet": "forme Paris FC"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/535/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:01:24+00:00",
+        "objet": "forme Le Mans"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Paris FC – Le Mans : aperçu du match de Ligue 1",
+    "chapeau": "Paris FC reçoit Le Mans en Ligue 1 (13e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue 1 entre Paris FC, qui joue à domicile, et Le Mans. Étape : 13e journée.",
+    "points_cles": [
+      "Paris FC est 2e avec 23 points, Le Mans est 13e avec 14 points.",
+      "Paris FC : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 4 encaissés).",
+      "Le Mans : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Paris FC reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "6e8a76d7ea9f0b33",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

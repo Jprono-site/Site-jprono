@@ -1,0 +1,198 @@
+{
+  "fixture_id": 565883,
+  "slug": "2026-12-05-augsburg-1-fc-koln-565883",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565883,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 16,
+      "nom": "Augsburg"
+    },
+    "exterieur": {
+      "id": 1,
+      "nom": "1. FC Köln"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 8,
+          "points": 15,
+          "joues": 11,
+          "diff_buts": 6,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 13,
+          "joues": 11,
+          "diff_buts": 1,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 11,
+          "buts_encaisses": 9,
+          "sequence": "NDDVV",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Union Berlin",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Freiburg",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "RB Leipzig",
+              "lieu": "extérieur",
+              "score": "2-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Mainz",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Hoffenheim",
+              "lieu": "extérieur",
+              "score": "4-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 4,
+          "sequence": "NNDNV",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Schalke",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Union Berlin",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Leverkusen",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "Bayern",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Elversberg",
+              "lieu": "domicile",
+              "score": "5-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-05T07:57:49+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/16/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:58:22+00:00",
+        "objet": "forme Augsburg"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/1/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:58:29+00:00",
+        "objet": "forme 1. FC Köln"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Augsburg – 1. FC Köln : aperçu du match de Bundesliga",
+    "chapeau": "1. FC Köln se déplace chez Augsburg en Bundesliga (12e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Bundesliga entre Augsburg, qui joue à domicile, et 1. FC Köln. Étape : 12e journée.",
+    "points_cles": [
+      "Augsburg est 8e avec 15 points, 1. FC Köln est 10e avec 13 points.",
+      "Augsburg : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (11 buts marqués, 9 encaissés).",
+      "1. FC Köln : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Augsburg reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "3bf032c783917150",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
