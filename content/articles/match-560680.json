@@ -1,0 +1,198 @@
+{
+  "fixture_id": 560680,
+  "slug": "2026-12-05-nottingham-brighton-hove-560680",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560680,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 351,
+      "nom": "Nottingham"
+    },
+    "exterieur": {
+      "id": 397,
+      "nom": "Brighton Hove"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 15,
+          "points": 13,
+          "joues": 13,
+          "diff_buts": -5,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 4,
+          "points": 23,
+          "joues": 13,
+          "diff_buts": 16,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 7,
+          "buts_encaisses": 8,
+          "sequence": "DVDVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Brentford",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Man City",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Bournemouth",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Chelsea",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Hull City",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 3,
+          "buts_encaisses": 3,
+          "sequence": "VVDDN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Man City",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Brentford",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Hull City",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Newcastle",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Bournemouth",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-05T07:56:51+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/351/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:00:39+00:00",
+        "objet": "forme Nottingham"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/397/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:00:45+00:00",
+        "objet": "forme Brighton Hove"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Nottingham – Brighton Hove : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (14e journée) : Nottingham accueille Brighton Hove. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Nottingham, qui joue à domicile, et Brighton Hove. Étape : 14e journée.",
+    "points_cles": [
+      "Nottingham est 15e avec 13 points, Brighton Hove est 4e avec 23 points.",
+      "Nottingham : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 8 encaissés).",
+      "Brighton Hove : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 3 encaissés)."
+    ],
+    "facteurs": [
+      "Nottingham reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "928b30e113cd96ed",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

@@ -1,0 +1,206 @@
+{
+  "fixture_id": 565879,
+  "slug": "2026-12-05-rb-leipzig-mainz-565879",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565879,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "FT",
+      "libelle": "Terminé"
+    },
+    "domicile": {
+      "id": 721,
+      "nom": "RB Leipzig"
+    },
+    "exterieur": {
+      "id": 15,
+      "nom": "Mainz"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 4,
+          "points": 22,
+          "joues": 11,
+          "diff_buts": 18,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 12,
+          "points": 13,
+          "joues": 11,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 17,
+          "buts_encaisses": 9,
+          "sequence": "DVVVN",
+          "detail": [
+            {
+              "date": "2026-11-04",
+              "adversaire": "Man City",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Augsburg",
+              "lieu": "domicile",
+              "score": "5-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Union Berlin",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "RC Lens",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Freiburg",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 7,
+          "buts_encaisses": 13,
+          "sequence": "DDDDV",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Bremen",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-30",
+              "adversaire": "Elversberg",
+              "lieu": "extérieur",
+              "score": "1-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Augsburg",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Union Berlin",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-05T07:57:49+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/721/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:58:09+00:00",
+        "objet": "forme RB Leipzig"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/15/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:58:16+00:00",
+        "objet": "forme Mainz"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "RB Leipzig – Mainz : aperçu du match de Bundesliga",
+    "chapeau": "Affiche de Bundesliga (12e journée) : RB Leipzig accueille Mainz. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Bundesliga entre RB Leipzig, qui joue à domicile, et Mainz. Étape : 12e journée.",
+    "points_cles": [
+      "RB Leipzig est 4e avec 22 points, Mainz est 12e avec 13 points.",
+      "RB Leipzig : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (17 buts marqués, 9 encaissés).",
+      "Mainz : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 13 encaissés)."
+    ],
+    "facteurs": [
+      "RB Leipzig reçoit, ce qui lui donne l'avantage du terrain.",
+      "RB Leipzig arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour RB Leipzig, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "e3faec4292da4402",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : Programmé → Terminé"
+      ]
+    }
+  ],
+  "validation_requise": false
+}

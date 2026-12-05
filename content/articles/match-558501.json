@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558501,
+  "slug": "2026-12-05-frosinone-inter-558501",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558501,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T17:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 470,
+      "nom": "Frosinone"
+    },
+    "exterieur": {
+      "id": 108,
+      "nom": "Inter"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 6,
+          "points": 23,
+          "joues": 13,
+          "diff_buts": 8,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 3,
+          "points": 32,
+          "joues": 13,
+          "diff_buts": 19,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 11,
+          "buts_encaisses": 7,
+          "sequence": "VVDDV",
+          "detail": [
+            {
+              "date": "2026-10-29",
+              "adversaire": "Lecce",
+              "lieu": "domicile",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Torino",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Cagliari",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Milan",
+              "lieu": "extérieur",
+              "score": "1-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Parma",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 15,
+          "buts_encaisses": 4,
+          "sequence": "VVNVV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Feyenoord",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Como 1907",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Atalanta",
+              "lieu": "extérieur",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Genoa",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-05T07:57:30+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/470/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:00:26+00:00",
+        "objet": "forme Frosinone"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/108/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:00:32+00:00",
+        "objet": "forme Inter"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Frosinone – Inter : aperçu du match de Serie A",
+    "chapeau": "Frosinone reçoit Inter en Serie A (14e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Serie A entre Frosinone, qui joue à domicile, et Inter. Étape : 14e journée.",
+    "points_cles": [
+      "Frosinone est 6e avec 23 points, Inter est 3e avec 32 points.",
+      "Frosinone : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (11 buts marqués, 7 encaissés).",
+      "Inter : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (15 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Frosinone reçoit, ce qui lui donne l'avantage du terrain.",
+      "Inter arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Inter, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "709c08d1f3418d99",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

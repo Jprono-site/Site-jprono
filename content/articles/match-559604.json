@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559604,
+  "slug": "2026-12-05-monaco-angers-sco-559604",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559604,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 548,
+      "nom": "Monaco"
+    },
+    "exterieur": {
+      "id": 532,
+      "nom": "Angers SCO"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 8,
+          "points": 20,
+          "joues": 12,
+          "diff_buts": 4,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 8,
+          "joues": 12,
+          "diff_buts": -17,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 7,
+          "sequence": "NDNNV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Lille",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Paris FC",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Le Mans",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Auxerre",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Olympique Lyon",
+              "lieu": "extérieur",
+              "score": "3-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 2,
+          "buts_encaisses": 13,
+          "sequence": "NDDDD",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Lorient",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Olympique Lyon",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Nice",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Paris FC",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "RC Lens",
+              "lieu": "domicile",
+              "score": "2-5",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-05T08:00:06+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/548/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:02:10+00:00",
+        "objet": "forme Monaco"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/532/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:02:16+00:00",
+        "objet": "forme Angers SCO"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Monaco – Angers SCO : aperçu du match de Ligue 1",
+    "chapeau": "Angers SCO se déplace chez Monaco en Ligue 1 (13e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue 1 entre Monaco, qui joue à domicile, et Angers SCO. Étape : 13e journée.",
+    "points_cles": [
+      "Monaco est 8e avec 20 points, Angers SCO est 17e avec 8 points.",
+      "Monaco : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 7 encaissés).",
+      "Angers SCO : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 13 encaissés)."
+    ],
+    "facteurs": [
+      "Monaco reçoit, ce qui lui donne l'avantage du terrain.",
+      "Monaco arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Monaco, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "bbaae8d0108fab1f",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

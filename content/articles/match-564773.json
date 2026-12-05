@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564773,
+  "slug": "2026-12-05-barca-celta-564773",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564773,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 81,
+      "nom": "Barça"
+    },
+    "exterieur": {
+      "id": 558,
+      "nom": "Celta"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 1,
+          "points": 42,
+          "joues": 15,
+          "diff_buts": 41,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 15,
+          "points": 13,
+          "joues": 14,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 5,
+          "nuls": 0,
+          "defaites": 0,
+          "buts_marques": 16,
+          "buts_encaisses": 6,
+          "sequence": "VVVVV",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Atleti",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Villarreal",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Sabah FK",
+              "lieu": "extérieur",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Deportivo",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 2,
+          "buts_encaisses": 7,
+          "sequence": "NDNDD",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Levante",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Real Madrid",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Villarreal",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-05T07:57:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/81/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:02:36+00:00",
+        "objet": "forme Barça"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/558/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:02:42+00:00",
+        "objet": "forme Celta"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Barça – Celta : aperçu du match de La Liga",
+    "chapeau": "Celta se déplace chez Barça en La Liga (15e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Barça, qui joue à domicile, et Celta. Étape : 15e journée.",
+    "points_cles": [
+      "Barça est 1e avec 42 points, Celta est 15e avec 13 points.",
+      "Barça : 5 victoire(s), 0 nul(s), 0 défaite(s) sur ses 5 derniers matchs (16 buts marqués, 6 encaissés).",
+      "Celta : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Barça reçoit, ce qui lui donne l'avantage du terrain.",
+      "Barça arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Barça, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "114177ea8bfb462f",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

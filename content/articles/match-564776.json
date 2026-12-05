@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564776,
+  "slug": "2026-12-05-villarreal-real-sociedad-564776",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T08:02:42+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564776,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 94,
+      "nom": "Villarreal"
+    },
+    "exterieur": {
+      "id": 92,
+      "nom": "Real Sociedad"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 10,
+          "points": 18,
+          "joues": 14,
+          "diff_buts": 2,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 6,
+          "points": 22,
+          "joues": 15,
+          "diff_buts": -6,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 7,
+          "buts_encaisses": 10,
+          "sequence": "DVDVV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "PSG",
+              "lieu": "domicile",
+              "score": "0-6",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Getafe",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Slavia Praha",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Celta",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 6,
+          "buts_encaisses": 13,
+          "sequence": "DVDDD",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Athletic",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Santander",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Sevilla FC",
+              "lieu": "domicile",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Real Madrid",
+              "lieu": "domicile",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T07:56:46+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-05T07:57:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/94/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:01:05+00:00",
+        "objet": "forme Villarreal"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/92/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T08:01:11+00:00",
+        "objet": "forme Real Sociedad"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Villarreal – Real Sociedad : aperçu du match de La Liga",
+    "chapeau": "Real Sociedad se déplace chez Villarreal en La Liga (15e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Villarreal, qui joue à domicile, et Real Sociedad. Étape : 15e journée.",
+    "points_cles": [
+      "Villarreal est 10e avec 18 points, Real Sociedad est 6e avec 22 points.",
+      "Villarreal : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 10 encaissés).",
+      "Real Sociedad : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 13 encaissés)."
+    ],
+    "facteurs": [
+      "Villarreal reçoit, ce qui lui donne l'avantage du terrain.",
+      "Villarreal arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Villarreal, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "726d6d867d6ed14f",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

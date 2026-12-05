@@ -1,0 +1,212 @@
+{
+  "fixture_id": 560676,
+  "slug": "2026-12-05-chelsea-liverpool-560676",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560676,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T12:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "FT",
+      "libelle": "Terminé"
+    },
+    "domicile": {
+      "id": 61,
+      "nom": "Chelsea"
+    },
+    "exterieur": {
+      "id": 64,
+      "nom": "Liverpool"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 9,
+          "points": 19,
+          "joues": 13,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 3,
+          "points": 25,
+          "joues": 13,
+          "diff_buts": 9,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 7,
+          "buts_encaisses": 9,
+          "sequence": "VDDDV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Sunderland",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "1-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Nottingham",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 13,
+          "buts_encaisses": 3,
+          "sequence": "VVVNV",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Crystal Palace",
+              "lieu": "extérieur",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Club Brugge",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Everton",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-05T07:56:51+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/61/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:56:58+00:00",
+        "objet": "forme Chelsea"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/64/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:57:04+00:00",
+        "objet": "forme Liverpool"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Chelsea – Liverpool : aperçu du match de Premier League",
+    "chapeau": "Chelsea reçoit Liverpool en Premier League (14e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Premier League entre Chelsea, qui joue à domicile, et Liverpool. Étape : 14e journée.",
+    "points_cles": [
+      "Chelsea est 9e avec 19 points, Liverpool est 3e avec 25 points.",
+      "Chelsea : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 9 encaissés).",
+      "Liverpool : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (13 buts marqués, 3 encaissés)."
+    ],
+    "facteurs": [
+      "Chelsea reçoit, ce qui lui donne l'avantage du terrain.",
+      "Liverpool arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Liverpool, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "732164cae2808d40",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [
+    {
+      "date": "2026-12-05T13:13:22+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
+      ]
+    }
+  ],
+  "validation_requise": false
+}

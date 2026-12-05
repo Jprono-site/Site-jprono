@@ -1,0 +1,212 @@
+{
+  "fixture_id": 564772,
+  "slug": "2026-12-05-santander-deportivo-564772",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564772,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T13:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "FT",
+      "libelle": "Terminé"
+    },
+    "domicile": {
+      "id": 5335,
+      "nom": "Santander"
+    },
+    "exterieur": {
+      "id": 560,
+      "nom": "Deportivo"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 8,
+          "points": 20,
+          "joues": 14,
+          "diff_buts": -10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 13,
+          "points": 15,
+          "joues": 14,
+          "diff_buts": -5,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 10,
+          "buts_encaisses": 8,
+          "sequence": "VDVVV",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Espanyol",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Real Madrid",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Málaga",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Real Sociedad",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Levante",
+              "lieu": "extérieur",
+              "score": "3-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 4,
+          "buts_encaisses": 10,
+          "sequence": "DVNDD",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Atleti",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Osasuna",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Espanyol",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Alavés",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Barça",
+              "lieu": "domicile",
+              "score": "1-5",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-05T07:57:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5335/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:57:17+00:00",
+        "objet": "forme Santander"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/560/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:57:24+00:00",
+        "objet": "forme Deportivo"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Santander – Deportivo : aperçu du match de La Liga",
+    "chapeau": "Affiche de La Liga (15e journée) : Santander accueille Deportivo. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de La Liga entre Santander, qui joue à domicile, et Deportivo. Étape : 15e journée.",
+    "points_cles": [
+      "Santander est 8e avec 20 points, Deportivo est 13e avec 15 points.",
+      "Santander : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 8 encaissés).",
+      "Deportivo : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Santander reçoit, ce qui lui donne l'avantage du terrain.",
+      "Santander arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Santander, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "faea195573a47f35",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [
+    {
+      "date": "2026-12-05T13:13:22+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
+      ]
+    }
+  ],
+  "validation_requise": false
+}

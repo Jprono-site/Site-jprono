@@ -1,0 +1,206 @@
+{
+  "fixture_id": 564777,
+  "slug": "2026-12-05-rayo-vallecano-levante-564777",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564777,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T15:15:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "LIVE",
+      "libelle": "En cours"
+    },
+    "domicile": {
+      "id": 87,
+      "nom": "Rayo Vallecano"
+    },
+    "exterieur": {
+      "id": 88,
+      "nom": "Levante"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 14,
+          "points": 15,
+          "joues": 13,
+          "diff_buts": -6,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 18,
+          "points": 12,
+          "joues": 14,
+          "diff_buts": -7,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 4,
+          "buts_encaisses": 5,
+          "sequence": "DVDDV",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Elche",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Celta",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Real Sociedad",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Valencia",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Real Betis",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 3,
+          "buts_encaisses": 8,
+          "sequence": "DDNND",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Real Sociedad",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Celta",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Elche",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Santander",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-05T07:57:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/87/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:59:53+00:00",
+        "objet": "forme Rayo Vallecano"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/88/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:59:59+00:00",
+        "objet": "forme Levante"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Rayo Vallecano – Levante : aperçu du match de La Liga",
+    "chapeau": "Rayo Vallecano reçoit Levante en La Liga (15e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de La Liga entre Rayo Vallecano, qui joue à domicile, et Levante. Étape : 15e journée.",
+    "points_cles": [
+      "Rayo Vallecano est 14e avec 15 points, Levante est 18e avec 12 points.",
+      "Rayo Vallecano : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 5 encaissés).",
+      "Levante : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Rayo Vallecano reçoit, ce qui lui donne l'avantage du terrain.",
+      "Rayo Vallecano arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Rayo Vallecano, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "ebc5566f362fd9b0",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
+  "validation_requise": false
+}

@@ -1,0 +1,206 @@
+{
+  "fixture_id": 560678,
+  "slug": "2026-12-05-bournemouth-hull-city-560678",
+  "statut": "publie",
+  "cree_le": "2026-12-05T08:02:42+00:00",
+  "mis_a_jour_le": "2026-12-05T16:56:15+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560678,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-05T15:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "LIVE",
+      "libelle": "En cours"
+    },
+    "domicile": {
+      "id": 1044,
+      "nom": "Bournemouth"
+    },
+    "exterieur": {
+      "id": 322,
+      "nom": "Hull City"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 5,
+          "points": 22,
+          "joues": 13,
+          "diff_buts": 5,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 11,
+          "points": 18,
+          "joues": 13,
+          "diff_buts": 3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 8,
+          "buts_encaisses": 2,
+          "sequence": "VVVVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Ipswich Town",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Nottingham",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Fulham",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Brighton Hove",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 6,
+          "sequence": "NDVVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Ipswich Town",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Brighton Hove",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Crystal Palace",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Nottingham",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-05T07:56:51+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/1044/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:59:27+00:00",
+        "objet": "forme Bournemouth"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/322/matches?status=FINISHED&dateFrom=2026-09-21&dateTo=2026-12-04",
+        "recupere_le": "2026-12-05T07:59:34+00:00",
+        "objet": "forme Hull City"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-04&dateTo=2026-12-06",
+        "recupere_le": "2026-12-05T16:56:15+00:00",
+        "objet": "programme du jour"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Bournemouth – Hull City : aperçu du match de Premier League",
+    "chapeau": "Hull City se déplace chez Bournemouth en Premier League (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Premier League entre Bournemouth, qui joue à domicile, et Hull City. Étape : 14e journée.",
+    "points_cles": [
+      "Bournemouth est 5e avec 22 points, Hull City est 11e avec 18 points.",
+      "Bournemouth : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 2 encaissés).",
+      "Hull City : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Bournemouth reçoit, ce qui lui donne l'avantage du terrain.",
+      "Bournemouth arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Bournemouth, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "72380e3eb1fb402a",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [
+    {
+      "date": "2026-12-05T16:56:15+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
+  "validation_requise": false
+}
