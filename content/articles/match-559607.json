@@ -1,0 +1,198 @@
+{
+  "fixture_id": 559607,
+  "slug": "2026-12-06-marseille-nice-559607",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559607,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 516,
+      "nom": "Marseille"
+    },
+    "exterieur": {
+      "id": 522,
+      "nom": "Nice"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 5,
+          "points": 21,
+          "joues": 12,
+          "diff_buts": 9,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 7,
+          "points": 20,
+          "joues": 12,
+          "diff_buts": 5,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 12,
+          "buts_encaisses": 7,
+          "sequence": "VVVDV",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Le Havre",
+              "lieu": "domicile",
+              "score": "4-3",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Toulouse",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "RC Lens",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Le Mans",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Auxerre",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 15,
+          "buts_encaisses": 7,
+          "sequence": "VVVDV",
+          "detail": [
+            {
+              "date": "2026-10-23",
+              "adversaire": "Brest",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-30",
+              "adversaire": "Stade Rennais",
+              "lieu": "domicile",
+              "score": "5-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Angers SCO",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "PSG",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Troyes",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-06T07:57:24+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/516/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T08:00:20+00:00",
+        "objet": "forme Marseille"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/522/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T08:00:26+00:00",
+        "objet": "forme Nice"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Marseille – Nice : aperçu du match de Ligue 1",
+    "chapeau": "Nice se déplace chez Marseille en Ligue 1 (13e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue 1 entre Marseille, qui joue à domicile, et Nice. Étape : 13e journée.",
+    "points_cles": [
+      "Marseille est 5e avec 21 points, Nice est 7e avec 20 points.",
+      "Marseille : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (12 buts marqués, 7 encaissés).",
+      "Nice : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (15 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Marseille reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "e87a03e3287e928e",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

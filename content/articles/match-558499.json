@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558499,
+  "slug": "2026-12-06-genoa-torino-558499",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558499,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T11:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 107,
+      "nom": "Genoa"
+    },
+    "exterieur": {
+      "id": 586,
+      "nom": "Torino"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 16,
+          "joues": 13,
+          "diff_buts": -7,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 13,
+          "points": 14,
+          "joues": 13,
+          "diff_buts": -4,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 7,
+          "buts_encaisses": 7,
+          "sequence": "VVDVD",
+          "detail": [
+            {
+              "date": "2026-10-28",
+              "adversaire": "Juventus",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Lecce",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Milan",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Sassuolo",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 3,
+          "buts_encaisses": 9,
+          "sequence": "DDNDD",
+          "detail": [
+            {
+              "date": "2026-10-27",
+              "adversaire": "Como 1907",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Frosinone",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Lecce",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Napoli",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Lazio",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-06T07:56:45+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/107/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:56:52+00:00",
+        "objet": "forme Genoa"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/586/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:56:59+00:00",
+        "objet": "forme Torino"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Genoa – Torino : aperçu du match de Serie A",
+    "chapeau": "Affiche de Serie A (14e journée) : Genoa accueille Torino. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Serie A entre Genoa, qui joue à domicile, et Torino. Étape : 14e journée.",
+    "points_cles": [
+      "Genoa est 11e avec 16 points, Torino est 13e avec 14 points.",
+      "Genoa : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 7 encaissés).",
+      "Torino : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Genoa reçoit, ce qui lui donne l'avantage du terrain.",
+      "Genoa arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Genoa, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "00ce359a501ec32c",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
