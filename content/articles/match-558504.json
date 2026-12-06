@@ -3,7 +3,7 @@
   "slug": "2026-12-06-lazio-atalanta-558504",
   "statut": "publie",
   "cree_le": "2026-12-06T08:00:39+00:00",
-  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T16:54:51+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 558504,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 110,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
-        "recupere_le": "2026-12-06T07:56:40+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/SA/standings",
         "recupere_le": "2026-12-06T07:56:45+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/102/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
         "recupere_le": "2026-12-06T07:58:23+00:00",
         "objet": "forme Atalanta"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T16:54:51+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Lazio, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "ed178db40aa1523a",
+  "hash": "405e7bfc519e591a",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-06T16:54:51+00:00",
+      "changements": [
+        "Statut : Programmé → Terminé"
+      ]
+    }
+  ],
   "validation_requise": false
 }

@@ -3,7 +3,7 @@
   "slug": "2026-12-06-athletic-real-madrid-564775",
   "statut": "publie",
   "cree_le": "2026-12-06T08:00:39+00:00",
-  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T16:54:51+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 564775,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "En cours"
     },
     "domicile": {
       "id": 77,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
-        "recupere_le": "2026-12-06T07:56:40+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/PD/standings",
         "recupere_le": "2026-12-06T07:57:05+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/86/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
         "recupere_le": "2026-12-06T07:58:55+00:00",
         "objet": "forme Real Madrid"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T16:54:51+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Real Madrid, plus en forme récemment, sans certitude.",
     "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
   },
-  "hash": "09b58f18d8dbb39b",
+  "hash": "ee78cf5ee3d51dbd",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-06T16:54:51+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
   "validation_requise": false
 }

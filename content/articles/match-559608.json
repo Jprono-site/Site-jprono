@@ -3,7 +3,7 @@
   "slug": "2026-12-06-stade-rennais-brest-559608",
   "statut": "publie",
   "cree_le": "2026-12-06T08:00:39+00:00",
-  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T16:54:51+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 559608,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "En cours"
     },
     "domicile": {
       "id": 529,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
-        "recupere_le": "2026-12-06T07:56:40+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/FL1/standings",
         "recupere_le": "2026-12-06T07:57:24+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/512/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
         "recupere_le": "2026-12-06T07:59:08+00:00",
         "objet": "forme Brest"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T16:54:51+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Brest, plus en forme récemment, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "029797669bb21f9e",
+  "hash": "fbdfc4d169aa19c2",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-06T16:54:51+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
   "validation_requise": false
 }

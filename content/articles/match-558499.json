@@ -3,7 +3,7 @@
   "slug": "2026-12-06-genoa-torino-558499",
   "statut": "publie",
   "cree_le": "2026-12-06T08:00:39+00:00",
-  "mis_a_jour_le": "2026-12-06T13:07:43+00:00",
+  "mis_a_jour_le": "2026-12-06T16:54:51+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 558499,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "LIVE",
-      "libelle": "En cours"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 107,
@@ -163,7 +163,7 @@
       {
         "source": "football-data.org",
         "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
-        "recupere_le": "2026-12-06T13:07:43+00:00",
+        "recupere_le": "2026-12-06T16:54:51+00:00",
         "objet": "programme du jour"
       }
     ],
@@ -191,7 +191,7 @@
     "avis_jprono": "Légère préférence pour Genoa, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
   },
-  "hash": "cdd06d810bb9c5e5",
+  "hash": "ee498035d6272d52",
   "controles": [],
   "notes_redaction": [],
   "historique": [
@@ -199,6 +199,12 @@
       "date": "2026-12-06T13:07:43+00:00",
       "changements": [
         "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-12-06T16:54:51+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
       ]
     }
   ],

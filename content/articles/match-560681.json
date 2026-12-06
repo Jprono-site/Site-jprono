@@ -3,7 +3,7 @@
   "slug": "2026-12-06-everton-fulham-560681",
   "statut": "publie",
   "cree_le": "2026-12-06T08:00:39+00:00",
-  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T16:54:51+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 560681,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 62,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
-        "recupere_le": "2026-12-06T07:56:40+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/PL/standings",
         "recupere_le": "2026-12-06T07:57:44+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/63/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
         "recupere_le": "2026-12-06T07:58:10+00:00",
         "objet": "forme Fulham"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T16:54:51+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Everton, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
   },
-  "hash": "38db607657b82990",
+  "hash": "5cbe1721e1057e7a",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-06T16:54:51+00:00",
+      "changements": [
+        "Statut : Programmé → Terminé"
+      ]
+    }
+  ],
   "validation_requise": false
 }
