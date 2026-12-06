@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564768,
+  "slug": "2026-12-06-osasuna-elche-564768",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564768,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T13:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 79,
+      "nom": "Osasuna"
+    },
+    "exterieur": {
+      "id": 285,
+      "nom": "Elche"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 14,
+          "points": 16,
+          "joues": 14,
+          "diff_buts": -10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 19,
+          "points": 11,
+          "joues": 14,
+          "diff_buts": -7,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 4,
+          "buts_encaisses": 6,
+          "sequence": "DDNVN",
+          "detail": [
+            {
+              "date": "2026-10-26",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Deportivo",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Athletic",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Málaga",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Valencia",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 6,
+          "buts_encaisses": 7,
+          "sequence": "VDDND",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Valencia",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Levante",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-06T07:57:05+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/79/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:57:11+00:00",
+        "objet": "forme Osasuna"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/285/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:57:18+00:00",
+        "objet": "forme Elche"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Osasuna – Elche : aperçu du match de La Liga",
+    "chapeau": "Osasuna reçoit Elche en La Liga (15e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de La Liga entre Osasuna, qui joue à domicile, et Elche. Étape : 15e journée.",
+    "points_cles": [
+      "Osasuna est 14e avec 16 points, Elche est 19e avec 11 points.",
+      "Osasuna : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 6 encaissés).",
+      "Elche : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Osasuna reçoit, ce qui lui donne l'avantage du terrain.",
+      "Osasuna arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Osasuna, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "47699dba04b835ca",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

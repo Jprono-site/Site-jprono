@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564774,
+  "slug": "2026-12-06-getafe-valencia-564774",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564774,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 82,
+      "nom": "Getafe"
+    },
+    "exterieur": {
+      "id": 95,
+      "nom": "Valencia"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 17,
+          "points": 13,
+          "joues": 14,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 16,
+          "points": 13,
+          "joues": 14,
+          "diff_buts": -11,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 3,
+          "buts_encaisses": 10,
+          "sequence": "DVDDN",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Athletic",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Sevilla FC",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Villarreal",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-30",
+              "adversaire": "Espanyol",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 4,
+          "buts_encaisses": 6,
+          "sequence": "DVDVN",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "Villarreal",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Elche",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Real Madrid",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Osasuna",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-06T07:57:05+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/82/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:54+00:00",
+        "objet": "forme Getafe"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/95/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T08:00:01+00:00",
+        "objet": "forme Valencia"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Getafe – Valencia : aperçu du match de La Liga",
+    "chapeau": "Getafe reçoit Valencia en La Liga (15e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de La Liga entre Getafe, qui joue à domicile, et Valencia. Étape : 15e journée.",
+    "points_cles": [
+      "Getafe est 17e avec 13 points, Valencia est 16e avec 13 points.",
+      "Getafe : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 10 encaissés).",
+      "Valencia : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Getafe reçoit, ce qui lui donne l'avantage du terrain.",
+      "Valencia arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Valencia, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "494164bc0f05b0e8",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

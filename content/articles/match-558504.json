@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558504,
+  "slug": "2026-12-06-lazio-atalanta-558504",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558504,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T14:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 110,
+      "nom": "Lazio"
+    },
+    "exterieur": {
+      "id": 102,
+      "nom": "Atalanta"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 1,
+          "points": 35,
+          "joues": 13,
+          "diff_buts": 20,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 18,
+          "joues": 13,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 14,
+          "buts_encaisses": 5,
+          "sequence": "VVNVV",
+          "detail": [
+            {
+              "date": "2026-10-27",
+              "adversaire": "Sassuolo",
+              "lieu": "extérieur",
+              "score": "6-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Cagliari",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Napoli",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Lecce",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Torino",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 9,
+          "buts_encaisses": 10,
+          "sequence": "NDVNV",
+          "detail": [
+            {
+              "date": "2026-10-29",
+              "adversaire": "Fiorentina",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Parma",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Monza",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Inter",
+              "lieu": "domicile",
+              "score": "4-4",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-30",
+              "adversaire": "Lecce",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-06T07:56:45+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/110/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:58:16+00:00",
+        "objet": "forme Lazio"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/102/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:58:23+00:00",
+        "objet": "forme Atalanta"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Lazio – Atalanta : aperçu du match de Serie A",
+    "chapeau": "Lazio reçoit Atalanta en Serie A (14e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Serie A entre Lazio, qui joue à domicile, et Atalanta. Étape : 14e journée.",
+    "points_cles": [
+      "Lazio est 1e avec 35 points, Atalanta est 10e avec 18 points.",
+      "Lazio : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (14 buts marqués, 5 encaissés).",
+      "Atalanta : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Lazio reçoit, ce qui lui donne l'avantage du terrain.",
+      "Lazio arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Lazio, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "ed178db40aa1523a",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

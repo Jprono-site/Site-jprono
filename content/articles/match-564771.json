@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564771,
+  "slug": "2026-12-06-atleti-real-betis-564771",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564771,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 78,
+      "nom": "Atleti"
+    },
+    "exterieur": {
+      "id": 90,
+      "nom": "Real Betis"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 3,
+          "points": 34,
+          "joues": 15,
+          "diff_buts": 16,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 4,
+          "points": 27,
+          "joues": 14,
+          "diff_buts": 4,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 10,
+          "buts_encaisses": 6,
+          "sequence": "DVVVD",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Barça",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Getafe",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Viking",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Elche",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 4,
+          "sequence": "DVNVD",
+          "detail": [
+            {
+              "date": "2026-11-04",
+              "adversaire": "Dortmund",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Elche",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Sl. Bratislava",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-06T07:57:05+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/78/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T08:00:33+00:00",
+        "objet": "forme Atleti"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/90/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T08:00:39+00:00",
+        "objet": "forme Real Betis"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Atleti – Real Betis : aperçu du match de La Liga",
+    "chapeau": "Atleti reçoit Real Betis en La Liga (15e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de La Liga entre Atleti, qui joue à domicile, et Real Betis. Étape : 15e journée.",
+    "points_cles": [
+      "Atleti est 3e avec 34 points, Real Betis est 4e avec 27 points.",
+      "Atleti : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 6 encaissés).",
+      "Real Betis : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Atleti reçoit, ce qui lui donne l'avantage du terrain.",
+      "Atleti arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Atleti, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "39a7cf4b2a632a89",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

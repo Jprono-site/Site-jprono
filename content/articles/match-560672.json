@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560672,
+  "slug": "2026-12-06-tottenham-arsenal-560672",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560672,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T16:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 73,
+      "nom": "Tottenham"
+    },
+    "exterieur": {
+      "id": 57,
+      "nom": "Arsenal"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 10,
+          "points": 19,
+          "joues": 13,
+          "diff_buts": 3,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 1,
+          "points": 30,
+          "joues": 13,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 2,
+          "sequence": "VDVVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Leeds United",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Ipswich Town",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Sunderland",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-03",
+              "adversaire": "Fulham",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 4,
+          "defaites": 0,
+          "buts_marques": 7,
+          "buts_encaisses": 6,
+          "sequence": "VNNNN",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Hull City",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Newcastle",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Dortmund",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Man City",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Brentford",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-06T07:57:44+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/73/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:28+00:00",
+        "objet": "forme Tottenham"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/57/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:34+00:00",
+        "objet": "forme Arsenal"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Tottenham – Arsenal : aperçu du match de Premier League",
+    "chapeau": "Arsenal se déplace chez Tottenham en Premier League (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Premier League entre Tottenham, qui joue à domicile, et Arsenal. Étape : 14e journée.",
+    "points_cles": [
+      "Tottenham est 10e avec 19 points, Arsenal est 1e avec 30 points.",
+      "Tottenham : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 2 encaissés).",
+      "Arsenal : 1 victoire(s), 4 nul(s), 0 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Tottenham reçoit, ce qui lui donne l'avantage du terrain.",
+      "Tottenham arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Tottenham, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "932395006fe42ec7",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

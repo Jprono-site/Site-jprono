@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558500,
+  "slug": "2026-12-06-juventus-udinese-558500",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558500,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T17:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 109,
+      "nom": "Juventus"
+    },
+    "exterieur": {
+      "id": 115,
+      "nom": "Udinese"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 8,
+          "points": 21,
+          "joues": 13,
+          "diff_buts": 4,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 9,
+          "joues": 13,
+          "diff_buts": -12,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 8,
+          "buts_encaisses": 7,
+          "sequence": "DVNVD",
+          "detail": [
+            {
+              "date": "2026-10-28",
+              "adversaire": "Genoa",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Fiorentina",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Venezia FC",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Como 1907",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 8,
+          "sequence": "NDDNV",
+          "detail": [
+            {
+              "date": "2026-10-28",
+              "adversaire": "Parma",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "2-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Venezia FC",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Bologna",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Fiorentina",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-06T07:56:45+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/109/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:41+00:00",
+        "objet": "forme Juventus"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/115/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:47+00:00",
+        "objet": "forme Udinese"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Juventus – Udinese : aperçu du match de Serie A",
+    "chapeau": "Udinese se déplace chez Juventus en Serie A (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Serie A entre Juventus, qui joue à domicile, et Udinese. Étape : 14e journée.",
+    "points_cles": [
+      "Juventus est 8e avec 21 points, Udinese est 17e avec 9 points.",
+      "Juventus : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 7 encaissés).",
+      "Udinese : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Juventus reçoit, ce qui lui donne l'avantage du terrain.",
+      "Juventus arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Juventus, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "169ebba463f7d894",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

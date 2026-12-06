@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559603,
+  "slug": "2026-12-06-troyes-olympique-lyon-559603",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559603,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T14:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 531,
+      "nom": "Troyes"
+    },
+    "exterieur": {
+      "id": 523,
+      "nom": "Olympique Lyon"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 16,
+          "points": 11,
+          "joues": 12,
+          "diff_buts": -11,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 8,
+          "points": 20,
+          "joues": 12,
+          "diff_buts": 5,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 6,
+          "sequence": "NVDVD",
+          "detail": [
+            {
+              "date": "2026-10-25",
+              "adversaire": "Toulouse",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Le Mans",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "PSG",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "Le Havre",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Nice",
+              "lieu": "extérieur",
+              "score": "1-4",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 4,
+          "buts_encaisses": 7,
+          "sequence": "DVDVD",
+          "detail": [
+            {
+              "date": "2026-10-26",
+              "adversaire": "PSG",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Angers SCO",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Brest",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Lille",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Monaco",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-06T07:57:24+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/531/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:57:31+00:00",
+        "objet": "forme Troyes"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/523/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:57:37+00:00",
+        "objet": "forme Olympique Lyon"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Troyes – Olympique Lyon : aperçu du match de Ligue 1",
+    "chapeau": "Affiche de Ligue 1 (13e journée) : Troyes accueille Olympique Lyon. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue 1 entre Troyes, qui joue à domicile, et Olympique Lyon. Étape : 13e journée.",
+    "points_cles": [
+      "Troyes est 16e avec 11 points, Olympique Lyon est 8e avec 20 points.",
+      "Troyes : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 6 encaissés).",
+      "Olympique Lyon : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Troyes reçoit, ce qui lui donne l'avantage du terrain.",
+      "Troyes arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Troyes, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "80874c29b8556ee4",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

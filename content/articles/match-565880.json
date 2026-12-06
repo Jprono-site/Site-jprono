@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565880,
+  "slug": "2026-12-06-elversberg-stuttgart-565880",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565880,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T16:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 719,
+      "nom": "Elversberg"
+    },
+    "exterieur": {
+      "id": 10,
+      "nom": "Stuttgart"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 15,
+          "points": 13,
+          "joues": 11,
+          "diff_buts": -7,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 11,
+          "points": 14,
+          "joues": 11,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 5,
+          "buts_encaisses": 13,
+          "sequence": "DVDDD",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "RB Leipzig",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-30",
+              "adversaire": "Mainz",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Dortmund",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Freiburg",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "1. FC Köln",
+              "lieu": "extérieur",
+              "score": "0-5",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 3,
+          "buts_encaisses": 6,
+          "sequence": "DVNDN",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Galatasaray",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Bremen",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Frankfurt",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-06T07:58:29+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/719/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:15+00:00",
+        "objet": "forme Elversberg"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/10/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:59:21+00:00",
+        "objet": "forme Stuttgart"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Elversberg – Stuttgart : aperçu du match de Bundesliga",
+    "chapeau": "Stuttgart se déplace chez Elversberg en Bundesliga (12e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Bundesliga entre Elversberg, qui joue à domicile, et Stuttgart. Étape : 12e journée.",
+    "points_cles": [
+      "Elversberg est 15e avec 13 points, Stuttgart est 11e avec 14 points.",
+      "Elversberg : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 13 encaissés).",
+      "Stuttgart : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Elversberg reçoit, ce qui lui donne l'avantage du terrain.",
+      "Stuttgart arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Stuttgart, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "d25790437a5b75c3",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

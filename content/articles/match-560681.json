@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560681,
+  "slug": "2026-12-06-everton-fulham-560681",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560681,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T14:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 62,
+      "nom": "Everton"
+    },
+    "exterieur": {
+      "id": 63,
+      "nom": "Fulham"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 13,
+          "points": 17,
+          "joues": 13,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 16,
+          "points": 12,
+          "joues": 13,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 8,
+          "sequence": "VVDND",
+          "detail": [
+            {
+              "date": "2026-11-02",
+              "adversaire": "Newcastle",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Coventry City",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Brentford",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 4,
+          "defaites": 1,
+          "buts_marques": 5,
+          "buts_encaisses": 6,
+          "sequence": "NNNDN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Newcastle",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Man City",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Bournemouth",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-03",
+              "adversaire": "Tottenham",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-06T07:57:44+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/62/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:58:03+00:00",
+        "objet": "forme Everton"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/63/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:58:10+00:00",
+        "objet": "forme Fulham"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Everton – Fulham : aperçu du match de Premier League",
+    "chapeau": "Fulham se déplace chez Everton en Premier League (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Premier League entre Everton, qui joue à domicile, et Fulham. Étape : 14e journée.",
+    "points_cles": [
+      "Everton est 13e avec 17 points, Fulham est 16e avec 12 points.",
+      "Everton : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 8 encaissés).",
+      "Fulham : 0 victoire(s), 4 nul(s), 1 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Everton reçoit, ce qui lui donne l'avantage du terrain.",
+      "Everton arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Everton, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "38db607657b82990",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

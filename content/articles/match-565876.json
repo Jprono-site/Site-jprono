@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565876,
+  "slug": "2026-12-06-schalke-dortmund-565876",
+  "statut": "publie",
+  "cree_le": "2026-12-06T08:00:39+00:00",
+  "mis_a_jour_le": "2026-12-06T08:00:39+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565876,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "12e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-06T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 6,
+      "nom": "Schalke"
+    },
+    "exterieur": {
+      "id": 4,
+      "nom": "Dortmund"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 16,
+          "points": 7,
+          "joues": 11,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 4,
+          "points": 24,
+          "joues": 11,
+          "diff_buts": 9,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 2,
+          "buts_encaisses": 12,
+          "sequence": "NDDND",
+          "detail": [
+            {
+              "date": "2026-10-24",
+              "adversaire": "1. FC Köln",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "RB Leipzig",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Hoffenheim",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "SC Paderborn",
+              "lieu": "extérieur",
+              "score": "1-8",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 5,
+          "sequence": "VVVND",
+          "detail": [
+            {
+              "date": "2026-11-04",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Elversberg",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "M'gladbach",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Leverkusen",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-05&dateTo=2026-12-07",
+        "recupere_le": "2026-12-06T07:56:40+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-06T07:58:29+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/6/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:58:36+00:00",
+        "objet": "forme Schalke"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/4/matches?status=FINISHED&dateFrom=2026-09-22&dateTo=2026-12-05",
+        "recupere_le": "2026-12-06T07:58:42+00:00",
+        "objet": "forme Dortmund"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Schalke – Dortmund : aperçu du match de Bundesliga",
+    "chapeau": "Affiche de Bundesliga (12e journée) : Schalke accueille Dortmund. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Bundesliga entre Schalke, qui joue à domicile, et Dortmund. Étape : 12e journée.",
+    "points_cles": [
+      "Schalke est 16e avec 7 points, Dortmund est 4e avec 24 points.",
+      "Schalke : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 12 encaissés).",
+      "Dortmund : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "Schalke reçoit, ce qui lui donne l'avantage du terrain.",
+      "Dortmund arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Dortmund, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "b97160d2e6f7adcb",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
