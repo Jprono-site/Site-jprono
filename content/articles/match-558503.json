@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558503,
+  "slug": "2026-12-07-fiorentina-cagliari-558503",
+  "statut": "publie",
+  "cree_le": "2026-12-07T08:24:32+00:00",
+  "mis_a_jour_le": "2026-12-07T08:24:32+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558503,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-07T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 99,
+      "nom": "Fiorentina"
+    },
+    "exterieur": {
+      "id": 104,
+      "nom": "Cagliari"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 16,
+          "points": 9,
+          "joues": 13,
+          "diff_buts": -12,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 12,
+          "points": 16,
+          "joues": 13,
+          "diff_buts": -8,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 8,
+          "buts_encaisses": 10,
+          "sequence": "NVNDD",
+          "detail": [
+            {
+              "date": "2026-10-29",
+              "adversaire": "Atalanta",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Sassuolo",
+              "lieu": "extérieur",
+              "score": "4-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Juventus",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Monza",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Udinese",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 4,
+          "buts_encaisses": 9,
+          "sequence": "DDVDD",
+          "detail": [
+            {
+              "date": "2026-10-27",
+              "adversaire": "Roma",
+              "lieu": "extérieur",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Lazio",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Frosinone",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Como 1907",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-30",
+              "adversaire": "Milan",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-06&dateTo=2026-12-08",
+        "recupere_le": "2026-12-07T08:23:41+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-07T08:23:46+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/99/matches?status=FINISHED&dateFrom=2026-09-23&dateTo=2026-12-06",
+        "recupere_le": "2026-12-07T08:24:06+00:00",
+        "objet": "forme Fiorentina"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/104/matches?status=FINISHED&dateFrom=2026-09-23&dateTo=2026-12-06",
+        "recupere_le": "2026-12-07T08:24:12+00:00",
+        "objet": "forme Cagliari"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Fiorentina – Cagliari : aperçu du match de Serie A",
+    "chapeau": "Cagliari se déplace chez Fiorentina en Serie A (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Serie A entre Fiorentina, qui joue à domicile, et Cagliari. Étape : 14e journée.",
+    "points_cles": [
+      "Fiorentina est 16e avec 9 points, Cagliari est 12e avec 16 points.",
+      "Fiorentina : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 10 encaissés).",
+      "Cagliari : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Fiorentina reçoit, ce qui lui donne l'avantage du terrain.",
+      "Fiorentina arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Fiorentina, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "26a49c39f57d46f9",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

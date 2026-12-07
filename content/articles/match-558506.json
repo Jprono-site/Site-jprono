@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558506,
+  "slug": "2026-12-07-venezia-fc-sassuolo-558506",
+  "statut": "publie",
+  "cree_le": "2026-12-07T08:24:32+00:00",
+  "mis_a_jour_le": "2026-12-07T08:24:32+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558506,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-07T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 454,
+      "nom": "Venezia FC"
+    },
+    "exterieur": {
+      "id": 471,
+      "nom": "Sassuolo"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 20,
+          "points": 7,
+          "joues": 13,
+          "diff_buts": -17,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 9,
+          "joues": 13,
+          "diff_buts": -15,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 2,
+          "buts_encaisses": 8,
+          "sequence": "DDVDN",
+          "detail": [
+            {
+              "date": "2026-10-28",
+              "adversaire": "Inter",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Como 1907",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Udinese",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Juventus",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Bologna",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 4,
+          "buts_encaisses": 15,
+          "sequence": "DDDDN",
+          "detail": [
+            {
+              "date": "2026-10-27",
+              "adversaire": "Lazio",
+              "lieu": "domicile",
+              "score": "2-6",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-02",
+              "adversaire": "Fiorentina",
+              "lieu": "domicile",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Roma",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Genoa",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-06&dateTo=2026-12-08",
+        "recupere_le": "2026-12-07T08:23:41+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-07T08:23:46+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/454/matches?status=FINISHED&dateFrom=2026-09-23&dateTo=2026-12-06",
+        "recupere_le": "2026-12-07T08:23:53+00:00",
+        "objet": "forme Venezia FC"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/471/matches?status=FINISHED&dateFrom=2026-09-23&dateTo=2026-12-06",
+        "recupere_le": "2026-12-07T08:23:59+00:00",
+        "objet": "forme Sassuolo"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Venezia FC – Sassuolo : aperçu du match de Serie A",
+    "chapeau": "Sassuolo se déplace chez Venezia FC en Serie A (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Serie A entre Venezia FC, qui joue à domicile, et Sassuolo. Étape : 14e journée.",
+    "points_cles": [
+      "Venezia FC est 20e avec 7 points, Sassuolo est 17e avec 9 points.",
+      "Venezia FC : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 8 encaissés).",
+      "Sassuolo : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 15 encaissés)."
+    ],
+    "facteurs": [
+      "Venezia FC reçoit, ce qui lui donne l'avantage du terrain.",
+      "Venezia FC arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Venezia FC, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "2a3ea00c2a7ca93e",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

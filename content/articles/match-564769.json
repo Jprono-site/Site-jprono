@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564769,
+  "slug": "2026-12-07-sevilla-fc-malaga-564769",
+  "statut": "publie",
+  "cree_le": "2026-12-07T08:24:32+00:00",
+  "mis_a_jour_le": "2026-12-07T08:24:32+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564769,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-07T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 559,
+      "nom": "Sevilla FC"
+    },
+    "exterieur": {
+      "id": 84,
+      "nom": "Málaga"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 5,
+          "points": 22,
+          "joues": 14,
+          "diff_buts": 0,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 20,
+          "points": 5,
+          "joues": 14,
+          "diff_buts": -16,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 6,
+          "sequence": "VDNNV",
+          "detail": [
+            {
+              "date": "2026-10-26",
+              "adversaire": "Osasuna",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-01",
+              "adversaire": "Getafe",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Alavés",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Real Sociedad",
+              "lieu": "extérieur",
+              "score": "4-2",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 6,
+          "buts_encaisses": 10,
+          "sequence": "NDDDD",
+          "detail": [
+            {
+              "date": "2026-10-23",
+              "adversaire": "Alavés",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-31",
+              "adversaire": "Real Betis",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Santander",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Osasuna",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Athletic",
+              "lieu": "domicile",
+              "score": "3-4",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-06&dateTo=2026-12-08",
+        "recupere_le": "2026-12-07T08:23:41+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-07T08:24:19+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/559/matches?status=FINISHED&dateFrom=2026-09-23&dateTo=2026-12-06",
+        "recupere_le": "2026-12-07T08:24:25+00:00",
+        "objet": "forme Sevilla FC"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/84/matches?status=FINISHED&dateFrom=2026-09-23&dateTo=2026-12-06",
+        "recupere_le": "2026-12-07T08:24:32+00:00",
+        "objet": "forme Málaga"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Sevilla FC – Málaga : aperçu du match de La Liga",
+    "chapeau": "Affiche de La Liga (15e journée) : Sevilla FC accueille Málaga. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de La Liga entre Sevilla FC, qui joue à domicile, et Málaga. Étape : 15e journée.",
+    "points_cles": [
+      "Sevilla FC est 5e avec 22 points, Málaga est 20e avec 5 points.",
+      "Sevilla FC : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 6 encaissés).",
+      "Málaga : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Sevilla FC reçoit, ce qui lui donne l'avantage du terrain.",
+      "Sevilla FC arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Sevilla FC, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "9f9e2dd24f19312d",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
