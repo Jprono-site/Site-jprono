@@ -1,0 +1,199 @@
+{
+  "fixture_id": 575415,
+  "slug": "2026-12-08-barca-man-city-575415",
+  "statut": "publie",
+  "cree_le": "2026-12-08T08:09:07+00:00",
+  "mis_a_jour_le": "2026-12-08T08:09:07+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575415,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-08T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 81,
+      "nom": "Barça"
+    },
+    "exterieur": {
+      "id": 65,
+      "nom": "Man City"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 4,
+          "points": 12,
+          "joues": 5,
+          "diff_buts": 11,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 8,
+          "points": 10,
+          "joues": 5,
+          "diff_buts": 5,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 5,
+          "nuls": 0,
+          "defaites": 0,
+          "buts_marques": 18,
+          "buts_encaisses": 6,
+          "sequence": "VVVVV",
+          "detail": [
+            {
+              "date": "2026-11-22",
+              "adversaire": "Villarreal",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Sabah FK",
+              "lieu": "extérieur",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Deportivo",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Celta",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 4,
+          "defaites": 0,
+          "buts_marques": 8,
+          "buts_encaisses": 6,
+          "sequence": "NNNVN",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "Fulham",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Brentford",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-07&dateTo=2026-12-09",
+        "recupere_le": "2026-12-08T08:07:05+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-08T08:07:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/81/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:07:55+00:00",
+        "objet": "forme Barça"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/65/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:08:02+00:00",
+        "objet": "forme Man City"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Barça – Man City : aperçu du match de Ligue des champions",
+    "chapeau": "Barça reçoit Man City en Ligue des champions (Phase de ligue, journée 6). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue des champions entre Barça, qui joue à domicile, et Man City. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Barça est 4e avec 12 points, Man City est 8e avec 10 points.",
+      "Barça : 5 victoire(s), 0 nul(s), 0 défaite(s) sur ses 5 derniers matchs (18 buts marqués, 6 encaissés).",
+      "Man City : 1 victoire(s), 4 nul(s), 0 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Barça reçoit, ce qui lui donne l'avantage du terrain.",
+      "Barça arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Barça, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "e5bb2382cd99b1b2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

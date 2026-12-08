@@ -1,0 +1,192 @@
+{
+  "fixture_id": 575418,
+  "slug": "2026-12-08-napoli-club-brugge-575418",
+  "statut": "publie",
+  "cree_le": "2026-12-08T08:09:07+00:00",
+  "mis_a_jour_le": "2026-12-08T08:09:07+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575418,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-08T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 113,
+      "nom": "Napoli"
+    },
+    "exterieur": {
+      "id": 851,
+      "nom": "Club Brugge"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 28,
+          "points": 4,
+          "joues": 5,
+          "diff_buts": -5,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 13,
+          "points": 9,
+          "joues": 5,
+          "diff_buts": 1,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 4,
+          "buts_encaisses": 4,
+          "sequence": "NVNND",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Lazio",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Torino",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Man City",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Sassuolo",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Lecce",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 4,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 9,
+          "buts_encaisses": 7,
+          "sequence": "VVVD",
+          "detail": [
+            {
+              "date": "2026-10-13",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "4-3",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-21",
+              "adversaire": "RC Lens",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "PSV",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-07&dateTo=2026-12-09",
+        "recupere_le": "2026-12-08T08:07:05+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-08T08:07:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/113/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:09:00+00:00",
+        "objet": "forme Napoli"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/851/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:09:07+00:00",
+        "objet": "forme Club Brugge"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Napoli – Club Brugge : aperçu du match de Ligue des champions",
+    "chapeau": "Napoli reçoit Club Brugge en Ligue des champions (Phase de ligue, journée 6). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue des champions entre Napoli, qui joue à domicile, et Club Brugge. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Napoli est 28e avec 4 points, Club Brugge est 13e avec 9 points.",
+      "Napoli : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 4 encaissés).",
+      "Club Brugge : 3 victoire(s), 0 nul(s), 1 défaite(s) sur ses 4 derniers matchs (9 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Napoli reçoit, ce qui lui donne l'avantage du terrain.",
+      "Club Brugge arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Club Brugge, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "920322742dc050f4",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

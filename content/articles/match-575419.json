@@ -1,0 +1,198 @@
+{
+  "fixture_id": 575419,
+  "slug": "2026-12-08-roma-sporting-cp-575419",
+  "statut": "publie",
+  "cree_le": "2026-12-08T08:09:07+00:00",
+  "mis_a_jour_le": "2026-12-08T08:09:07+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575419,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-08T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 100,
+      "nom": "Roma"
+    },
+    "exterieur": {
+      "id": 498,
+      "nom": "Sporting CP"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 25,
+          "points": 5,
+          "joues": 5,
+          "diff_buts": 2,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 9,
+          "points": 10,
+          "joues": 5,
+          "diff_buts": 4,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 14,
+          "buts_encaisses": 4,
+          "sequence": "VVNVD",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Sassuolo",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Parma",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "PSG",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Monza",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Bologna",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 6,
+          "sequence": "VVNDV",
+          "detail": [
+            {
+              "date": "2026-11-03",
+              "adversaire": "Shaktar",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Moreirense",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Porto",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Marítimo",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-07&dateTo=2026-12-09",
+        "recupere_le": "2026-12-08T08:07:05+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-08T08:07:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/100/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:07:42+00:00",
+        "objet": "forme Roma"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/498/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:07:49+00:00",
+        "objet": "forme Sporting CP"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Roma – Sporting CP : aperçu du match de Ligue des champions",
+    "chapeau": "Affiche de Ligue des champions (Phase de ligue, journée 6) : Roma accueille Sporting CP. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue des champions entre Roma, qui joue à domicile, et Sporting CP. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Roma est 25e avec 5 points, Sporting CP est 9e avec 10 points.",
+      "Roma : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (14 buts marqués, 4 encaissés).",
+      "Sporting CP : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Roma reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "3eba2042fae59ca7",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
