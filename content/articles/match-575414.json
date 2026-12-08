@@ -1,0 +1,192 @@
+{
+  "fixture_id": 575414,
+  "slug": "2026-12-08-viking-feyenoord-575414",
+  "statut": "publie",
+  "cree_le": "2026-12-08T08:09:07+00:00",
+  "mis_a_jour_le": "2026-12-08T08:09:07+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575414,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-08T17:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 5720,
+      "nom": "Viking"
+    },
+    "exterieur": {
+      "id": 675,
+      "nom": "Feyenoord"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 27,
+          "points": 4,
+          "joues": 5,
+          "diff_buts": -3,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 32,
+          "points": 3,
+          "joues": 5,
+          "diff_buts": -8,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 4,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 8,
+          "buts_encaisses": 9,
+          "sequence": "NDVD",
+          "detail": [
+            {
+              "date": "2026-10-13",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "3-3",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-10-21",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "Sabah FK",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Atleti",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 6,
+          "buts_encaisses": 11,
+          "sequence": "DDDND",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Heerenveen",
+              "lieu": "extérieur",
+              "score": "3-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Excelsior",
+              "lieu": "domicile",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Porto",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Ajax",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Willem II",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-07&dateTo=2026-12-09",
+        "recupere_le": "2026-12-08T08:07:05+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-08T08:07:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5720/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:07:29+00:00",
+        "objet": "forme Viking"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/675/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:07:36+00:00",
+        "objet": "forme Feyenoord"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Viking – Feyenoord : aperçu du match de Ligue des champions",
+    "chapeau": "Feyenoord se déplace chez Viking en Ligue des champions (Phase de ligue, journée 6). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue des champions entre Viking, qui joue à domicile, et Feyenoord. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Viking est 27e avec 4 points, Feyenoord est 32e avec 3 points.",
+      "Viking : 1 victoire(s), 1 nul(s), 2 défaite(s) sur ses 4 derniers matchs (8 buts marqués, 9 encaissés).",
+      "Feyenoord : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 11 encaissés)."
+    ],
+    "facteurs": [
+      "Viking reçoit, ce qui lui donne l'avantage du terrain.",
+      "Viking arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Viking, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "cff398c1c0dc5fa2",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

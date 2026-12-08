@@ -1,0 +1,199 @@
+{
+  "fixture_id": 575416,
+  "slug": "2026-12-08-aston-villa-psg-575416",
+  "statut": "publie",
+  "cree_le": "2026-12-08T08:09:07+00:00",
+  "mis_a_jour_le": "2026-12-08T08:09:07+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575416,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-08T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 58,
+      "nom": "Aston Villa"
+    },
+    "exterieur": {
+      "id": 524,
+      "nom": "PSG"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 9,
+          "joues": 5,
+          "diff_buts": 5,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 2,
+          "points": 13,
+          "joues": 5,
+          "diff_buts": 15,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 7,
+          "buts_encaisses": 7,
+          "sequence": "NDNVN",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Galatasaray",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Ipswich Town",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Everton",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "3-3",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 10,
+          "buts_encaisses": 4,
+          "sequence": "VVNVV",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Troyes",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Nice",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Lorient",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Toulouse",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-07&dateTo=2026-12-09",
+        "recupere_le": "2026-12-08T08:07:05+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-08T08:07:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/58/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:08:47+00:00",
+        "objet": "forme Aston Villa"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/524/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:08:54+00:00",
+        "objet": "forme PSG"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Aston Villa – PSG : aperçu du match de Ligue des champions",
+    "chapeau": "Affiche de Ligue des champions (Phase de ligue, journée 6) : Aston Villa accueille PSG. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue des champions entre Aston Villa, qui joue à domicile, et PSG. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Aston Villa est 11e avec 9 points, PSG est 2e avec 13 points.",
+      "Aston Villa : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 7 encaissés).",
+      "PSG : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Aston Villa reçoit, ce qui lui donne l'avantage du terrain.",
+      "PSG arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour PSG, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "705ce131256fb738",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

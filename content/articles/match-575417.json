@@ -1,0 +1,192 @@
+{
+  "fixture_id": 575417,
+  "slug": "2026-12-08-bayern-slavia-praha-575417",
+  "statut": "publie",
+  "cree_le": "2026-12-08T08:09:07+00:00",
+  "mis_a_jour_le": "2026-12-08T08:09:07+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575417,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-08T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 5,
+      "nom": "Bayern"
+    },
+    "exterieur": {
+      "id": 930,
+      "nom": "Slavia Praha"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 15,
+          "points": 8,
+          "joues": 5,
+          "diff_buts": 6,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 35,
+          "points": 1,
+          "joues": 5,
+          "diff_buts": -5,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 5,
+          "buts_encaisses": 4,
+          "sequence": "VNDNV",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Mainz",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "1. FC Köln",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Lille",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "HSV",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "SC Paderborn",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 4,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 3,
+          "buts_encaisses": 7,
+          "sequence": "DNDD",
+          "detail": [
+            {
+              "date": "2026-10-13",
+              "adversaire": "Sabah FK",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-20",
+              "adversaire": "Fenerbahçe",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "Arsenal",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Villarreal",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-07&dateTo=2026-12-09",
+        "recupere_le": "2026-12-08T08:07:05+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-08T08:07:10+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:08:21+00:00",
+        "objet": "forme Bayern"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/930/matches?status=FINISHED&dateFrom=2026-09-24&dateTo=2026-12-07",
+        "recupere_le": "2026-12-08T08:08:28+00:00",
+        "objet": "forme Slavia Praha"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Bayern – Slavia Praha : aperçu du match de Ligue des champions",
+    "chapeau": "Slavia Praha se déplace chez Bayern en Ligue des champions (Phase de ligue, journée 6). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue des champions entre Bayern, qui joue à domicile, et Slavia Praha. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Bayern est 15e avec 8 points, Slavia Praha est 35e avec 1 points.",
+      "Bayern : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 4 encaissés).",
+      "Slavia Praha : 0 victoire(s), 1 nul(s), 3 défaite(s) sur ses 4 derniers matchs (3 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Bayern reçoit, ce qui lui donne l'avantage du terrain.",
+      "Bayern arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Bayern, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "9185ab73a004e28e",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
