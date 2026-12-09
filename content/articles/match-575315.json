@@ -1,0 +1,192 @@
+{
+  "fixture_id": 575315,
+  "slug": "2026-12-09-rc-lens-bod-glimt-575315",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575315,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 546,
+      "nom": "RC Lens"
+    },
+    "exterieur": {
+      "id": 5721,
+      "nom": "Bodø/Glimt"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 35,
+          "points": 3,
+          "joues": 5,
+          "diff_buts": -14,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 24,
+          "points": 7,
+          "joues": 5,
+          "diff_buts": -4,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 8,
+          "buts_encaisses": 9,
+          "sequence": "DNDVD",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Marseille",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Toulouse",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "RB Leipzig",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Angers SCO",
+              "lieu": "extérieur",
+              "score": "5-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Le Havre",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 4,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 5,
+          "buts_encaisses": 4,
+          "sequence": "VDNV",
+          "detail": [
+            {
+              "date": "2026-10-14",
+              "adversaire": "Dortmund",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-20",
+              "adversaire": "Napoli",
+              "lieu": "extérieur",
+              "score": "3-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Lille",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "LASK",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/546/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:48:24+00:00",
+        "objet": "forme RC Lens"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5721/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:48:30+00:00",
+        "objet": "forme Bodø/Glimt"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "RC Lens – Bodø/Glimt : aperçu du match de Ligue des champions",
+    "chapeau": "Bodø/Glimt se déplace chez RC Lens en Ligue des champions (Phase de ligue, journée 6). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue des champions entre RC Lens, qui joue à domicile, et Bodø/Glimt. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "RC Lens est 35e avec 3 points, Bodø/Glimt est 24e avec 7 points.",
+      "RC Lens : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 9 encaissés).",
+      "Bodø/Glimt : 2 victoire(s), 1 nul(s), 1 défaite(s) sur ses 4 derniers matchs (5 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "RC Lens reçoit, ce qui lui donne l'avantage du terrain.",
+      "Bodø/Glimt arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Bodø/Glimt, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "28559952cd42b275",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

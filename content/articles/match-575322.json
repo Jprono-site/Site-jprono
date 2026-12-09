@@ -1,0 +1,199 @@
+{
+  "fixture_id": 575322,
+  "slug": "2026-12-09-stuttgart-lille-575322",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575322,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 10,
+      "nom": "Stuttgart"
+    },
+    "exterieur": {
+      "id": 521,
+      "nom": "Lille"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 19,
+          "points": 7,
+          "joues": 5,
+          "diff_buts": 1,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 30,
+          "points": 4,
+          "joues": 5,
+          "diff_buts": -5,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 5,
+          "buts_encaisses": 9,
+          "sequence": "VNDND",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Bremen",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Frankfurt",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Elversberg",
+              "lieu": "extérieur",
+              "score": "2-5",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 6,
+          "sequence": "VDVDN",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Stade Rennais",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Olympique Lyon",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Le Mans",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Auxerre",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/10/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:48:50+00:00",
+        "objet": "forme Stuttgart"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/521/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:48:56+00:00",
+        "objet": "forme Lille"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Stuttgart – Lille : aperçu du match de Ligue des champions",
+    "chapeau": "Stuttgart reçoit Lille en Ligue des champions (Phase de ligue, journée 6). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue des champions entre Stuttgart, qui joue à domicile, et Lille. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Stuttgart est 19e avec 7 points, Lille est 30e avec 4 points.",
+      "Stuttgart : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 9 encaissés).",
+      "Lille : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 6 encaissés)."
+    ],
+    "facteurs": [
+      "Stuttgart reçoit, ce qui lui donne l'avantage du terrain.",
+      "Lille arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Lille, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "a14868e8c31cb225",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

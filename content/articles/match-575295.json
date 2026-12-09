@@ -1,0 +1,199 @@
+{
+  "fixture_id": 575295,
+  "slug": "2026-12-09-liverpool-porto-575295",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575295,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 64,
+      "nom": "Liverpool"
+    },
+    "exterieur": {
+      "id": 503,
+      "nom": "Porto"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 5,
+          "points": 12,
+          "joues": 5,
+          "diff_buts": 7,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 27,
+          "points": 6,
+          "joues": 5,
+          "diff_buts": 0,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 10,
+          "buts_encaisses": 5,
+          "sequence": "VVNVD",
+          "detail": [
+            {
+              "date": "2026-11-22",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Club Brugge",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Everton",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Chelsea",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 1,
+          "defaites": 0,
+          "buts_marques": 11,
+          "buts_encaisses": 4,
+          "sequence": "VVVVN",
+          "detail": [
+            {
+              "date": "2026-11-04",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Vitória SC",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Feyenoord",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Sporting CP",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Santa Clara",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/64/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:49:16+00:00",
+        "objet": "forme Liverpool"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/503/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:49:22+00:00",
+        "objet": "forme Porto"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Liverpool – Porto : aperçu du match de Ligue des champions",
+    "chapeau": "Liverpool reçoit Porto en Ligue des champions (Phase de ligue, journée 6). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue des champions entre Liverpool, qui joue à domicile, et Porto. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Liverpool est 5e avec 12 points, Porto est 27e avec 6 points.",
+      "Liverpool : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 5 encaissés).",
+      "Porto : 4 victoire(s), 1 nul(s), 0 défaite(s) sur ses 5 derniers matchs (11 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Liverpool reçoit, ce qui lui donne l'avantage du terrain.",
+      "Porto arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Porto, plus en forme récemment, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "97cde94339fbacff",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

@@ -1,0 +1,185 @@
+{
+  "fixture_id": 575423,
+  "slug": "2026-12-09-sl-bratislava-shaktar-575423",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575423,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T17:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 7509,
+      "nom": "Sl. Bratislava"
+    },
+    "exterieur": {
+      "id": 1887,
+      "nom": "Shaktar"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 36,
+          "points": 0,
+          "joues": 5,
+          "diff_buts": -18,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 28,
+          "points": 4,
+          "joues": 5,
+          "diff_buts": -1,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 4,
+          "victoires": 0,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 0,
+          "buts_encaisses": 13,
+          "sequence": "DDDD",
+          "detail": [
+            {
+              "date": "2026-10-14",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-20",
+              "adversaire": "Roma",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "LASK",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 4,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 3,
+          "buts_encaisses": 4,
+          "sequence": "VDDD",
+          "detail": [
+            {
+              "date": "2026-10-14",
+              "adversaire": "PAE AEK",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-10-21",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Sporting CP",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Fenerbahçe",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/7509/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:47:51+00:00",
+        "objet": "forme Sl. Bratislava"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/1887/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:47:58+00:00",
+        "objet": "forme Shaktar"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Sl. Bratislava – Shaktar : aperçu du match de Ligue des champions",
+    "chapeau": "Shaktar se déplace chez Sl. Bratislava en Ligue des champions (Phase de ligue, journée 6). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue des champions entre Sl. Bratislava, qui joue à domicile, et Shaktar. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Sl. Bratislava est 36e avec 0 points, Shaktar est 28e avec 4 points.",
+      "Sl. Bratislava : 0 victoire(s), 0 nul(s), 4 défaite(s) sur ses 4 derniers matchs (0 buts marqués, 13 encaissés).",
+      "Shaktar : 1 victoire(s), 0 nul(s), 3 défaite(s) sur ses 4 derniers matchs (3 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Sl. Bratislava reçoit, ce qui lui donne l'avantage du terrain.",
+      "Shaktar arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Shaktar, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "3d61c683f1cabc25",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

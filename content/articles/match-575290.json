@@ -1,0 +1,199 @@
+{
+  "fixture_id": 575290,
+  "slug": "2026-12-09-psv-atleti-575290",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575290,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 674,
+      "nom": "PSV"
+    },
+    "exterieur": {
+      "id": 78,
+      "nom": "Atleti"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 31,
+          "points": 4,
+          "joues": 5,
+          "diff_buts": -5,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 20,
+          "points": 7,
+          "joues": 5,
+          "diff_buts": 1,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 16,
+          "buts_encaisses": 9,
+          "sequence": "VVDVV",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Cambuur",
+              "lieu": "extérieur",
+              "score": "5-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "NEC",
+              "lieu": "extérieur",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Real Madrid",
+              "lieu": "extérieur",
+              "score": "1-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Go Ahead",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "AZ",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 14,
+          "buts_encaisses": 10,
+          "sequence": "VVVDD",
+          "detail": [
+            {
+              "date": "2026-11-22",
+              "adversaire": "Getafe",
+              "lieu": "extérieur",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Viking",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Elche",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Real Betis",
+              "lieu": "domicile",
+              "score": "5-6",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/674/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:49:03+00:00",
+        "objet": "forme PSV"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/78/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:49:09+00:00",
+        "objet": "forme Atleti"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "PSV – Atleti : aperçu du match de Ligue des champions",
+    "chapeau": "Affiche de Ligue des champions (Phase de ligue, journée 6) : PSV accueille Atleti. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue des champions entre PSV, qui joue à domicile, et Atleti. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "PSV est 31e avec 4 points, Atleti est 20e avec 7 points.",
+      "PSV : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (16 buts marqués, 9 encaissés).",
+      "Atleti : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (14 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "PSV reçoit, ce qui lui donne l'avantage du terrain.",
+      "PSV arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour PSV, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "55ccbb788fce554f",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

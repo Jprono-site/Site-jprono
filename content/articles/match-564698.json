@@ -1,0 +1,198 @@
+{
+  "fixture_id": 564698,
+  "slug": "2026-12-09-rayo-vallecano-athletic-564698",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564698,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "8e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T19:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 87,
+      "nom": "Rayo Vallecano"
+    },
+    "exterieur": {
+      "id": 77,
+      "nom": "Athletic"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 13,
+          "points": 18,
+          "joues": 14,
+          "diff_buts": -5,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 8,
+          "points": 20,
+          "joues": 14,
+          "diff_buts": 4,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 3,
+          "sequence": "VDDVV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Celta",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Real Sociedad",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Valencia",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Real Betis",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Levante",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 7,
+          "sequence": "VNDVN",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Real Sociedad",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Osasuna",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "Espanyol",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Málaga",
+              "lieu": "extérieur",
+              "score": "4-3",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Real Madrid",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-09T08:48:04+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/87/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:48:11+00:00",
+        "objet": "forme Rayo Vallecano"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/77/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:48:17+00:00",
+        "objet": "forme Athletic"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Rayo Vallecano – Athletic : aperçu du match de La Liga",
+    "chapeau": "Athletic se déplace chez Rayo Vallecano en La Liga (8e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Rayo Vallecano, qui joue à domicile, et Athletic. Étape : 8e journée.",
+    "points_cles": [
+      "Rayo Vallecano est 13e avec 18 points, Athletic est 8e avec 20 points.",
+      "Rayo Vallecano : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 3 encaissés).",
+      "Athletic : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Rayo Vallecano reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "1770171e0c1a714f",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

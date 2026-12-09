@@ -1,0 +1,199 @@
+{
+  "fixture_id": 575422,
+  "slug": "2026-12-09-real-betis-como-1907-575422",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575422,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T17:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 90,
+      "nom": "Real Betis"
+    },
+    "exterieur": {
+      "id": 7397,
+      "nom": "Como 1907"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 6,
+          "points": 12,
+          "joues": 5,
+          "diff_buts": 4,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 4,
+          "points": 12,
+          "joues": 5,
+          "diff_buts": 14,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 11,
+          "buts_encaisses": 7,
+          "sequence": "VNVDV",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Elche",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Sl. Bratislava",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Atleti",
+              "lieu": "extérieur",
+              "score": "6-5",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 4,
+          "sequence": "DVVVD",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Cagliari",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "PAE AEK",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Juventus",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Monza",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/90/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:47:38+00:00",
+        "objet": "forme Real Betis"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/7397/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:47:45+00:00",
+        "objet": "forme Como 1907"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Real Betis – Como 1907 : aperçu du match de Ligue des champions",
+    "chapeau": "Affiche de Ligue des champions (Phase de ligue, journée 6) : Real Betis accueille Como 1907. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue des champions entre Real Betis, qui joue à domicile, et Como 1907. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "Real Betis est 6e avec 12 points, Como 1907 est 4e avec 12 points.",
+      "Real Betis : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (11 buts marqués, 7 encaissés).",
+      "Como 1907 : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 4 encaissés)."
+    ],
+    "facteurs": [
+      "Real Betis reçoit, ce qui lui donne l'avantage du terrain.",
+      "Real Betis arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Real Betis, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "84584cdd63f6449e",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
