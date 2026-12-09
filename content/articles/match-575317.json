@@ -1,0 +1,185 @@
+{
+  "fixture_id": 575317,
+  "slug": "2026-12-09-lask-fenerbahce-575317",
+  "statut": "publie",
+  "cree_le": "2026-12-09T08:49:48+00:00",
+  "mis_a_jour_le": "2026-12-09T08:49:48+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 575317,
+    "competition": {
+      "id": "CL",
+      "nom": "Ligue des champions",
+      "pays": "Europe",
+      "tour": "Phase de ligue, journée 6"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-09T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 2016,
+      "nom": "LASK"
+    },
+    "exterieur": {
+      "id": 613,
+      "nom": "Fenerbahçe"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 26,
+          "points": 6,
+          "joues": 5,
+          "diff_buts": 0,
+          "groupe": "League phase"
+        },
+        "exterieur": {
+          "rang": 18,
+          "points": 8,
+          "joues": 5,
+          "diff_buts": -4,
+          "groupe": "League phase"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 4,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 10,
+          "buts_encaisses": 9,
+          "sequence": "DVVD",
+          "detail": [
+            {
+              "date": "2026-10-14",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "3-6",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-21",
+              "adversaire": "Sporting CP",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-03",
+              "adversaire": "Sl. Bratislava",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Bodø/Glimt",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 4,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 6,
+          "buts_encaisses": 10,
+          "sequence": "DNVV",
+          "detail": [
+            {
+              "date": "2026-10-14",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "0-6",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-10-20",
+              "adversaire": "Slavia Praha",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-04",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Shaktar",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-08&dateTo=2026-12-10",
+        "recupere_le": "2026-12-09T08:47:27+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/CL/standings",
+        "recupere_le": "2026-12-09T08:47:32+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/2016/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:49:29+00:00",
+        "objet": "forme LASK"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/613/matches?status=FINISHED&dateFrom=2026-09-25&dateTo=2026-12-08",
+        "recupere_le": "2026-12-09T08:49:35+00:00",
+        "objet": "forme Fenerbahçe"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "LASK – Fenerbahçe : aperçu du match de Ligue des champions",
+    "chapeau": "Affiche de Ligue des champions (Phase de ligue, journée 6) : LASK accueille Fenerbahçe. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Ligue des champions entre LASK, qui joue à domicile, et Fenerbahçe. Étape : Phase de ligue, journée 6.",
+    "points_cles": [
+      "LASK est 26e avec 6 points, Fenerbahçe est 18e avec 8 points.",
+      "LASK : 2 victoire(s), 0 nul(s), 2 défaite(s) sur ses 4 derniers matchs (10 buts marqués, 9 encaissés).",
+      "Fenerbahçe : 2 victoire(s), 1 nul(s), 1 défaite(s) sur ses 4 derniers matchs (6 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "LASK reçoit, ce qui lui donne l'avantage du terrain.",
+      "Fenerbahçe arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Fenerbahçe, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "9bbd85400c853545",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
