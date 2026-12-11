@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565888,
+  "slug": "2026-12-11-hsv-schalke-565888",
+  "statut": "publie",
+  "cree_le": "2026-12-11T08:40:38+00:00",
+  "mis_a_jour_le": "2026-12-11T08:40:38+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565888,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-11T19:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 7,
+      "nom": "HSV"
+    },
+    "exterieur": {
+      "id": 6,
+      "nom": "Schalke"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 11,
+          "points": 16,
+          "joues": 12,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 16,
+          "points": 7,
+          "joues": 12,
+          "diff_buts": -14,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 6,
+          "buts_encaisses": 9,
+          "sequence": "DVDNV",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Frankfurt",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "M'gladbach",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Bremen",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Bayern",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Union Berlin",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 2,
+          "buts_encaisses": 13,
+          "sequence": "DDNDD",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "RB Leipzig",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Hoffenheim",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "SC Paderborn",
+              "lieu": "extérieur",
+              "score": "1-8",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Dortmund",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-10&dateTo=2026-12-12",
+        "recupere_le": "2026-12-11T08:39:21+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-11T08:39:27+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/7/matches?status=FINISHED&dateFrom=2026-09-27&dateTo=2026-12-10",
+        "recupere_le": "2026-12-11T08:39:33+00:00",
+        "objet": "forme HSV"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/6/matches?status=FINISHED&dateFrom=2026-09-27&dateTo=2026-12-10",
+        "recupere_le": "2026-12-11T08:39:40+00:00",
+        "objet": "forme Schalke"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "HSV – Schalke : aperçu du match de Bundesliga",
+    "chapeau": "Affiche de Bundesliga (13e journée) : HSV accueille Schalke. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Bundesliga entre HSV, qui joue à domicile, et Schalke. Étape : 13e journée.",
+    "points_cles": [
+      "HSV est 11e avec 16 points, Schalke est 16e avec 7 points.",
+      "HSV : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 9 encaissés).",
+      "Schalke : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (2 buts marqués, 13 encaissés)."
+    ],
+    "facteurs": [
+      "HSV reçoit, ce qui lui donne l'avantage du terrain.",
+      "HSV arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour HSV, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "6350148622b5a8ea",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

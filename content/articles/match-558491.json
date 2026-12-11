@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558491,
+  "slug": "2026-12-11-udinese-frosinone-558491",
+  "statut": "publie",
+  "cree_le": "2026-12-11T08:40:38+00:00",
+  "mis_a_jour_le": "2026-12-11T08:40:38+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558491,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-11T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 115,
+      "nom": "Udinese"
+    },
+    "exterieur": {
+      "id": 470,
+      "nom": "Frosinone"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 19,
+          "points": 9,
+          "joues": 14,
+          "diff_buts": -16,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 6,
+          "points": 24,
+          "joues": 14,
+          "diff_buts": 8,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 5,
+          "buts_encaisses": 12,
+          "sequence": "DDNVD",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "2-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Venezia FC",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Bologna",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Fiorentina",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Juventus",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 10,
+          "buts_encaisses": 10,
+          "sequence": "VDDVN",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Torino",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Cagliari",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Milan",
+              "lieu": "extérieur",
+              "score": "1-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Parma",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Inter",
+              "lieu": "domicile",
+              "score": "4-4",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-10&dateTo=2026-12-12",
+        "recupere_le": "2026-12-11T08:39:21+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-11T08:40:06+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/115/matches?status=FINISHED&dateFrom=2026-09-27&dateTo=2026-12-10",
+        "recupere_le": "2026-12-11T08:40:12+00:00",
+        "objet": "forme Udinese"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/470/matches?status=FINISHED&dateFrom=2026-09-27&dateTo=2026-12-10",
+        "recupere_le": "2026-12-11T08:40:19+00:00",
+        "objet": "forme Frosinone"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Udinese – Frosinone : aperçu du match de Serie A",
+    "chapeau": "Frosinone se déplace chez Udinese en Serie A (15e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Serie A entre Udinese, qui joue à domicile, et Frosinone. Étape : 15e journée.",
+    "points_cles": [
+      "Udinese est 19e avec 9 points, Frosinone est 6e avec 24 points.",
+      "Udinese : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (5 buts marqués, 12 encaissés).",
+      "Frosinone : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Udinese reçoit, ce qui lui donne l'avantage du terrain.",
+      "Frosinone arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Frosinone, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "d84905b1b187a731",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
