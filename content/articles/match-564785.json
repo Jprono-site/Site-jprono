@@ -1,0 +1,198 @@
+{
+  "fixture_id": 564785,
+  "slug": "2026-12-12-real-betis-santander-564785",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564785,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "16e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T20:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 90,
+      "nom": "Real Betis"
+    },
+    "exterieur": {
+      "id": 5335,
+      "nom": "Santander"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 4,
+          "points": 30,
+          "joues": 15,
+          "diff_buts": 5,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 20,
+          "joues": 15,
+          "diff_buts": -11,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 9,
+          "buts_encaisses": 7,
+          "sequence": "NVDVN",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Sl. Bratislava",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Atleti",
+              "lieu": "extérieur",
+              "score": "6-5",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-09",
+              "adversaire": "Como 1907",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 9,
+          "buts_encaisses": 9,
+          "sequence": "DVVVD",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Real Madrid",
+              "lieu": "domicile",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Málaga",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Real Sociedad",
+              "lieu": "domicile",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Levante",
+              "lieu": "extérieur",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Deportivo",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-12T08:30:17+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/90/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:35:09+00:00",
+        "objet": "forme Real Betis"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5335/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:35:16+00:00",
+        "objet": "forme Santander"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Real Betis – Santander : aperçu du match de La Liga",
+    "chapeau": "Santander se déplace chez Real Betis en La Liga (16e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Real Betis, qui joue à domicile, et Santander. Étape : 16e journée.",
+    "points_cles": [
+      "Real Betis est 4e avec 30 points, Santander est 10e avec 20 points.",
+      "Real Betis : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 7 encaissés).",
+      "Santander : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Real Betis reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "8c6ec9a32a9591eb",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

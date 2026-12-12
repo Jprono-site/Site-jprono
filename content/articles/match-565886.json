@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565886,
+  "slug": "2026-12-12-stuttgart-union-berlin-565886",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565886,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 10,
+      "nom": "Stuttgart"
+    },
+    "exterieur": {
+      "id": 28,
+      "nom": "Union Berlin"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 12,
+          "points": 14,
+          "joues": 12,
+          "diff_buts": -3,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 7,
+          "joues": 12,
+          "diff_buts": -20,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 4,
+          "buts_encaisses": 10,
+          "sequence": "NDNDD",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Inter",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Frankfurt",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Elversberg",
+              "lieu": "extérieur",
+              "score": "2-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-09",
+              "adversaire": "Lille",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 4,
+          "buts_encaisses": 12,
+          "sequence": "NDDDD",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "1. FC Köln",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Freiburg",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "RB Leipzig",
+              "lieu": "domicile",
+              "score": "1-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Mainz",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "HSV",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-12T08:30:56+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/10/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:31:02+00:00",
+        "objet": "forme Stuttgart"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/28/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:31:09+00:00",
+        "objet": "forme Union Berlin"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Stuttgart – Union Berlin : aperçu du match de Bundesliga",
+    "chapeau": "Union Berlin se déplace chez Stuttgart en Bundesliga (13e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Bundesliga entre Stuttgart, qui joue à domicile, et Union Berlin. Étape : 13e journée.",
+    "points_cles": [
+      "Stuttgart est 12e avec 14 points, Union Berlin est 17e avec 7 points.",
+      "Stuttgart : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 10 encaissés).",
+      "Union Berlin : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 12 encaissés)."
+    ],
+    "facteurs": [
+      "Stuttgart reçoit, ce qui lui donne l'avantage du terrain.",
+      "Stuttgart arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Stuttgart, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "2e972e6011a44e38",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

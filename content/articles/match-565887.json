@@ -1,0 +1,199 @@
+{
+  "fixture_id": 565887,
+  "slug": "2026-12-12-dortmund-augsburg-565887",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565887,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 4,
+      "nom": "Dortmund"
+    },
+    "exterieur": {
+      "id": 16,
+      "nom": "Augsburg"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 1,
+          "points": 27,
+          "joues": 12,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 8,
+          "points": 18,
+          "joues": 12,
+          "diff_buts": 8,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 6,
+          "buts_encaisses": 4,
+          "sequence": "VNDVV",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "M'gladbach",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Leverkusen",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Schalke",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-09",
+              "adversaire": "Inter",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 0,
+          "defaites": 2,
+          "buts_marques": 12,
+          "buts_encaisses": 8,
+          "sequence": "DDVVV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Freiburg",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "RB Leipzig",
+              "lieu": "extérieur",
+              "score": "2-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Mainz",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Hoffenheim",
+              "lieu": "extérieur",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "1. FC Köln",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-12T08:30:56+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/4/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:31:28+00:00",
+        "objet": "forme Dortmund"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/16/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:31:35+00:00",
+        "objet": "forme Augsburg"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Dortmund – Augsburg : aperçu du match de Bundesliga",
+    "chapeau": "Dortmund reçoit Augsburg en Bundesliga (13e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Bundesliga entre Dortmund, qui joue à domicile, et Augsburg. Étape : 13e journée.",
+    "points_cles": [
+      "Dortmund est 1e avec 27 points, Augsburg est 8e avec 18 points.",
+      "Dortmund : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 4 encaissés).",
+      "Augsburg : 3 victoire(s), 0 nul(s), 2 défaite(s) sur ses 5 derniers matchs (12 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Dortmund reçoit, ce qui lui donne l'avantage du terrain.",
+      "Dortmund arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Dortmund, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "9f0f9f54e140ef9a",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

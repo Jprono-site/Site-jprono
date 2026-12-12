@@ -1,0 +1,198 @@
+{
+  "fixture_id": 565884,
+  "slug": "2026-12-12-sc-paderborn-elversberg-565884",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 565884,
+    "competition": {
+      "id": "BL1",
+      "nom": "Bundesliga",
+      "pays": "Germany",
+      "tour": "13e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T14:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 29,
+      "nom": "SC Paderborn"
+    },
+    "exterieur": {
+      "id": 719,
+      "nom": "Elversberg"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 13,
+          "points": 13,
+          "joues": 12,
+          "diff_buts": -1,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 10,
+          "points": 16,
+          "joues": 12,
+          "diff_buts": -4,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 2,
+          "defaites": 2,
+          "buts_marques": 10,
+          "buts_encaisses": 8,
+          "sequence": "NNDVD",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "M'gladbach",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Frankfurt",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Leverkusen",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Schalke",
+              "lieu": "domicile",
+              "score": "8-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Bayern",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 10,
+          "buts_encaisses": 11,
+          "sequence": "VDDDV",
+          "detail": [
+            {
+              "date": "2026-10-30",
+              "adversaire": "Mainz",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Dortmund",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Freiburg",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "1. FC Köln",
+              "lieu": "extérieur",
+              "score": "0-5",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Stuttgart",
+              "lieu": "domicile",
+              "score": "5-2",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/BL1/standings",
+        "recupere_le": "2026-12-12T08:30:56+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/29/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:31:15+00:00",
+        "objet": "forme SC Paderborn"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/719/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:31:22+00:00",
+        "objet": "forme Elversberg"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "SC Paderborn – Elversberg : aperçu du match de Bundesliga",
+    "chapeau": "SC Paderborn reçoit Elversberg en Bundesliga (13e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Bundesliga entre SC Paderborn, qui joue à domicile, et Elversberg. Étape : 13e journée.",
+    "points_cles": [
+      "SC Paderborn est 13e avec 13 points, Elversberg est 10e avec 16 points.",
+      "SC Paderborn : 1 victoire(s), 2 nul(s), 2 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 8 encaissés).",
+      "Elversberg : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 11 encaissés)."
+    ],
+    "facteurs": [
+      "SC Paderborn reçoit, ce qui lui donne l'avantage du terrain."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "fd32c5abfdb4137e",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

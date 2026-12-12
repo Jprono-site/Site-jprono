@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558492,
+  "slug": "2026-12-12-lecce-sassuolo-558492",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558492,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T17:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 5890,
+      "nom": "Lecce"
+    },
+    "exterieur": {
+      "id": 471,
+      "nom": "Sassuolo"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 15,
+          "points": 13,
+          "joues": 14,
+          "diff_buts": -13,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 18,
+          "points": 9,
+          "joues": 14,
+          "diff_buts": -16,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 1,
+          "defaites": 3,
+          "buts_marques": 4,
+          "buts_encaisses": 8,
+          "sequence": "DNDDV",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Genoa",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Torino",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Lazio",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-30",
+              "adversaire": "Atalanta",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Napoli",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 3,
+          "buts_encaisses": 11,
+          "sequence": "DDDND",
+          "detail": [
+            {
+              "date": "2026-11-02",
+              "adversaire": "Fiorentina",
+              "lieu": "domicile",
+              "score": "2-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Roma",
+              "lieu": "extérieur",
+              "score": "0-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Genoa",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-07",
+              "adversaire": "Venezia FC",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-12T08:30:36+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/5890/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:12+00:00",
+        "objet": "forme Lecce"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/471/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:19+00:00",
+        "objet": "forme Sassuolo"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Lecce – Sassuolo : aperçu du match de Serie A",
+    "chapeau": "Lecce reçoit Sassuolo en Serie A (15e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Serie A entre Lecce, qui joue à domicile, et Sassuolo. Étape : 15e journée.",
+    "points_cles": [
+      "Lecce est 15e avec 13 points, Sassuolo est 18e avec 9 points.",
+      "Lecce : 1 victoire(s), 1 nul(s), 3 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 8 encaissés).",
+      "Sassuolo : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 11 encaissés)."
+    ],
+    "facteurs": [
+      "Lecce reçoit, ce qui lui donne l'avantage du terrain.",
+      "Lecce arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Lecce, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "94597635d6d15b5c",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

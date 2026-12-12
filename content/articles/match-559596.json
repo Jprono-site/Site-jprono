@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559596,
+  "slug": "2026-12-12-psg-paris-fc-559596",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559596,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T16:15:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 524,
+      "nom": "PSG"
+    },
+    "exterieur": {
+      "id": 1045,
+      "nom": "Paris FC"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 1,
+          "points": 32,
+          "joues": 13,
+          "diff_buts": 17,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 3,
+          "points": 24,
+          "joues": 13,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 2,
+          "defaites": 0,
+          "buts_marques": 10,
+          "buts_encaisses": 5,
+          "sequence": "VNVVN",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "Nice",
+              "lieu": "extérieur",
+              "score": "3-2",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-25",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Lorient",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Toulouse",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-08",
+              "adversaire": "Aston Villa",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 2,
+          "sequence": "VVVDN",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Monaco",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Auxerre",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Angers SCO",
+              "lieu": "domicile",
+              "score": "4-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Brest",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Le Mans",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-12T08:32:53+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/524/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:32:59+00:00",
+        "objet": "forme PSG"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/1045/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:06+00:00",
+        "objet": "forme Paris FC"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "PSG – Paris FC : aperçu du match de Ligue 1",
+    "chapeau": "PSG reçoit Paris FC en Ligue 1 (14e journée). Classement, forme récente et avis JPRONO.",
+    "contexte": "Rencontre de Ligue 1 entre PSG, qui joue à domicile, et Paris FC. Étape : 14e journée.",
+    "points_cles": [
+      "PSG est 1e avec 32 points, Paris FC est 3e avec 24 points.",
+      "PSG : 3 victoire(s), 2 nul(s), 0 défaite(s) sur ses 5 derniers matchs (10 buts marqués, 5 encaissés).",
+      "Paris FC : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 2 encaissés)."
+    ],
+    "facteurs": [
+      "PSG reçoit, ce qui lui donne l'avantage du terrain.",
+      "PSG arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour PSG, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
+  },
+  "hash": "389d4aeb3df6e387",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
