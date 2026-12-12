@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564779,
+  "slug": "2026-12-12-malaga-barca-564779",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564779,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "16e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 84,
+      "nom": "Málaga"
+    },
+    "exterieur": {
+      "id": 81,
+      "nom": "Barça"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 20,
+          "points": 5,
+          "joues": 15,
+          "diff_buts": -21,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 1,
+          "points": 45,
+          "joues": 16,
+          "diff_buts": 44,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 0,
+          "defaites": 5,
+          "buts_marques": 6,
+          "buts_encaisses": 15,
+          "sequence": "DDDDD",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Real Betis",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Santander",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Osasuna",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Athletic",
+              "lieu": "domicile",
+              "score": "3-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-07",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "1-6",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 5,
+          "nuls": 0,
+          "defaites": 0,
+          "buts_marques": 17,
+          "buts_encaisses": 5,
+          "sequence": "VVVVV",
+          "detail": [
+            {
+              "date": "2026-11-25",
+              "adversaire": "Sabah FK",
+              "lieu": "extérieur",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Deportivo",
+              "lieu": "extérieur",
+              "score": "5-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Celta",
+              "lieu": "domicile",
+              "score": "4-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-08",
+              "adversaire": "Man City",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-12T08:30:17+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/84/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:51+00:00",
+        "objet": "forme Málaga"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/81/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:58+00:00",
+        "objet": "forme Barça"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Málaga – Barça : aperçu du match de La Liga",
+    "chapeau": "Barça se déplace chez Málaga en La Liga (16e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Málaga, qui joue à domicile, et Barça. Étape : 16e journée.",
+    "points_cles": [
+      "Málaga est 20e avec 5 points, Barça est 1e avec 45 points.",
+      "Málaga : 0 victoire(s), 0 nul(s), 5 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 15 encaissés).",
+      "Barça : 5 victoire(s), 0 nul(s), 0 défaite(s) sur ses 5 derniers matchs (17 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "Málaga reçoit, ce qui lui donne l'avantage du terrain.",
+      "Barça arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Barça, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "f83e748d627b7b89",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

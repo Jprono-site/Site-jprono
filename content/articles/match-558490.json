@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558490,
+  "slug": "2026-12-12-como-1907-bologna-558490",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558490,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 7397,
+      "nom": "Como 1907"
+    },
+    "exterieur": {
+      "id": 103,
+      "nom": "Bologna"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 5,
+          "points": 29,
+          "joues": 14,
+          "diff_buts": 11,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 8,
+          "points": 22,
+          "joues": 14,
+          "diff_buts": 3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 1,
+          "defaites": 1,
+          "buts_marques": 6,
+          "buts_encaisses": 2,
+          "sequence": "VVVDN",
+          "detail": [
+            {
+              "date": "2026-11-21",
+              "adversaire": "Cagliari",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-24",
+              "adversaire": "PAE AEK",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Juventus",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Monza",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-09",
+              "adversaire": "Real Betis",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 3,
+          "nuls": 2,
+          "defaites": 0,
+          "buts_marques": 6,
+          "buts_encaisses": 3,
+          "sequence": "VVNNV",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Monza",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Parma",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Udinese",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Venezia FC",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Roma",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-12T08:30:36+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/7397/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:34:43+00:00",
+        "objet": "forme Como 1907"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/103/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:34:50+00:00",
+        "objet": "forme Bologna"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Como 1907 – Bologna : aperçu du match de Serie A",
+    "chapeau": "Affiche de Serie A (15e journée) : Como 1907 accueille Bologna. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Serie A entre Como 1907, qui joue à domicile, et Bologna. Étape : 15e journée.",
+    "points_cles": [
+      "Como 1907 est 5e avec 29 points, Bologna est 8e avec 22 points.",
+      "Como 1907 : 3 victoire(s), 1 nul(s), 1 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 2 encaissés).",
+      "Bologna : 3 victoire(s), 2 nul(s), 0 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 3 encaissés)."
+    ],
+    "facteurs": [
+      "Como 1907 reçoit, ce qui lui donne l'avantage du terrain.",
+      "Bologna arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Bologna, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "c2c61975c71bbb64",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

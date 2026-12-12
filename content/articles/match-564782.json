@@ -1,0 +1,199 @@
+{
+  "fixture_id": 564782,
+  "slug": "2026-12-12-levante-alaves-564782",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 564782,
+    "competition": {
+      "id": "PD",
+      "nom": "La Liga",
+      "pays": "Spain",
+      "tour": "16e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T13:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 88,
+      "nom": "Levante"
+    },
+    "exterieur": {
+      "id": 263,
+      "nom": "Alavés"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 18,
+          "points": 12,
+          "joues": 15,
+          "diff_buts": -8,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 9,
+          "points": 20,
+          "joues": 15,
+          "diff_buts": 1,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 2,
+          "defaites": 3,
+          "buts_marques": 3,
+          "buts_encaisses": 8,
+          "sequence": "DNNDD",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Atleti",
+              "lieu": "domicile",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Celta",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-23",
+              "adversaire": "Elche",
+              "lieu": "domicile",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Santander",
+              "lieu": "domicile",
+              "score": "1-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Rayo Vallecano",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 10,
+          "sequence": "DNVVN",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "1-6",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Sevilla FC",
+              "lieu": "extérieur",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Deportivo",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Real Madrid",
+              "lieu": "extérieur",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-04",
+              "adversaire": "Espanyol",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PD/standings",
+        "recupere_le": "2026-12-12T08:30:17+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/88/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:30:23+00:00",
+        "objet": "forme Levante"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/263/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:30:30+00:00",
+        "objet": "forme Alavés"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Levante – Alavés : aperçu du match de La Liga",
+    "chapeau": "Alavés se déplace chez Levante en La Liga (16e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de La Liga entre Levante, qui joue à domicile, et Alavés. Étape : 16e journée.",
+    "points_cles": [
+      "Levante est 18e avec 12 points, Alavés est 9e avec 20 points.",
+      "Levante : 0 victoire(s), 2 nul(s), 3 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 8 encaissés).",
+      "Alavés : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 10 encaissés)."
+    ],
+    "facteurs": [
+      "Levante reçoit, ce qui lui donne l'avantage du terrain.",
+      "Alavés arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Alavés, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "3846f9653bc90df4",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

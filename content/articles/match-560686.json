@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560686,
+  "slug": "2026-12-12-ipswich-town-newcastle-560686",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560686,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T15:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 349,
+      "nom": "Ipswich Town"
+    },
+    "exterieur": {
+      "id": 67,
+      "nom": "Newcastle"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 17,
+          "points": 12,
+          "joues": 14,
+          "diff_buts": -10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 12,
+          "points": 19,
+          "joues": 14,
+          "diff_buts": -2,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 0,
+          "nuls": 1,
+          "defaites": 4,
+          "buts_marques": 4,
+          "buts_encaisses": 10,
+          "sequence": "DDNDD",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Bournemouth",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Tottenham",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Aston Villa",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-01",
+              "adversaire": "Coventry City",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Leeds United",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 2,
+          "defaites": 1,
+          "buts_marques": 6,
+          "buts_encaisses": 5,
+          "sequence": "NNVVD",
+          "detail": [
+            {
+              "date": "2026-11-07",
+              "adversaire": "Fulham",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Arsenal",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Brighton Hove",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Man United",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Sunderland",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-12T08:31:54+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/349/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:32:01+00:00",
+        "objet": "forme Ipswich Town"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/67/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:32:07+00:00",
+        "objet": "forme Newcastle"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Ipswich Town – Newcastle : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (15e journée) : Ipswich Town accueille Newcastle. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Ipswich Town, qui joue à domicile, et Newcastle. Étape : 15e journée.",
+    "points_cles": [
+      "Ipswich Town est 17e avec 12 points, Newcastle est 12e avec 19 points.",
+      "Ipswich Town : 0 victoire(s), 1 nul(s), 4 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 10 encaissés).",
+      "Newcastle : 2 victoire(s), 2 nul(s), 1 défaite(s) sur ses 5 derniers matchs (6 buts marqués, 5 encaissés)."
+    ],
+    "facteurs": [
+      "Ipswich Town reçoit, ce qui lui donne l'avantage du terrain.",
+      "Newcastle arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Newcastle, plus en forme récemment, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "80cd92c54ecf1aff",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

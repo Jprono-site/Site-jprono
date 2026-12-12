@@ -1,0 +1,199 @@
+{
+  "fixture_id": 560689,
+  "slug": "2026-12-12-man-city-chelsea-560689",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 560689,
+    "competition": {
+      "id": "PL",
+      "nom": "Premier League",
+      "pays": "England",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T17:30:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 65,
+      "nom": "Man City"
+    },
+    "exterieur": {
+      "id": 61,
+      "nom": "Chelsea"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 2,
+          "points": 27,
+          "joues": 14,
+          "diff_buts": 10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 7,
+          "points": 22,
+          "joues": 14,
+          "diff_buts": 3,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 3,
+          "defaites": 1,
+          "buts_marques": 8,
+          "buts_encaisses": 7,
+          "sequence": "NNVND",
+          "detail": [
+            {
+              "date": "2026-11-24",
+              "adversaire": "Napoli",
+              "lieu": "domicile",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-11-29",
+              "adversaire": "Arsenal",
+              "lieu": "extérieur",
+              "score": "2-2",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Brentford",
+              "lieu": "extérieur",
+              "score": "1-1",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-08",
+              "adversaire": "Barça",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 8,
+          "buts_encaisses": 9,
+          "sequence": "DDDVV",
+          "detail": [
+            {
+              "date": "2026-11-08",
+              "adversaire": "Sunderland",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Leeds United",
+              "lieu": "domicile",
+              "score": "1-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Nottingham",
+              "lieu": "extérieur",
+              "score": "2-3",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-02",
+              "adversaire": "Crystal Palace",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-05",
+              "adversaire": "Liverpool",
+              "lieu": "domicile",
+              "score": "3-0",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/PL/standings",
+        "recupere_le": "2026-12-12T08:31:54+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/65/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:38+00:00",
+        "objet": "forme Man City"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/61/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:33:45+00:00",
+        "objet": "forme Chelsea"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Man City – Chelsea : aperçu du match de Premier League",
+    "chapeau": "Affiche de Premier League (15e journée) : Man City accueille Chelsea. Voici ce que disent les chiffres.",
+    "contexte": "Rencontre de Premier League entre Man City, qui joue à domicile, et Chelsea. Étape : 15e journée.",
+    "points_cles": [
+      "Man City est 2e avec 27 points, Chelsea est 7e avec 22 points.",
+      "Man City : 1 victoire(s), 3 nul(s), 1 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 7 encaissés).",
+      "Chelsea : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (8 buts marqués, 9 encaissés)."
+    ],
+    "facteurs": [
+      "Man City reçoit, ce qui lui donne l'avantage du terrain.",
+      "Man City arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Man City, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Les tendances donnent des repères, pas des certitudes : restez prudent."
+  },
+  "hash": "57de69dc8f2c6588",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

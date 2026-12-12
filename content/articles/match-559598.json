@@ -1,0 +1,199 @@
+{
+  "fixture_id": 559598,
+  "slug": "2026-12-12-brest-troyes-559598",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 559598,
+    "competition": {
+      "id": "FL1",
+      "nom": "Ligue 1",
+      "pays": "France",
+      "tour": "14e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T19:45:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 512,
+      "nom": "Brest"
+    },
+    "exterieur": {
+      "id": 531,
+      "nom": "Troyes"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 7,
+          "points": 21,
+          "joues": 13,
+          "diff_buts": 7,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 16,
+          "points": 11,
+          "joues": 13,
+          "diff_buts": -12,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 4,
+          "nuls": 0,
+          "defaites": 1,
+          "buts_marques": 9,
+          "buts_encaisses": 4,
+          "sequence": "VVVVD",
+          "detail": [
+            {
+              "date": "2026-11-02",
+              "adversaire": "Lorient",
+              "lieu": "extérieur",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-08",
+              "adversaire": "Olympique Lyon",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Strasbourg",
+              "lieu": "extérieur",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Paris FC",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Stade Rennais",
+              "lieu": "extérieur",
+              "score": "3-4",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 0,
+          "defaites": 3,
+          "buts_marques": 7,
+          "buts_encaisses": 8,
+          "sequence": "VDVDD",
+          "detail": [
+            {
+              "date": "2026-10-31",
+              "adversaire": "Le Mans",
+              "lieu": "domicile",
+              "score": "2-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "PSG",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-20",
+              "adversaire": "Le Havre",
+              "lieu": "domicile",
+              "score": "3-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-28",
+              "adversaire": "Nice",
+              "lieu": "extérieur",
+              "score": "1-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-06",
+              "adversaire": "Olympique Lyon",
+              "lieu": "domicile",
+              "score": "1-2",
+              "resultat": "D"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/FL1/standings",
+        "recupere_le": "2026-12-12T08:32:53+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/512/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:34:56+00:00",
+        "objet": "forme Brest"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/531/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:35:03+00:00",
+        "objet": "forme Troyes"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Brest – Troyes : aperçu du match de Ligue 1",
+    "chapeau": "Troyes se déplace chez Brest en Ligue 1 (14e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Ligue 1 entre Brest, qui joue à domicile, et Troyes. Étape : 14e journée.",
+    "points_cles": [
+      "Brest est 7e avec 21 points, Troyes est 16e avec 11 points.",
+      "Brest : 4 victoire(s), 0 nul(s), 1 défaite(s) sur ses 5 derniers matchs (9 buts marqués, 4 encaissés).",
+      "Troyes : 2 victoire(s), 0 nul(s), 3 défaite(s) sur ses 5 derniers matchs (7 buts marqués, 8 encaissés)."
+    ],
+    "facteurs": [
+      "Brest reçoit, ce qui lui donne l'avantage du terrain.",
+      "Brest arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Brest, mieux lancé ces dernières semaines, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "1675ecf238468ab9",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}

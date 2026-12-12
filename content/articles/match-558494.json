@@ -1,0 +1,199 @@
+{
+  "fixture_id": 558494,
+  "slug": "2026-12-12-cagliari-venezia-fc-558494",
+  "statut": "publie",
+  "cree_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "redacteur": "modele",
+  "donnees": {
+    "fixture_id": 558494,
+    "competition": {
+      "id": "SA",
+      "nom": "Serie A",
+      "pays": "Italy",
+      "tour": "15e journée"
+    },
+    "saison": "2026",
+    "coup_envoi_local": "2026-12-12T14:00:00+00:00",
+    "fuseau": "Africa/Ouagadougou",
+    "stade": null,
+    "statut": {
+      "code": "NS",
+      "libelle": "Programmé"
+    },
+    "domicile": {
+      "id": 104,
+      "nom": "Cagliari"
+    },
+    "exterieur": {
+      "id": 454,
+      "nom": "Venezia FC"
+    },
+    "faits": {
+      "classement": {
+        "domicile": {
+          "rang": 12,
+          "points": 16,
+          "joues": 14,
+          "diff_buts": -10,
+          "groupe": "Matchday"
+        },
+        "exterieur": {
+          "rang": 17,
+          "points": 10,
+          "joues": 14,
+          "diff_buts": -16,
+          "groupe": "Matchday"
+        }
+      },
+      "forme": {
+        "domicile": {
+          "matchs": 5,
+          "victoires": 1,
+          "nuls": 0,
+          "defaites": 4,
+          "buts_marques": 3,
+          "buts_encaisses": 8,
+          "sequence": "DVDDD",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Lazio",
+              "lieu": "extérieur",
+              "score": "1-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-07",
+              "adversaire": "Frosinone",
+              "lieu": "domicile",
+              "score": "1-0",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-21",
+              "adversaire": "Como 1907",
+              "lieu": "extérieur",
+              "score": "0-2",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-30",
+              "adversaire": "Milan",
+              "lieu": "domicile",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-12-07",
+              "adversaire": "Fiorentina",
+              "lieu": "extérieur",
+              "score": "1-3",
+              "resultat": "D"
+            }
+          ]
+        },
+        "exterieur": {
+          "matchs": 5,
+          "victoires": 2,
+          "nuls": 1,
+          "defaites": 2,
+          "buts_marques": 4,
+          "buts_encaisses": 7,
+          "sequence": "DVDNV",
+          "detail": [
+            {
+              "date": "2026-11-01",
+              "adversaire": "Como 1907",
+              "lieu": "extérieur",
+              "score": "0-1",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-06",
+              "adversaire": "Udinese",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            },
+            {
+              "date": "2026-11-22",
+              "adversaire": "Juventus",
+              "lieu": "extérieur",
+              "score": "0-4",
+              "resultat": "D"
+            },
+            {
+              "date": "2026-11-27",
+              "adversaire": "Bologna",
+              "lieu": "domicile",
+              "score": "0-0",
+              "resultat": "N"
+            },
+            {
+              "date": "2026-12-07",
+              "adversaire": "Sassuolo",
+              "lieu": "domicile",
+              "score": "2-1",
+              "resultat": "V"
+            }
+          ]
+        }
+      }
+    },
+    "sources": [
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T08:30:16+00:00",
+        "objet": "programme du jour"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/competitions/SA/standings",
+        "recupere_le": "2026-12-12T08:30:36+00:00",
+        "objet": "classement"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/104/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:30:43+00:00",
+        "objet": "forme Cagliari"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/teams/454/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
+        "recupere_le": "2026-12-12T08:30:49+00:00",
+        "objet": "forme Venezia FC"
+      }
+    ],
+    "manquant": [
+      "absences (non fournies par la source gratuite)"
+    ],
+    "alertes": []
+  },
+  "article": {
+    "titre": "Cagliari – Venezia FC : aperçu du match de Serie A",
+    "chapeau": "Venezia FC se déplace chez Cagliari en Serie A (15e journée). Notre aperçu à partir des données récentes.",
+    "contexte": "Rencontre de Serie A entre Cagliari, qui joue à domicile, et Venezia FC. Étape : 15e journée.",
+    "points_cles": [
+      "Cagliari est 12e avec 16 points, Venezia FC est 17e avec 10 points.",
+      "Cagliari : 1 victoire(s), 0 nul(s), 4 défaite(s) sur ses 5 derniers matchs (3 buts marqués, 8 encaissés).",
+      "Venezia FC : 2 victoire(s), 1 nul(s), 2 défaite(s) sur ses 5 derniers matchs (4 buts marqués, 7 encaissés)."
+    ],
+    "facteurs": [
+      "Cagliari reçoit, ce qui lui donne l'avantage du terrain.",
+      "Venezia FC arrive avec une meilleure dynamique récente."
+    ],
+    "limites": [
+      "Information non disponible : absences (non fournies par la source gratuite)."
+    ],
+    "avis_jprono": "Légère préférence pour Venezia FC, plus en forme récemment, sans certitude.",
+    "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
+  },
+  "hash": "b07668cbd710aeee",
+  "controles": [],
+  "notes_redaction": [],
+  "historique": [],
+  "validation_requise": false
+}
