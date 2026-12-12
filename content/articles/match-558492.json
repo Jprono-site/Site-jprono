@@ -3,7 +3,7 @@
   "slug": "2026-12-12-lecce-sassuolo-558492",
   "statut": "publie",
   "cree_le": "2026-12-12T08:35:16+00:00",
-  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T17:16:02+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 558492,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "En cours"
     },
     "domicile": {
       "id": 5890,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
-        "recupere_le": "2026-12-12T08:30:16+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/SA/standings",
         "recupere_le": "2026-12-12T08:30:36+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/471/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
         "recupere_le": "2026-12-12T08:33:19+00:00",
         "objet": "forme Sassuolo"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T17:16:02+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour Lecce, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "94597635d6d15b5c",
+  "hash": "63d412f2a78812dd",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-12T17:16:02+00:00",
+      "changements": [
+        "Statut : Programmé → En cours"
+      ]
+    }
+  ],
   "validation_requise": false
 }

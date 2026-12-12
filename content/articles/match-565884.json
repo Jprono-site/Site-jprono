@@ -3,7 +3,7 @@
   "slug": "2026-12-12-sc-paderborn-elversberg-565884",
   "statut": "publie",
   "cree_le": "2026-12-12T08:35:16+00:00",
-  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T17:16:02+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 565884,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 29,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
-        "recupere_le": "2026-12-12T08:30:16+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/BL1/standings",
         "recupere_le": "2026-12-12T08:30:56+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/719/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
         "recupere_le": "2026-12-12T08:31:22+00:00",
         "objet": "forme Elversberg"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T17:16:02+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -190,9 +190,16 @@
     "avis_jprono": "Match ouvert : les données disponibles ne permettent pas de dégager une tendance nette.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "fd32c5abfdb4137e",
+  "hash": "347599fa80c14eb2",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-12T17:16:02+00:00",
+      "changements": [
+        "Statut : Programmé → Terminé"
+      ]
+    }
+  ],
   "validation_requise": false
 }

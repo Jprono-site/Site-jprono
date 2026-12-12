@@ -3,7 +3,7 @@
   "slug": "2026-12-12-psg-paris-fc-559596",
   "statut": "publie",
   "cree_le": "2026-12-12T08:35:16+00:00",
-  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T17:16:02+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 559596,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "LIVE",
+      "libelle": "Mi-temps"
     },
     "domicile": {
       "id": 524,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
-        "recupere_le": "2026-12-12T08:30:16+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/FL1/standings",
         "recupere_le": "2026-12-12T08:32:53+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/1045/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
         "recupere_le": "2026-12-12T08:33:06+00:00",
         "objet": "forme Paris FC"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T17:16:02+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour PSG, mieux lancé ces dernières semaines, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "389d4aeb3df6e387",
+  "hash": "13eb2778036e9f0e",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-12T17:16:02+00:00",
+      "changements": [
+        "Statut : Programmé → Mi-temps"
+      ]
+    }
+  ],
   "validation_requise": false
 }

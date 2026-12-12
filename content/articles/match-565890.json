@@ -3,7 +3,7 @@
   "slug": "2026-12-12-1-fc-koln-rb-leipzig-565890",
   "statut": "publie",
   "cree_le": "2026-12-12T08:35:16+00:00",
-  "mis_a_jour_le": "2026-12-12T08:35:16+00:00",
+  "mis_a_jour_le": "2026-12-12T17:16:02+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 565890,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "NS",
-      "libelle": "Programmé"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 1,
@@ -144,12 +144,6 @@
     "sources": [
       {
         "source": "football-data.org",
-        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
-        "recupere_le": "2026-12-12T08:30:16+00:00",
-        "objet": "programme du jour"
-      },
-      {
-        "source": "football-data.org",
         "endpoint": "/competitions/BL1/standings",
         "recupere_le": "2026-12-12T08:30:56+00:00",
         "objet": "classement"
@@ -165,6 +159,12 @@
         "endpoint": "/teams/721/matches?status=FINISHED&dateFrom=2026-09-28&dateTo=2026-12-11",
         "recupere_le": "2026-12-12T08:31:48+00:00",
         "objet": "forme RB Leipzig"
+      },
+      {
+        "source": "football-data.org",
+        "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
+        "recupere_le": "2026-12-12T17:16:02+00:00",
+        "objet": "programme du jour"
       }
     ],
     "manquant": [
@@ -191,9 +191,16 @@
     "avis_jprono": "Légère préférence pour RB Leipzig, plus en forme récemment, sans certitude.",
     "conclusion": "Un match à suivre avec prudence : aucun résultat n'est acquis d'avance."
   },
-  "hash": "c48db2704b4b4f99",
+  "hash": "4616bb6257f7a6ef",
   "controles": [],
   "notes_redaction": [],
-  "historique": [],
+  "historique": [
+    {
+      "date": "2026-12-12T17:16:02+00:00",
+      "changements": [
+        "Statut : Programmé → Terminé"
+      ]
+    }
+  ],
   "validation_requise": false
 }

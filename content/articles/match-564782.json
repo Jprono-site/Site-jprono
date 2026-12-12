@@ -3,7 +3,7 @@
   "slug": "2026-12-12-levante-alaves-564782",
   "statut": "publie",
   "cree_le": "2026-12-12T08:35:16+00:00",
-  "mis_a_jour_le": "2026-12-12T13:28:07+00:00",
+  "mis_a_jour_le": "2026-12-12T17:16:02+00:00",
   "redacteur": "modele",
   "donnees": {
     "fixture_id": 564782,
@@ -18,8 +18,8 @@
     "fuseau": "Africa/Ouagadougou",
     "stade": null,
     "statut": {
-      "code": "LIVE",
-      "libelle": "En cours"
+      "code": "FT",
+      "libelle": "Terminé"
     },
     "domicile": {
       "id": 88,
@@ -163,7 +163,7 @@
       {
         "source": "football-data.org",
         "endpoint": "/matches?dateFrom=2026-12-11&dateTo=2026-12-13",
-        "recupere_le": "2026-12-12T13:28:07+00:00",
+        "recupere_le": "2026-12-12T17:16:02+00:00",
         "objet": "programme du jour"
       }
     ],
@@ -191,7 +191,7 @@
     "avis_jprono": "Légère préférence pour Alavés, plus en forme récemment, sans certitude.",
     "conclusion": "Sur le papier, des indices existent, mais le terrain aura le dernier mot."
   },
-  "hash": "de4d20762fd86e54",
+  "hash": "182bfd1c78a96c25",
   "controles": [],
   "notes_redaction": [],
   "historique": [
@@ -199,6 +199,12 @@
       "date": "2026-12-12T13:28:07+00:00",
       "changements": [
         "Statut : Programmé → En cours"
+      ]
+    },
+    {
+      "date": "2026-12-12T17:16:02+00:00",
+      "changements": [
+        "Statut : En cours → Terminé"
       ]
     }
   ],
